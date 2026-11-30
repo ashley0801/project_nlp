@@ -2,7 +2,6 @@
 
 import json
 from pathlib import Path
-from typing import Literal
 
 from pydantic import BaseModel, Field, ConfigDict, model_validator
 
@@ -17,7 +16,61 @@ with QUESTIONNAIRE_PATH.open(encoding="utf-8") as file:
     QUESTIONNAIRE = json.load(file)
 
 
-# 3. CONFIGURATION DES MODELES
+# 3. CONFIGURATION DU QUESTIONNAIRE
+
+MAX_TOOLS = 6
+
+MAX_EXAMPLE_LENGTH = 1700
+
+MAX_PROJECT_LENGTH = QUESTIONNAIRE["projects"]["maxLength"]
+
+DOMAIN_NAMES = {
+    block["id"]: block["name"]
+    for block in QUESTIONNAIRE["blocks"]
+}
+
+TOOL_USAGES = QUESTIONNAIRE["toolUsages"]
+
+DEFAULT_TOOL_USAGES = QUESTIONNAIRE["defaultToolUsages"]
+
+
+# 4. GENERATION DU CATALOGUE UNIQUE DES OUTILS
+
+TOOL_CATALOG = {}
+
+for block in QUESTIONNAIRE["blocks"]:
+
+    for original_name in block["tools"]:
+
+        name = original_name.strip()
+        tool_id = name.lower()
+
+        if tool_id not in TOOL_CATALOG:
+
+            TOOL_CATALOG[tool_id] = {
+                "id": tool_id,
+                "name": name,
+                "domains": []
+            }
+
+        if block["id"] not in TOOL_CATALOG[tool_id]["domains"]:
+
+            TOOL_CATALOG[tool_id]["domains"].append(
+                block["id"]
+            )
+
+
+# 5. RECUPERATION DES USAGES D'UN OUTIL
+
+def get_tool_usages(tool_id: str) -> list[str]:
+
+    return TOOL_USAGES.get(
+        tool_id,
+        DEFAULT_TOOL_USAGES
+    )
+
+
+# 6. CONFIGURATION DES MODELES
 
 class StrictModel(BaseModel):
 
@@ -27,51 +80,66 @@ class StrictModel(BaseModel):
     )
 
 
-# 4. INFORMATIONS GENERALES
+# 7. INFORMATIONS GENERALES
 
 class GeneralProfile(StrictModel):
 
     education: str = ""
+
     field: str = ""
+
     status: str = ""
+
     experience: str = ""
 
 
-# 5. BLOC DE COMPETENCES
+# 8. DETAILS D'UN OUTIL
 
-class CompetencyBlock(StrictModel):
+class ToolDetails(StrictModel):
 
-    level: Literal[1, 2, 3, 4, 5] | None = None
+    uses: list[str] = Field(
+        default_factory=list
+    )
 
-    tools: list[str] = Field(default_factory=list)
+    level: int | None = Field(
+        default=None,
+        ge=1,
+        le=5
+    )
 
-    activities: list[str] = Field(default_factory=list)
-
-    contexts: list[str] = Field(default_factory=list)
-
-    guidedAnswer: Literal["Oui", "Non", ""] = ""
-
-    text: str = Field(default="", max_length=3000)
+    example: str = Field(
+        default="",
+        max_length=MAX_EXAMPLE_LENGTH
+    )
 
 
-# 6. PREFERENCES PROFESSIONNELLES
+# 9. PREFERENCES PROFESSIONNELLES
 
 class ProfessionalPreferences(StrictModel):
 
-    interests: list[str] = Field(default_factory=list)
+    interests: list[str] = Field(
+        default_factory=list
+    )
 
     work_environment: str = ""
 
-    career_goals: str = Field(default="", max_length=3000)
+    career_goals: str = Field(
+        default="",
+        max_length=3000
+    )
 
-    learning_goals: str = Field(default="", max_length=3000)
+    learning_goals: str = Field(
+        default="",
+        max_length=3000
+    )
 
 
-# 7. VALIDATION DES OPTIONS
+# 10. VALIDATION DES OPTIONS
 
 def validate_option(value, options, field_name):
 
     if value != "" and value not in options:
+
         raise ValueError(
             f"{field_name} : valeur non autorisée : {value}"
         )
@@ -80,20 +148,27 @@ def validate_option(value, options, field_name):
 def validate_options(values, options, field_name):
 
     for value in values:
-        validate_option(value, options, field_name)
 
         if value == "":
+
             raise ValueError(
                 f"{field_name} : valeur vide interdite."
             )
 
+        validate_option(
+            value,
+            options,
+            field_name
+        )
+
     if len(values) != len(set(values)):
+
         raise ValueError(
             f"{field_name} : réponses dupliquées."
         )
 
 
-# 8. PROFIL UTILISATEUR COMPLET
+# 11. PROFIL UTILISATEUR COMPLET
 
 class UserProfile(StrictModel):
 
@@ -101,20 +176,30 @@ class UserProfile(StrictModel):
         default_factory=GeneralProfile
     )
 
-    blocks: list[CompetencyBlock] = Field(
-        default_factory=lambda: [
-            CompetencyBlock()
-            for _ in QUESTIONNAIRE["blocks"]
-        ],
-        min_length=len(QUESTIONNAIRE["blocks"]),
-        max_length=len(QUESTIONNAIRE["blocks"])
+    interests: list[str] = Field(
+        default_factory=list
+    )
+
+    selectedToolIds: list[str] = Field(
+        default_factory=list,
+        max_length=MAX_TOOLS
+    )
+
+    toolDetails: dict[str, ToolDetails] = Field(
+        default_factory=dict,
+        max_length=MAX_TOOLS
+    )
+
+    projects: str = Field(
+        default="",
+        max_length=MAX_PROJECT_LENGTH
     )
 
     preferences: ProfessionalPreferences = Field(
         default_factory=ProfessionalPreferences
     )
 
-    # 8.1. VALIDATION DES INFORMATIONS GENERALES
+    # 11.1. VALIDATION DES INFORMATIONS GENERALES
 
     @model_validator(mode="after")
     def validate_general(self):
@@ -134,55 +219,62 @@ class UserProfile(StrictModel):
 
         return self
 
-    # 8.2. VALIDATION DES BLOCS DE COMPETENCES
+    # 11.2. VALIDATION DES DOMAINES D'INTERET
 
     @model_validator(mode="after")
-    def validate_blocks(self):
+    def validate_interests(self):
 
-        for block, question in zip(
-            self.blocks,
-            QUESTIONNAIRE["blocks"]
-        ):
-
-            validate_options(
-                block.tools,
-                question["tools"],
-                f'{question["id"]}.tools'
-            )
-
-            validate_options(
-                block.activities,
-                question["activities"],
-                f'{question["id"]}.activities'
-            )
-
-            validate_options(
-                block.contexts,
-                QUESTIONNAIRE["experienceContexts"],
-                f'{question["id"]}.contexts'
-            )
-
-            validate_option(
-                block.guidedAnswer,
-                QUESTIONNAIRE["guidedOptions"],
-                f'{question["id"]}.guidedAnswer'
-            )
-
-            if block.level == 1 and (
-                block.tools
-                or block.activities
-                or block.guidedAnswer == "Oui"
-                or block.text.strip()
-            ):
-                raise ValueError(
-                    f'{question["name"]} : '
-                    "niveau incompatible avec les "
-                    "compétences déclarées."
-                )
+        validate_options(
+            self.interests,
+            DOMAIN_NAMES.keys(),
+            "interests"
+        )
 
         return self
 
-    # 8.3. VALIDATION DES PREFERENCES
+    # 11.3. VALIDATION DES OUTILS SELECTIONNES
+
+    @model_validator(mode="after")
+    def validate_selected_tools(self):
+
+        validate_options(
+            self.selectedToolIds,
+            TOOL_CATALOG.keys(),
+            "selectedToolIds"
+        )
+
+        return self
+
+    # 11.4. VALIDATION DES DETAILS DES OUTILS
+
+    @model_validator(mode="after")
+    def validate_tool_details(self):
+
+        for tool_id, details in self.toolDetails.items():
+
+            if tool_id not in TOOL_CATALOG:
+
+                raise ValueError(
+                    f"toolDetails : outil inconnu : {tool_id}"
+                )
+
+            if tool_id not in self.selectedToolIds:
+
+                raise ValueError(
+                    f"toolDetails : outil non sélectionné : {tool_id}"
+                )
+
+            allowed_usages = get_tool_usages(tool_id)
+
+            validate_options(
+                details.uses,
+                allowed_usages,
+                f"toolDetails.{tool_id}.uses"
+            )
+
+        return self
+
+    # 11.5. VALIDATION DES PREFERENCES PROFESSIONNELLES
 
     @model_validator(mode="after")
     def validate_preferences(self):
@@ -199,7 +291,7 @@ class UserProfile(StrictModel):
                 validate_options(
                     value,
                     question["options"],
-                    question["id"]
+                    f'preferences.{question["id"]}'
                 )
 
             elif question["type"] == "single":
@@ -207,20 +299,43 @@ class UserProfile(StrictModel):
                 validate_option(
                     value,
                     question["options"],
-                    question["id"]
+                    f'preferences.{question["id"]}'
                 )
 
         return self
 
+    # 11.6. VALIDATION DE LA COHERENCE DES INTERETS
 
-# 9. INITIALISATION D'UN PROFIL VIDE
+    @model_validator(mode="after")
+    def validate_interests_consistency(self):
+
+        expected_interests = {
+            DOMAIN_NAMES[domain_id]
+            for domain_id in self.interests
+        }
+
+        actual_interests = set(
+            self.preferences.interests
+        )
+
+        if expected_interests != actual_interests:
+
+            raise ValueError(
+                "Les domaines d'intérêt doivent être cohérents "
+                "avec preferences.interests."
+            )
+
+        return self
+
+
+# 12. INITIALISATION D'UN PROFIL VIDE
 
 def create_empty_profile() -> dict:
 
     return UserProfile().model_dump()
 
 
-# 10. VALIDATION D'UN PROFIL GENERE
+# 13. VALIDATION D'UN PROFIL GENERE
 
 def validate_profile(profile: dict) -> dict:
 
