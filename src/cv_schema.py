@@ -18,8 +18,6 @@ with QUESTIONNAIRE_PATH.open(encoding="utf-8") as file:
 
 # 3. CONFIGURATION DU QUESTIONNAIRE
 
-MAX_TOOLS = 6
-
 MAX_EXAMPLE_LENGTH = 1700
 
 MAX_PROJECT_LENGTH = QUESTIONNAIRE["projects"]["maxLength"]
@@ -181,13 +179,11 @@ class UserProfile(StrictModel):
     )
 
     selectedToolIds: list[str] = Field(
-        default_factory=list,
-        max_length=MAX_TOOLS
+        default_factory=list
     )
 
     toolDetails: dict[str, ToolDetails] = Field(
-        default_factory=dict,
-        max_length=MAX_TOOLS
+        default_factory=dict
     )
 
     projects: str = Field(

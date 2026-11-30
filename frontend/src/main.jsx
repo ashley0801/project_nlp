@@ -46,8 +46,6 @@ const Icon = ({ name, ...props }) => {
 
 // 3. CONFIGURATION DU QUESTIONNAIRE
 
-const MAX_TOOLS = 6;
-
 const MAX_EXAMPLE_LENGTH = 1700;
 
 const MIN_EXAMPLE_LENGTH = 15;
@@ -639,21 +637,6 @@ function App() {
 
         setError('');
 
-        const alreadySelected =
-            profile.selectedToolIds.includes(toolId);
-
-        if (
-            !alreadySelected &&
-            profile.selectedToolIds.length >= MAX_TOOLS
-        ) {
-
-            setError(
-                `Vous pouvez sélectionner au maximum ${MAX_TOOLS} outils.`
-            );
-
-            return;
-        }
-
         setProfile(previousProfile => {
 
             const selected =
@@ -784,13 +767,6 @@ function App() {
 
                 return (
                     'Veuillez sélectionner au moins un outil.'
-                );
-            }
-
-            if (profile.selectedToolIds.length > MAX_TOOLS) {
-
-                return (
-                    `Vous pouvez sélectionner au maximum ${MAX_TOOLS} outils.`
                 );
             }
 
@@ -1630,7 +1606,7 @@ function App() {
 
                                                 <span>
 
-                                                    {chosenTools.length} / {MAX_TOOLS}
+                                                    {chosenTools.length} outil(s)
 
                                                 </span>
 
@@ -1674,8 +1650,8 @@ function App() {
 
                                             <small className="v3-help">
 
-                                                Choisissez jusqu'à {MAX_TOOLS} outils
-                                                représentatifs de vos expériences.
+                                                Sélectionnez tous les outils que vous
+                                                avez réellement utilisés.
 
                                             </small>
 

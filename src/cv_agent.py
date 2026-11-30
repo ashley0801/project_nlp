@@ -149,11 +149,12 @@ Exemples :
 Un outil présent dans plusieurs domaines
 ne doit être sélectionné qu'une seule fois.
 
-Ne sélectionne pas plus de six outils.
+Sélectionne tous les outils autorisés identifiés dans le CV
+comme compétences acquises ou outils réellement utilisés.
 
-Si le CV contient plus de six outils autorisés,
-privilégie ceux qui sont les mieux documentés
-par des expériences ou des projets concrets.
+Il n'existe aucune limite numérique de sélection.
+Ne retire pas un outil autorisé simplement parce que
+d'autres outils sont mieux documentés.
 
 Ne sélectionne pas un outil uniquement parce qu'il
 apparaît dans les objectifs d'apprentissage du candidat.
@@ -634,7 +635,7 @@ class CVAgent:
                             "Analyse le CV disponible et préremplis "
                             "le questionnaire Career Match. "
                             "Respecte la structure du profil utilisateur "
-                            "et renseigne les outils, leurs usages, "
+                            "et renseigne tous les outils autorisés identifiés, leurs usages, "
                             "les niveaux explicitement indiqués, "
                             "les exemples, les projets et les aspirations "
                             "professionnelles. "

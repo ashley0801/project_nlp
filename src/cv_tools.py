@@ -7,7 +7,6 @@ from pydantic import ValidationError
 from src.cv_schema import (
     QUESTIONNAIRE,
     TOOL_CATALOG,
-    MAX_TOOLS,
     MAX_EXAMPLE_LENGTH,
     MAX_PROJECT_LENGTH,
     get_tool_usages,
@@ -63,7 +62,6 @@ class CVTools:
         ]
 
         questionnaire["constraints"] = {
-            "maxTools": MAX_TOOLS,
             "maxExampleLength": MAX_EXAMPLE_LENGTH,
             "maxProjectLength": MAX_PROJECT_LENGTH
         }
