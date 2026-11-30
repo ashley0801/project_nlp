@@ -1,0 +1,144 @@
+skill_name,block
+Puppet (outils de gestion de configuration logicielle),"Cloud, systèmes et réseaux"
+Ansible,"Cloud, systèmes et réseaux"
+Jenkins (outils de gestion de configuration logicielle),"Cloud, systèmes et réseaux"
+Salt (outils de gestion de configuration logicielle),"Cloud, systèmes et réseaux"
+Vagrant,"Cloud, systèmes et réseaux"
+DevOps,"Cloud, systèmes et réseaux"
+routage de réseau,"Cloud, systèmes et réseaux"
+ingénierie des réseaux,"Cloud, systèmes et réseaux"
+normes de réseau,"Cloud, systèmes et réseaux"
+concevoir un réseau informatique,"Cloud, systèmes et réseaux"
+analyser les besoins en bande passante réseau,"Cloud, systèmes et réseaux"
+outils de système de gestion de réseau,"Cloud, systèmes et réseaux"
+déployer des ressources en nuage,"Cloud, systèmes et réseaux"
+gérer des environnements TIC de virtualisation,"Cloud, systèmes et réseaux"
+administrer un système de TIC,"Cloud, systèmes et réseaux"
+systèmes d’exploitation,"Cloud, systèmes et réseaux"
+maintenir un serveur,"Cloud, systèmes et réseaux"
+automatiser les tâches en nuage,"Cloud, systèmes et réseaux"
+planifier une migration vers l’informatique en nuage,"Cloud, systèmes et réseaux"
+concevoir des réseaux en nuage,"Cloud, systèmes et réseaux"
+protocoles de communication dans le domaine des TIC,"Cloud, systèmes et réseaux"
+installer des répéteurs de signal,"Cloud, systèmes et réseaux"
+mettre en œuvre des outils de diagnostic d’un réseau TIC,"Cloud, systèmes et réseaux"
+infrastructure des TIC,"Cloud, systèmes et réseaux"
+analyser la configuration et les performances du réseau,"Cloud, systèmes et réseaux"
+prévoir les besoins futurs d’un réseau TIC,"Cloud, systèmes et réseaux"
+mettre en œuvre un système de reprise d’activité,"Cloud, systèmes et réseaux"
+procéder au dépannage des TIC,"Cloud, systèmes et réseaux"
+surveillance du nuage et compte rendu,"Cloud, systèmes et réseaux"
+système de noms de domaine,"Cloud, systèmes et réseaux"
+créer une architecture en nuage,"Cloud, systèmes et réseaux"
+Nessus,Cybersécurité et réseaux
+Nexpose,Cybersécurité et réseaux
+OWASP ZAP,Cybersécurité et réseaux
+Aircrack (outil de test d’intrusion),Cybersécurité et réseaux
+Backbox (outil de test d’intrusion),Cybersécurité et réseaux
+Cain and Abel (outil de test d’intrusion),Cybersécurité et réseaux
+Kali Linux,Cybersécurité et réseaux
+Metasploit,Cybersécurité et réseaux
+Wireshark,Cybersécurité et réseaux
+installer un pare-feu,Cybersécurité et réseaux
+cryptage dans le domaine des TIC,Cybersécurité et réseaux
+vecteurs d’attaque,Cybersécurité et réseaux
+criminalistique informatique,Cybersécurité et réseaux
+RGPD,Cybersécurité et réseaux
+protéger des données à caractère personnel et la vie privée,Cybersécurité et réseaux
+mettre en place un réseau privé virtuel,Cybersécurité et réseaux
+gérer des clés pour la protection des données,Cybersécurité et réseaux
+utiliser un logiciel de contrôle d’accès,Cybersécurité et réseaux
+assurer la gestion de l’identité des TIC,Cybersécurité et réseaux
+menaces de sécurité des applications web,Cybersécurité et réseaux
+effectuer des tests de sécurité des TIC,Cybersécurité et réseaux
+développer des exploits,Cybersécurité et réseaux
+réalisation de tests d’ingénierie sociale,Cybersécurité et réseaux
+stratégie de sécurité de l’information,Cybersécurité et réseaux
+risques de sécurité des réseaux de TIC,Cybersécurité et réseaux
+Java (programmation informatique),Développement logiciel
+Python (programmation informatique),Développement logiciel
+C++,Développement logiciel
+JavaScript,Développement logiciel
+PHP,Développement logiciel
+TypeScript,Développement logiciel
+déboguer un logiciel,Développement logiciel
+utiliser la programmation orientée objet,Développement logiciel
+utiliser des patrons de conception,Développement logiciel
+Eclipse (environnement de développement intégré),Développement logiciel
+Xcode,Développement logiciel
+KDevelop,Développement logiciel
+Apache Maven,Développement logiciel
+environnement de développement intégré,Développement logiciel
+programmation web,Développement logiciel
+CSS,Développement logiciel
+Sass,Développement logiciel
+LESS,Développement logiciel
+concevoir une interface utilisateur,Développement logiciel
+effectuer un test de logiciel,Développement logiciel
+développer des tests logiciels automatisés,Développement logiciel
+iOS,Développement logiciel
+Android (systèmes d’exploitation mobiles),Développement logiciel
+WordPress,Développement logiciel
+Drupal,Développement logiciel
+mettre en œuvre le design front end d’un site web,Développement logiciel
+utiliser des bibliothèques logicielles,Développement logiciel
+services web,Développement logiciel
+outils de gestion de configuration logicielle,Développement logiciel
+MySQL,Data Engineering et bases de données
+PostgreSQL,Data Engineering et bases de données
+SQL,Data Engineering et bases de données
+NoSQL,Data Engineering et bases de données
+SQL Server,Data Engineering et bases de données
+Hadoop,Data Engineering et bases de données
+entrepôt de données,Data Engineering et bases de données
+concevoir un schéma de base de données,Data Engineering et bases de données
+administrer un système de gestion de bases de données relationnelles,Data Engineering et bases de données
+transférer des données existantes,Data Engineering et bases de données
+stocker des données et des systèmes numériques,Data Engineering et bases de données
+gérer une base de données,Data Engineering et bases de données
+data ingineering,Data Engineering et bases de données
+SPARQL,Data Engineering et bases de données
+créer des traitements de données,Data Engineering et bases de données
+développer des applications de traitement des données,Data Engineering et bases de données
+statistiques,Data Analysis et statistiques
+techniques de modélisation statistique,Data Analysis et statistiques
+appliquer des techniques d’analyse statistique,Data Analysis et statistiques
+logiciel de visualisation des données,Data Analysis et statistiques
+fournir une présentation visuelle des données,Data Analysis et statistiques
+effectuer une analyse de données,Data Analysis et statistiques
+analyse quantitative,Data Analysis et statistiques
+suivre des indicateurs clés de performance,Data Analysis et statistiques
+informatique décisionnelle,Data Analysis et statistiques
+interpréter des données actuelles,Data Analysis et statistiques
+analyse marketing,Data Analysis et statistiques
+mesure de l’audience d’un site internet,Data Analysis et statistiques
+utiliser l’apprentissage automatique,IA et Machine Learning
+apprentissage profond,IA et Machine Learning
+réseaux neuronaux artificiels,IA et Machine Learning
+principes de l’intelligence artificielle,IA et Machine Learning
+construire des modèles prédictifs,IA et Machine Learning
+vision par ordinateur,IA et Machine Learning
+reconnaissance d’images,IA et Machine Learning
+construire des systèmes de recommandation,IA et Machine Learning
+effectuer une réduction des dimensions,IA et Machine Learning
+gestion de projets par méthode Agile,Gestion de projet et analyse métier
+gérer un projet TIC,Gestion de projet et analyse métier
+analyser les exigences des entreprises,Gestion de projet et analyse métier
+définir les spécifications d’un projet,Gestion de projet et analyse métier
+effectuer une analyse de risque,Gestion de projet et analyse métier
+gérer les budgets,Gestion de projet et analyse métier
+modélisation de processus d’entreprise,Gestion de projet et analyse métier
+fournir des rapports d’analyse coût-bénéfice,Gestion de projet et analyse métier
+gérer des contrats,Gestion de projet et analyse métier
+identifier les exigences des clients,Gestion de projet et analyse métier
+créer une architecture d’entreprise,Gestion de projet et analyse métier
+organiser des réunions de projet,Gestion de projet et analyse métier
+collaborer avec des ingénieurs,Compétences transversales
+appliquer la gestion des conflits,Compétences transversales
+communiquer avec des clients,Compétences transversales
+faire une présentation en direct,Compétences transversales
+rédiger des rapports sur le travail,Compétences transversales
+s’adapter à des changements de situation,Compétences transversales
+aborder des problèmes avec un esprit critique,Compétences transversales
+utiliser un logiciel de traitement de texte,Compétences transversales
+utiliser un logiciel de présentation,Compétences transversales

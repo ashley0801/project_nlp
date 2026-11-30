@@ -1,0 +1,197 @@
+﻿occupation_id,occupation_code,occupation_name,occupation_alt_labels,description_original,isco_group,occupation_description,display_name
+http://data.europa.eu/esco/occupation/0464b062-cea6-4164-b10d-956c61956ae7,2529.6,administrateur sécurité informatique/administratrice sécurité informatique,"responsable de la sécurité des technologies de l'information et de la communication
+responsable de la sécurité des TIC
+directrice de la sécurité de la technologie de l'information et de la communication
+administratrice sécurité informatique
+gestionnaire sécurité informatique
+directeur de la sécurité de la technologie de l'information et de la communication
+administrateur sécurité informatique
+directeur de la sécurité TIC
+responsable de l'administration de sécurité informatique
+directeur de la sécurité informatique
+directrice de la sécurité informatique
+directrice de la sécurité TIC","Les administrateurs de la sécurité des TIC planifient et mettent en œuvre des mesures de sécurité pour protéger les informations et les données relatives à l’accès non autorisé, à l’attaque délibérée, au vol et à la corruption.",2529,"Les administrateurs de la sécurité des TIC planifient et mettent en œuvre des mesures de sécurité pour protéger les informations et les données relatives à l’accès non autorisé, à l’attaque délibérée, au vol et à la corruption.",Administrateur·rice sécurité informatique
+http://data.europa.eu/esco/occupation/07e60525-1aad-4099-aaf3-2c7014c92212,2511.17,ingénieur intégration/ingénieure intégration,"ingénieur informatique
+ingénieure intégration
+ingénieur intégration des technologies de l'information et de la communication
+ingénieur intégration des TIC
+ingénieure intégration des technologies de l'information et de la communication
+ingénieure informatique
+ingénieur intégration
+ingénieure intégration des TIC",Les ingénieurs d’intégration élaborent et mettent en œuvre des solutions qui coordonnent les applications au sein de l’entreprise ou de ses unités et départements. Ils évaluent les composants ou systèmes existants pour déterminer les exigences en matière d’intégration et veillent à ce que les solutions finales répondent aux besoins organisationnels. Ils réutilisent les composants lorsque cela est possible et aident la direction à prendre des décisions. Ils assurent le dépannage de l’intégration du système TIC.,2511,Les ingénieurs d’intégration élaborent et mettent en œuvre des solutions qui coordonnent les applications au sein de l’entreprise ou de ses unités et départements. Ils évaluent les composants ou systèmes existants pour déterminer les exigences en matière d’intégration et veillent à ce que les solutions finales répondent aux besoins organisationnels. Ils réutilisent les composants lorsque cela est possible et aident la direction à prendre des décisions. Ils assurent le dépannage de l’intégration du système TIC.,Ingénieur·e intégration
+http://data.europa.eu/esco/occupation/0ce5a9f4-e00a-4bbe-b255-3c63407167a4,2529.7,analyste réponse aux incidents de sécurité,"conseiller sur la sécurité des technologies de l'information et de la communication
+conseillère sur la sécurité des TIC
+conseillère sur la sécurité des technologies de l'information et de la communication
+consultante en sécurité informatique
+consultante en sécurité des TIC
+consultant en sécurité informatique
+conseillère en sécurité informatique
+consultante en sécurité des technologies de l'information et de la communication
+consultant en sécurité des TIC
+conseiller sur la sécurité des TIC
+conseiller en sécurité informatique
+consultant en sécurité des technologies de l'information et de la communication","Les analystes réponse aux incidents de sécurité surveillent et évaluent l’état des systèmes en matière de cybersécurité par l’analyse et l’évaluation des risques d’incidents de cybersécurité en vue d’en atténuer l'impact. En outre, ils identifient les acteurs malveillants et les causes profondes des cyberincidents. Selon le Plan de réponse aux incidents établi par l’organisation, ils/elles rétablissent le fonctionnement des systèmes et des fonctionnalités de traitement, recueillent des éléments probants et documentent les mesures prises.",2529,"Les analystes réponse aux incidents de sécurité surveillent et évaluent l’état des systèmes en matière de cybersécurité par l’analyse et l’évaluation des risques d’incidents de cybersécurité en vue d’en atténuer l'impact. En outre, ils identifient les acteurs malveillants et les causes profondes des cyberincidents. Selon le Plan de réponse aux incidents établi par l’organisation, ils/elles rétablissent le fonctionnement des systèmes et des fonctionnalités de traitement, recueillent des éléments probants et documentent les mesures prises.",Analyste réponse aux incidents de sécurité
+http://data.europa.eu/esco/occupation/106f79e4-6264-45f1-9e7a-297435cd684b,2519.7,testeur de logiciels/testeuse de logiciels,"testeuse d'applications
+testeur d'applications
+testeuse de logiciels
+testeuse de logiciels d'application
+testeur de logiciels d'application
+testeur de logiciels","Les testeurs de logiciels effectuent des essais de logiciels. Ils peuvent également les planifier et les concevoir. Ils peuvent aussi déboiser et réparer les logiciels, bien que cela soit principalement le cas pour les concepteurs et les développeurs. Ils veillent à ce que les applications fonctionnent correctement avant de les mettre à la disposition des clients internes et externes.",2519,"Les testeurs de logiciels effectuent des essais de logiciels. Ils peuvent également les planifier et les concevoir. Ils peuvent aussi déboiser et réparer les logiciels, bien que cela soit principalement le cas pour les concepteurs et les développeurs. Ils veillent à ce que les applications fonctionnent correctement avant de les mettre à la disposition des clients internes et externes.",Testeur·se de logiciels
+http://data.europa.eu/esco/occupation/1562c7a3-c7d9-419d-b9b6-db26610bcf84,2521.5,concepteur d’entrepôt de données/conceptrice d’entrepôt de données,"conceptrice d'entrepôt de données
+concepteur d'entrepôt de données","Les concepteurs d’entrepôts de données sont responsables de la planification, de la connexion, de la conception, de la programmation et du déploiement des systèmes d’entrepôts de données. Ils développent, contrôlent et maintiennent les processus d’ETL, les demandes de déclaration et la conception de l’entrepôt de données.",2521,"Les concepteurs d’entrepôts de données sont responsables de la planification, de la connexion, de la conception, de la programmation et du déploiement des systèmes d’entrepôts de données. Ils développent, contrôlent et maintiennent les processus d’ETL, les demandes de déclaration et la conception de l’entrepôt de données.",Concepteur·rice d'entrepôt de données
+http://data.europa.eu/esco/occupation/2079755f-d809-49e6-8037-4de6180e54c0,2511.20,ingénieur/ingénieure de données,"ingénieur en mégadonnées
+ingénieure en mégadonnées
+expert en ingénieur de données
+ingénieur de données expert
+ingénieur de recherche en données
+ingénieur en données de recherche","Les ingénieurs/ingénieures de données développent l’architecture nécessaire au traitement, à la gestion et au stockage de grandes quantités de données qui seront utilisées par des experts en mégadonnées à des fins d’analyse. Ils/Elles conçoivent l’infrastructure et tiennent à jour des canaux et des entrepôts de données afin d’exploiter les données pour en tirer un avantage stratégique.",2511,"Les ingénieurs/ingénieures de données développent l’architecture nécessaire au traitement, à la gestion et au stockage de grandes quantités de données qui seront utilisées par des experts en mégadonnées à des fins d’analyse. Ils/Elles conçoivent l’infrastructure et tiennent à jour des canaux et des entrepôts de données afin d’exploiter les données pour en tirer un avantage stratégique.",Ingénieur·e de données
+http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30,2511.4,scientifique des données,"data scientist
+scientifiques des données
+analyste scientifique des données
+experte en analyse des données
+expert en analyse des données","Les spécialistes des données trouvent et interprètent des sources de données riches, gèrent de grandes quantités de données, fusionnent des sources de données, assurent la cohérence des séries de données et créent des visualisations pour aider à comprendre les données. Ils établissent des modèles mathématiques à l’aide de données, présentent et communiquent des informations et des connaissances en matière de données aux spécialistes et aux scientifiques de leur équipe et, le cas échéant, à un public non spécialisé, et recommandent des moyens d’appliquer les données.",2511,"Les spécialistes des données trouvent et interprètent des sources de données riches, gèrent de grandes quantités de données, fusionnent des sources de données, assurent la cohérence des séries de données et créent des visualisations pour aider à comprendre les données. Ils établissent des modèles mathématiques à l’aide de données, présentent et communiquent des informations et des connaissances en matière de données aux spécialistes et aux scientifiques de leur équipe et, le cas échéant, à un public non spécialisé, et recommandent des moyens d’appliquer les données.",Data scientist
+http://data.europa.eu/esco/occupation/2bef94db-0088-4507-982a-2ca717529adb,2511.6,architecte d’entreprise,"architecte technique
+architecte informatique d'entreprise
+architecte applicatif
+responsable de l'architecture d'entreprise
+architecte métier","Les architectes présentent un équilibre entre les opportunités technologiques et les besoins des entreprises. Ils maintiennent également une vision globale de la stratégie, des processus, des informations et des actifs TIC de l’organisation et relient la mission, la stratégie et les processus opérationnels à la stratégie en matière de TIC.",2511,"Les architectes présentent un équilibre entre les opportunités technologiques et les besoins des entreprises. Ils maintiennent également une vision globale de la stratégie, des processus, des informations et des actifs TIC de l’organisation et relient la mission, la stratégie et les processus opérationnels à la stratégie en matière de TIC.",Architecte d'entreprise
+http://data.europa.eu/esco/occupation/2ed56c3f-61d6-4f7e-9ef8-8849eb102e4c,2514.2.2,développeur d’applications mobiles/développeuse d’applications mobiles,"développeur d'applications pour mobile
+développeur d'applications pour dispositifs mobiles
+développeuse d'applications mobiles
+développeuse d'applications pour portables
+développeuse d'applications pour dispositifs mobiles
+développeuse mobile
+développeur d'applications mobiles
+développeuse d'applications pour mobile
+conceptrice d'applications mobiles
+développeur mobile
+concepteur d'applications mobiles
+développeur d'applications pour portables","Les développeurs d’applications mobiles mettent en œuvre des logiciels d’applications pour appareils mobiles, sur la base des modèles fournis, en utilisant des outils de développement généraux ou spécifiques pour les systèmes d’exploitation de dispositifs.",2514,"Les développeurs d’applications mobiles mettent en œuvre des logiciels d’applications pour appareils mobiles, sur la base des modèles fournis, en utilisant des outils de développement généraux ou spécifiques pour les systèmes d’exploitation de dispositifs.",Développeur·se d'applications mobiles
+http://data.europa.eu/esco/occupation/2fb96c6c-8d0b-4ef0-b1ee-3e493305e4eb,2512.6,architecte cloud,"consultant en solutions cloud
+aws architecte cloud","Les architectes cloud sont chargé(e)s de convertir les caractéristiques techniques d’un projet en architecture pour aboutir au produit final. Pour élaborer une stratégie technique en matière d’informatique cloud, ils/elles ont une connaissance approfondie des principes et des services liés à l’architecture, aident à la migration vers l’informatique en nuage, examinent les architectures liées à la charge de travail et proposent des orientations sur la manière de traiter les questions à haut risque. Ils/Elles fonctionnent généralement en amont des ventes et sont souvent invité(e)s à fournir des projets de validation de concept, des ateliers thématiques et dirigent des projets de mise en œuvre. Ils/Elles collaborent avec des ingénieurs DevOps pour mettre au point les technologies appropriées.",2512,"Les architectes cloud sont chargé(e)s de convertir les caractéristiques techniques d’un projet en architecture pour aboutir au produit final. Pour élaborer une stratégie technique en matière d’informatique cloud, ils/elles ont une connaissance approfondie des principes et des services liés à l’architecture, aident à la migration vers l’informatique en nuage, examinent les architectures liées à la charge de travail et proposent des orientations sur la manière de traiter les questions à haut risque. Ils/Elles fonctionnent généralement en amont des ventes et sont souvent invité(e)s à fournir des projets de validation de concept, des ateliers thématiques et dirigent des projets de mise en œuvre. Ils/Elles collaborent avec des ingénieurs DevOps pour mettre au point les technologies appropriées.",Architecte cloud
+http://data.europa.eu/esco/occupation/35553663-deab-4d9a-bf22-15c1625d28e8,2511.11,ingénieur en intelligence artificielle/ingénieure en intelligence artificielle,"concepteur de SI
+designer de systèmes intelligents
+conceptrice de systèmes intelligents
+conceptrice de SI
+ingénieur en intelligence artificielle
+ingénieure en intelligence artificielle
+concepteur de systèmes intelligents","Les ingénieurs en intelligence artificielle/ingénieures en intelligence artificielle mettent en œuvre des méthodes d’intelligence artificielle en ingénierie, robotique et informatique pour concevoir des programmes qui imitent l’intelligence, y compris des modèles de pensée, des systèmes cognitifs et des systèmes fondés sur la connaissance, la résolution de problèmes et la prise de décision. Ils/Elles intègrent également des connaissances structurées dans les systèmes informatiques (ontologies, bases de connaissances) afin de résoudre des problèmes complexes nécessitant normalement un niveau élevé d’expertise humaine ou des méthodes d’intelligence artificielle.",2511,"Les ingénieurs en intelligence artificielle/ingénieures en intelligence artificielle mettent en œuvre des méthodes d’intelligence artificielle en ingénierie, robotique et informatique pour concevoir des programmes qui imitent l’intelligence, y compris des modèles de pensée, des systèmes cognitifs et des systèmes fondés sur la connaissance, la résolution de problèmes et la prise de décision. Ils/Elles intègrent également des connaissances structurées dans les systèmes informatiques (ontologies, bases de connaissances) afin de résoudre des problèmes complexes nécessitant normalement un niveau élevé d’expertise humaine ou des méthodes d’intelligence artificielle.",Ingénieur·e en intelligence artificielle
+http://data.europa.eu/esco/occupation/4b3201cb-ffc5-4f61-9fc3-5c0f0038fa5f,2511.8,responsable de l’analyse commerciale des technologies de l’information et de la communication,"responsable de l'analyse commerciale des TIC
+responsable de l'analyse commerciale de la technologie de l'information et de la communication
+responsable de l'analyse commerciale TIC
+responsable de l'analyse métier technologies de l'information et de la communication",Les gestionnaires de l’analyse d’entreprise du secteur des TIC recensent les domaines dans lesquels des modifications du système d’information sont nécessaires pour soutenir les plans d’entreprise et surveiller l’impact en termes de gestion du changement. Ils contribuent aux exigences fonctionnelles générales des entreprises dans le domaine des TIC. Les gestionnaires de l’analyse des entreprises du secteur des TIC analysent les besoins des entreprises et les traduisent en solutions TIC.,2511,Les gestionnaires de l’analyse d’entreprise du secteur des TIC recensent les domaines dans lesquels des modifications du système d’information sont nécessaires pour soutenir les plans d’entreprise et surveiller l’impact en termes de gestion du changement. Ils contribuent aux exigences fonctionnelles générales des entreprises dans le domaine des TIC. Les gestionnaires de l’analyse des entreprises du secteur des TIC analysent les besoins des entreprises et les traduisent en solutions TIC.,Responsable analyse métier TIC
+http://data.europa.eu/esco/occupation/76ef0a87-6afe-4560-b5d0-9a086abe45c5,2529.4,hacker éthique,"pirate autorisé
+hacker professionnel
+chapeau blanc
+pirates éthiques
+testeur de sécurité TIC
+spécialiste du piratage éthique
+white hat
+chapeau bleu","Les hackers informatiques éthiques effectuent des évaluations de la vulnérabilité à la sécurité et des tests de pénétration, conformément aux méthodes et protocoles acceptés par l’industrie. Ils analysent les systèmes susceptibles de créer des vulnérabilités susceptibles de résulter d’une configuration inadéquate du système, de défaillances matérielles ou logicielles ou de faiblesses opérationnelles.",2529,"Les hackers informatiques éthiques effectuent des évaluations de la vulnérabilité à la sécurité et des tests de pénétration, conformément aux méthodes et protocoles acceptés par l’industrie. Ils analysent les systèmes susceptibles de créer des vulnérabilités susceptibles de résulter d’une configuration inadéquate du système, de défaillances matérielles ou logicielles ou de faiblesses opérationnelles.",Hacker éthique
+http://data.europa.eu/esco/occupation/866c7813-2c03-47d7-9bdc-192cfbace57c,2512.5,développeur d’interface utilisateur/développeuse d’interface utilisatrice,"conceptrice d'interface
+concepteur d'interface
+designer d'interface
+développeuse d'interface
+conceptrice d'interfaces utilisatrices
+développeur d'interface utilisateurs
+développeuse d'interface utilisatrices
+développeur IU
+développeuse IU
+développeuse d'interface utilisatrice
+conceptrice d'interface utilisatrices
+concepteur d'interface utilisateurs
+développeur d'interface
+développeur d'interface utilisateur
+concepteur d'interfaces utilisateurs","Les développeurs d’interfaces utilisateurs mettent en œuvre, code, documentent et maintiennent l’interface d’un système logiciel en utilisant des technologies de développement de l’amont.",2512,"Les développeurs d’interfaces utilisateurs mettent en œuvre, code, documentent et maintiennent l’interface d’un système logiciel en utilisant des technologies de développement de l’amont.",Développeur·se d'interfaces utilisateur
+http://data.europa.eu/esco/occupation/8b6388a4-4904-471b-9331-d3b1211f5525,1330.7,gestionnaire de projet informatique,"responsable de projet informatique
+scrum master (maître de mêlée)
+gestionnaire de blockchain
+chef de projet informatique
+gestionnaire de projet en technologies de l'information et de la communication
+directeur de projet informatique
+gestionnaire de projet TIC
+directrice de projet informatique
+chef de projet web
+cheffe de projet informatique","Les gestionnaires de projet informatique planifient, contrôlent et orientent les ressources, les personnes, les financements et les équipements pour atteindre les objectifs des projets informatiques. Ils/elles établissent des budgets et des calendriers, effectuent des analyses de risques et des procédures de gestion de la qualité, et finalisent les rapports de clôture des projets.",1330,"Les gestionnaires de projet informatique planifient, contrôlent et orientent les ressources, les personnes, les financements et les équipements pour atteindre les objectifs des projets informatiques. Ils/elles établissent des budgets et des calendriers, effectuent des analyses de risques et des procédures de gestion de la qualité, et finalisent les rapports de clôture des projets.",Chef·fe de projet informatique
+http://data.europa.eu/esco/occupation/8c57af09-719c-42b3-be40-6ed4946236cc,2521.1,administrateur de base de données/administratrice de base de données,"administratrice de bases de données
+administrateur de données
+administrateur de bases de données
+gestionnaire de base de données
+administratrice de données
+administratrice de base de données
+responsable des bases de données
+administrateur de base de données","Les administrateurs de bases de données testent, mettent en œuvre et gèrent des bases de données informatiques. Ils utilisent leur expertise dans les systèmes de gestion des bases de données pour planifier, coordonner et mettre en œuvre des mesures de sécurité pour protéger les bases de données informatiques. Ils utilisent également des scripts et des fichiers de paramétrage pour adapter une base de données aux besoins des utilisateurs.",2521,"Les administrateurs de bases de données testent, mettent en œuvre et gèrent des bases de données informatiques. Ils utilisent leur expertise dans les systèmes de gestion des bases de données pour planifier, coordonner et mettre en œuvre des mesures de sécurité pour protéger les bases de données informatiques. Ils utilisent également des scripts et des fichiers de paramétrage pour adapter une base de données aux besoins des utilisateurs.",Administrateur·rice de bases de données
+http://data.europa.eu/esco/occupation/9e2e6e1e-363b-4e1b-a673-7bc0f7343300,2522.1,administrateur de systèmes informatiques/administratrice de systèmes informatiques,"administratrice systèmes
+administrateur de systèmes des technologies de l'information et de la communication
+administrateur système
+administratrice de systèmes informatiques
+administrateur de systèmes informatiques
+administrateur de systèmes TIC
+administratrice système
+administrateur systèmes","Les administrateurs du système TIC sont responsables de la maintenance, de la configuration et du fonctionnement fiable des systèmes informatiques et de réseau, des serveurs, des stations de travail et des périphériques. Ils peuvent acquérir, installer ou mettre à niveau des composants et des logiciels informatiques, automatiser des tâches courantes, écrire des programmes informatiques, dépanner, former et superviser le personnel et fournir un soutien technique. Ils garantissent l’intégrité, la sécurité, la sauvegarde et la performance du système optimal.",2522,"Les administrateurs du système TIC sont responsables de la maintenance, de la configuration et du fonctionnement fiable des systèmes informatiques et de réseau, des serveurs, des stations de travail et des périphériques. Ils peuvent acquérir, installer ou mettre à niveau des composants et des logiciels informatiques, automatiser des tâches courantes, écrire des programmes informatiques, dépanner, former et superviser le personnel et fournir un soutien technique. Ils garantissent l’intégrité, la sécurité, la sauvegarde et la performance du système optimal.",Administrateur·rice systèmes
+http://data.europa.eu/esco/occupation/b1c80369-067e-4041-84c8-dbe65640a5d8,2511.10,consultant informatique/consultante informatique,"conseillère technologies de l'information et de la communication
+conseillère sur les TIC
+consultante en TIC
+consultant en technologies de l'information et de la communication
+conseiller informatique
+consultant en TIC
+consultant informatique
+conseillère en informatique
+consultante informatique
+conseiller technologies de l'information et de la communication
+conseiller sur les TIC
+conseiller en informatique
+consultante en technologies de l'information et de la communication","Les consultants en TIC fournissent des conseils sur la manière d’optimiser l’utilisation des outils et systèmes existants, formulent des recommandations pour le développement et la mise en œuvre d’un projet d’entreprise ou d’une solution technologique et contribuent à la définition des projets. Ils sensibilisent aux innovations des technologies de l’information et à leur valeur potentielle pour une entreprise. Ils participent également à l’évaluation et au choix des solutions TIC.",2511,"Les consultants en TIC fournissent des conseils sur la manière d’optimiser l’utilisation des outils et systèmes existants, formulent des recommandations pour le développement et la mise en œuvre d’un projet d’entreprise ou d’une solution technologique et contribuent à la définition des projets. Ils sensibilisent aux innovations des technologies de l’information et à leur valeur potentielle pour une entreprise. Ils participent également à l’évaluation et au choix des solutions TIC.",Consultant·e informatique
+http://data.europa.eu/esco/occupation/c40a2919-48a9-40ea-b506-1f34f693496d,2513.5,développeur web/développeuse web,"développeur web
+développeuse web
+développeuse Internet
+développeur Internet
+concepteur web
+conceptrice web
+créatrice de contenus web
+créateur de contenus web","Les développeurs de sites web développent, mettent en œuvre et documentent le logiciel accessible en ligne sur la base des dessins ou modèles fournis. Ils alignent la présence de l’internet du client sur sa stratégie commerciale, sur les problèmes et problèmes liés aux logiciels et cherchent des moyens d’améliorer l’application.",2513,"Les développeurs de sites web développent, mettent en œuvre et documentent le logiciel accessible en ligne sur la base des dessins ou modèles fournis. Ils alignent la présence de l’internet du client sur sa stratégie commerciale, sur les problèmes et problèmes liés aux logiciels et cherchent des moyens d’améliorer l’application.",Développeur·se web
+http://data.europa.eu/esco/occupation/cc867bee-ab5c-427f-9244-f7a204d9574b,2512.7,ingénieur DevOps cloud/ingénieure DevOps cloud,"spécialiste devops
+ingénieur en automatisation du cloud
+devops ingénieur consultant
+consultant devops
+analyste DevOps
+ingénieur DevOps d'infrastructure cloud
+ingénieur DevOps en nuage
+administrateur DevOps
+devops
+la fiabilité du site devops ingénieur
+ingénieure DevOps en nuage
+devops de nuages
+devops architect
+ingénieur en automatisation Cloud","Les ingénieurs DevOps en /ingénieures DevOps mettent en œuvre et gèrent des systèmes et des méthodologies de fourniture de logiciels en continu. Il s’agit notamment de gérer et de configurer des répertoires de codes, de construire des services, de procéder à des essais automatisés et de mettre en place des mécanismes de déploiement. Pour les charges de travail en nuage, un ingénieur DevOps /une ingénieure DevOps définit et déploie les infrastructures d’environnements de code, d’essais automatisés et de développement. Ils/Elles peuvent définir et configurer des solutions automatisées de rétablissement après sinistre répondant aux objectifs des entreprises.",2512,"Les ingénieurs DevOps en /ingénieures DevOps mettent en œuvre et gèrent des systèmes et des méthodologies de fourniture de logiciels en continu. Il s’agit notamment de gérer et de configurer des répertoires de codes, de construire des services, de procéder à des essais automatisés et de mettre en place des mécanismes de déploiement. Pour les charges de travail en nuage, un ingénieur DevOps /une ingénieure DevOps définit et déploie les infrastructures d’environnements de code, d’essais automatisés et de développement. Ils/Elles peuvent définir et configurer des solutions automatisées de rétablissement après sinistre répondant aux objectifs des entreprises.",Ingénieur·e DevOps cloud
+http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d,2523.3,ingénieur de réseaux informatiques/ingénieure de réseaux informatiques,"ingénieure réseaux
+ingénieur réseaux
+ingénieure de réseaux
+développeur de réseaux
+ingénieur de réseaux
+ingénieur réseau
+ingénieure réseau","Les ingénieurs du réseau des TIC mettent en œuvre, entretiennent et soutiennent des réseaux informatiques. Ils effectuent également des travaux de modélisation, d’analyse et de planification du réseau. Ils peuvent également concevoir des mesures de sécurité des réseaux et de l’informatique. Il peut s’agir de recherches et de recommandations en matière de matériels et de logiciels de communication de données et de réseaux.",2523,"Les ingénieurs du réseau des TIC mettent en œuvre, entretiennent et soutiennent des réseaux informatiques. Ils effectuent également des travaux de modélisation, d’analyse et de planification du réseau. Ils peuvent également concevoir des mesures de sécurité des réseaux et de l’informatique. Il peut s’agir de recherches et de recommandations en matière de matériels et de logiciels de communication de données et de réseaux.",Ingénieur·e réseaux
+http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2,2511.3,analyste de données,"analyste data
+data analyst
+analystes de données","Les analystes de données à l’importation, à l’inspection, à la purification, à la transformation, à la validation, au modèle ou à l’interprétation des collectes de données au regard des objectifs commerciaux de l’entreprise. Ils veillent à ce que les sources de données et les répertoires fournissent des données cohérentes et fiables. Les analystes utilisent différents algorithmes et outils informatiques comme l’exige la situation et les données actuelles. Ils pourraient élaborer des rapports sous la forme de visualisations telles que graphiques, diagrammes et tableaux de bord.",2511,"Les analystes de données à l’importation, à l’inspection, à la purification, à la transformation, à la validation, au modèle ou à l’interprétation des collectes de données au regard des objectifs commerciaux de l’entreprise. Ils veillent à ce que les sources de données et les répertoires fournissent des données cohérentes et fiables. Les analystes utilisent différents algorithmes et outils informatiques comme l’exige la situation et les données actuelles. Ils pourraient élaborer des rapports sous la forme de visualisations telles que graphiques, diagrammes et tableaux de bord.",Analyste de données
+http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1,2512.4,développeur de logiciels/développeuse de logiciels,"concepteur de logiciels
+conceptrice logiciel
+développeur de logiciels pour les batteries
+développeur de programmes
+développeur de logiciels de batterie
+développeuse de logiciels
+développeur applications
+développeuse logiciels
+développeur de logiciels
+développeur logiciels
+concepteur d'applications
+concepteur logiciel
+développeuse applications","Les concepteurs de logiciels mettent en œuvre ou programment tous types de systèmes logiciels fondés sur les spécifications et les modèles en utilisant les langages de programmation, les outils et les plateformes.",2512,"Les concepteurs de logiciels mettent en œuvre ou programment tous types de systèmes logiciels fondés sur les spécifications et les modèles en utilisant les langages de programmation, les outils et les plateformes.",Développeur·se de logiciels
+http://data.europa.eu/esco/occupation/f31f487b-4ce2-40f3-90e8-7d0011b4ef1d,1330.5.1,responsable des logiciels,"directeur des applications informatiques
+directrice des applications informatiques
+responsable des applications
+directrice des applications
+directeur des applications
+responsable des applications informatiques
+chef des programmes informatiques
+cheffe des programmes informatiques",Les responsables des logiciels supervisent l’acquisition et le développement de systèmes logiciels afin de fournir une assistance à toutes les unités organisationnelles. Ils/elles contrôlent également les résultats et la qualité des différentes solutions logicielles et des différents projets logiciels mis en œuvre au sein de l’organisation.,1330,Les responsables des logiciels supervisent l’acquisition et le développement de systèmes logiciels afin de fournir une assistance à toutes les unités organisationnelles. Ils/elles contrôlent également les résultats et la qualité des différentes solutions logicielles et des différents projets logiciels mis en œuvre au sein de l’organisation.,Responsable des logiciels

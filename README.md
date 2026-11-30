@@ -57,3 +57,9 @@ http://localhost:5173
 Les deux terminaux doivent rester actifs simultanément.
 
 Les étapes d'installation (2 et 3) ne sont nécessaires que lors de la première utilisation.
+
+
+
+---
+
+- au lieu de niveau par block --> faire niveau par compétence ??
