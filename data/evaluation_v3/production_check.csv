@@ -1,0 +1,185 @@
+method,case,kind,positive,top1,top3,rejected,results
+sbert,J01_1,guided,True,True,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+sbert,J01_2,free_text,True,True,True,False,analyste de données | ingénieur en intelligence artificielle/ingénieure en intelligence artificielle | scientifique des données
+sbert,J02_1,guided,True,True,True,False,ingénieur/ingénieure de données | architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud
+sbert,J02_2,free_text,True,True,True,False,ingénieur/ingénieure de données | analyste de données | concepteur d’entrepôt de données/conceptrice d’entrepôt de données
+sbert,J03_1,guided,True,False,False,False,ingénieur en intelligence artificielle/ingénieure en intelligence artificielle | ingénieur/ingénieure de données | analyste de données
+sbert,J03_2,free_text,True,False,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+sbert,J04_1,guided,True,True,True,False,ingénieur en intelligence artificielle/ingénieure en intelligence artificielle | analyste de données | consultant informatique/consultante informatique
+sbert,J04_2,free_text,True,False,False,False,gestionnaire de projet informatique | développeur d’applications mobiles/développeuse d’applications mobiles | architecte cloud
+sbert,J05_1,guided,True,False,True,False,ingénieur DevOps cloud/ingénieure DevOps cloud | développeur web/développeuse web | développeur d’interface utilisateur/développeuse d’interface utilisatrice
+sbert,J05_2,free_text,True,True,True,False,développeur web/développeuse web
+sbert,J06_1,guided,True,True,True,False,développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | développeur web/développeuse web
+sbert,J06_2,free_text,True,False,False,True,
+sbert,J07_1,guided,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | développeur d’applications mobiles/développeuse d’applications mobiles
+sbert,J07_2,free_text,True,False,False,True,
+sbert,J08_1,guided,True,True,True,False,développeur d’applications mobiles/développeuse d’applications mobiles | développeur de logiciels/développeuse de logiciels | développeur web/développeuse web
+sbert,J08_2,free_text,True,True,True,False,développeur d’applications mobiles/développeuse d’applications mobiles | ingénieur de réseaux informatiques/ingénieure de réseaux informatiques | responsable des logiciels
+sbert,J09_1,guided,True,True,True,False,testeur de logiciels/testeuse de logiciels | hacker éthique | développeur de logiciels/développeuse de logiciels
+sbert,J09_2,free_text,True,True,True,False,testeur de logiciels/testeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | ingénieur de réseaux informatiques/ingénieure de réseaux informatiques
+sbert,J10_1,guided,True,True,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur de systèmes informatiques/administratrice de systèmes informatiques
+sbert,J10_2,free_text,True,True,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur sécurité informatique/administratrice sécurité informatique
+sbert,J11_1,guided,True,False,True,False,testeur de logiciels/testeuse de logiciels | architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud
+sbert,J11_2,free_text,True,False,False,False,administrateur de systèmes informatiques/administratrice de systèmes informatiques | consultant informatique/consultante informatique | administrateur sécurité informatique/administratrice sécurité informatique
+sbert,J12_1,guided,True,False,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur de systèmes informatiques/administratrice de systèmes informatiques
+sbert,J12_2,free_text,True,True,True,False,administrateur de systèmes informatiques/administratrice de systèmes informatiques | ingénieur intégration/ingénieure intégration | consultant informatique/consultante informatique
+sbert,J13_1,guided,True,False,True,False,ingénieur/ingénieure de données | administrateur de base de données/administratrice de base de données | concepteur d’entrepôt de données/conceptrice d’entrepôt de données
+sbert,J13_2,free_text,True,False,False,True,
+sbert,J14_1,guided,True,False,True,False,ingénieur/ingénieure de données | administrateur de base de données/administratrice de base de données | concepteur d’entrepôt de données/conceptrice d’entrepôt de données
+sbert,J14_2,free_text,True,False,False,True,
+sbert,J15_1,guided,True,True,True,False,ingénieur de réseaux informatiques/ingénieure de réseaux informatiques | hacker éthique | analyste réponse aux incidents de sécurité
+sbert,J15_2,free_text,True,True,True,False,ingénieur de réseaux informatiques/ingénieure de réseaux informatiques
+sbert,J16_1,guided,True,True,True,False,hacker éthique | analyste réponse aux incidents de sécurité | administrateur sécurité informatique/administratrice sécurité informatique
+sbert,J16_2,free_text,True,True,True,False,hacker éthique | analyste réponse aux incidents de sécurité | administrateur sécurité informatique/administratrice sécurité informatique
+sbert,J17_1,guided,True,True,True,False,administrateur sécurité informatique/administratrice sécurité informatique | analyste réponse aux incidents de sécurité | hacker éthique
+sbert,J17_2,free_text,True,True,True,False,administrateur sécurité informatique/administratrice sécurité informatique | hacker éthique | analyste réponse aux incidents de sécurité
+sbert,J18_1,guided,True,True,True,False,analyste réponse aux incidents de sécurité | hacker éthique | administrateur sécurité informatique/administratrice sécurité informatique
+sbert,J18_2,free_text,True,False,False,False,consultant informatique/consultante informatique | administrateur sécurité informatique/administratrice sécurité informatique | administrateur de systèmes informatiques/administratrice de systèmes informatiques
+sbert,J19_1,guided,True,True,True,False,gestionnaire de projet informatique | consultant informatique/consultante informatique | responsable des logiciels
+sbert,J19_2,free_text,True,False,False,False,architecte cloud | consultant informatique/consultante informatique | développeur web/développeuse web
+sbert,J20_1,guided,True,False,True,False,consultant informatique/consultante informatique | gestionnaire de projet informatique | responsable de l’analyse commerciale des technologies de l’information et de la communication
+sbert,J20_2,free_text,True,True,True,False,responsable de l’analyse commerciale des technologies de l’information et de la communication | gestionnaire de projet informatique | consultant informatique/consultante informatique
+sbert,J21_1,guided,True,False,False,False,responsable de l’analyse commerciale des technologies de l’information et de la communication | responsable des logiciels | consultant informatique/consultante informatique
+sbert,J21_2,free_text,True,False,True,False,développeur de logiciels/développeuse de logiciels | architecte d’entreprise
+sbert,J22_1,guided,True,False,True,False,responsable de l’analyse commerciale des technologies de l’information et de la communication | consultant informatique/consultante informatique | architecte d’entreprise
+sbert,J22_2,free_text,True,False,True,False,responsable de l’analyse commerciale des technologies de l’information et de la communication | gestionnaire de projet informatique | consultant informatique/consultante informatique
+sbert,J23_1,guided,True,False,False,False,développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | ingénieur DevOps cloud/ingénieure DevOps cloud
+sbert,J23_2,free_text,True,True,True,False,ingénieur intégration/ingénieure intégration | administrateur de systèmes informatiques/administratrice de systèmes informatiques | consultant informatique/consultante informatique
+sbert,J24_1,guided,True,True,True,False,responsable des logiciels | consultant informatique/consultante informatique | ingénieur intégration/ingénieure intégration
+sbert,J24_2,free_text,True,False,True,False,consultant informatique/consultante informatique | responsable des logiciels | ingénieur intégration/ingénieure intégration
+sbert,R01,rejection,False,False,False,True,
+sbert,R02,rejection,False,False,False,True,
+sbert,R04,rejection,False,False,False,True,
+sbert,R05,rejection,False,False,False,True,
+sbert,R07,rejection,False,False,False,True,
+sbert,R08,rejection,False,False,False,True,
+sbert,R10,rejection,False,False,False,True,
+sbert,R11,rejection,False,False,False,True,
+sbert,R13,rejection,False,False,False,True,
+sbert,R14,rejection,False,False,False,True,
+sbert,R16,rejection,False,False,False,True,
+sbert,R17,rejection,False,False,False,True,
+sbert,P3_block_2,mastery_pair,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | ingénieur DevOps cloud/ingénieure DevOps cloud
+sbert,P3_block_5,mastery_pair,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | ingénieur DevOps cloud/ingénieure DevOps cloud
+sbert,P3_individual_2,mastery_pair,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | développeur de logiciels/développeuse de logiciels
+sbert,P3_individual_5,mastery_pair,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | ingénieur DevOps cloud/ingénieure DevOps cloud
+sbert,P4_block_2,mastery_pair,True,False,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud
+sbert,P4_block_5,mastery_pair,True,False,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur de systèmes informatiques/administratrice de systèmes informatiques
+sbert,P4_individual_2,mastery_pair,True,False,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur de systèmes informatiques/administratrice de systèmes informatiques
+sbert,P4_individual_5,mastery_pair,True,False,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur de systèmes informatiques/administratrice de systèmes informatiques
+sbert,P5_block_2,mastery_pair,True,False,True,False,hacker éthique | analyste réponse aux incidents de sécurité | ingénieur de réseaux informatiques/ingénieure de réseaux informatiques
+sbert,P5_block_5,mastery_pair,True,False,True,False,hacker éthique | analyste réponse aux incidents de sécurité | ingénieur de réseaux informatiques/ingénieure de réseaux informatiques
+sbert,P5_individual_2,mastery_pair,True,False,True,False,analyste réponse aux incidents de sécurité | hacker éthique | ingénieur de réseaux informatiques/ingénieure de réseaux informatiques
+sbert,P5_individual_5,mastery_pair,True,False,True,False,hacker éthique | analyste réponse aux incidents de sécurité | ingénieur de réseaux informatiques/ingénieure de réseaux informatiques
+sbert,P6_block_2,mastery_pair,True,True,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+sbert,P6_block_5,mastery_pair,True,True,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+sbert,P6_individual_2,mastery_pair,True,True,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+sbert,P6_individual_5,mastery_pair,True,True,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+sbert,P7_block_2,mastery_pair,True,True,True,False,développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | développeur web/développeuse web
+sbert,P7_block_5,mastery_pair,True,True,True,False,développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | développeur web/développeuse web
+sbert,P7_individual_2,mastery_pair,True,True,True,False,développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | développeur web/développeuse web
+sbert,P7_individual_5,mastery_pair,True,True,True,False,développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | développeur web/développeuse web
+sbert,M2_0,mixed,True,True,True,False,analyste de données | ingénieur en intelligence artificielle/ingénieure en intelligence artificielle | scientifique des données
+sbert,M2_1,mixed,True,True,True,False,analyste de données | scientifique des données | ingénieur/ingénieure de données
+sbert,M3_0,mixed,True,True,True,False,hacker éthique | analyste réponse aux incidents de sécurité | administrateur sécurité informatique/administratrice sécurité informatique
+sbert,M3_1,mixed,True,False,True,False,administrateur sécurité informatique/administratrice sécurité informatique | administrateur de systèmes informatiques/administratrice de systèmes informatiques | analyste réponse aux incidents de sécurité
+sbert,M4_0,mixed,True,False,True,False,ingénieur/ingénieure de données | administrateur de base de données/administratrice de base de données | concepteur d’entrepôt de données/conceptrice d’entrepôt de données
+sbert,M4_1,mixed,True,False,True,False,ingénieur/ingénieure de données | administrateur de base de données/administratrice de base de données | concepteur d’entrepôt de données/conceptrice d’entrepôt de données
+sbert,M5_0,mixed,True,True,True,False,gestionnaire de projet informatique | développeur de logiciels/développeuse de logiciels | développeur d’interface utilisateur/développeuse d’interface utilisatrice
+sbert,M5_1,mixed,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | développeur d’applications mobiles/développeuse d’applications mobiles
+sbert,O2,orientation,True,True,True,False,analyste de données | ingénieur en intelligence artificielle/ingénieure en intelligence artificielle | scientifique des données
+sbert,O3,orientation,True,True,True,False,hacker éthique | analyste réponse aux incidents de sécurité | administrateur sécurité informatique/administratrice sécurité informatique
+sbert,O4,orientation,True,False,True,False,ingénieur/ingénieure de données | administrateur de base de données/administratrice de base de données | concepteur d’entrepôt de données/conceptrice d’entrepôt de données
+sbert,O5,orientation,True,False,True,False,architecte cloud | consultant informatique/consultante informatique | gestionnaire de projet informatique
+hybrid,J01_1,guided,True,True,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+hybrid,J01_2,free_text,True,True,True,False,analyste de données | ingénieur en intelligence artificielle/ingénieure en intelligence artificielle | scientifique des données
+hybrid,J02_1,guided,True,True,True,False,ingénieur/ingénieure de données | administrateur de base de données/administratrice de base de données | architecte cloud
+hybrid,J02_2,free_text,True,False,True,False,concepteur d’entrepôt de données/conceptrice d’entrepôt de données | ingénieur/ingénieure de données | analyste de données
+hybrid,J03_1,guided,True,False,False,False,ingénieur en intelligence artificielle/ingénieure en intelligence artificielle | testeur de logiciels/testeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles
+hybrid,J03_2,free_text,True,False,False,False,ingénieur/ingénieure de données | analyste de données | administrateur de base de données/administratrice de base de données
+hybrid,J04_1,guided,True,False,True,False,consultant informatique/consultante informatique | ingénieur en intelligence artificielle/ingénieure en intelligence artificielle | administrateur de systèmes informatiques/administratrice de systèmes informatiques
+hybrid,J04_2,free_text,True,False,False,False,architecte d’entreprise | ingénieur de réseaux informatiques/ingénieure de réseaux informatiques | développeur d’applications mobiles/développeuse d’applications mobiles
+hybrid,J05_1,guided,True,False,True,False,ingénieur DevOps cloud/ingénieure DevOps cloud | développeur web/développeuse web | développeur d’interface utilisateur/développeuse d’interface utilisatrice
+hybrid,J05_2,free_text,True,True,True,False,développeur web/développeuse web | gestionnaire de projet informatique | administrateur de base de données/administratrice de base de données
+hybrid,J06_1,guided,True,True,True,False,développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | développeur web/développeuse web
+hybrid,J06_2,free_text,True,False,False,True,
+hybrid,J07_1,guided,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | responsable des logiciels
+hybrid,J07_2,free_text,True,False,False,True,
+hybrid,J08_1,guided,True,True,True,False,développeur d’applications mobiles/développeuse d’applications mobiles | développeur de logiciels/développeuse de logiciels | ingénieur de réseaux informatiques/ingénieure de réseaux informatiques
+hybrid,J08_2,free_text,True,True,True,False,développeur d’applications mobiles/développeuse d’applications mobiles | responsable des logiciels | ingénieur de réseaux informatiques/ingénieure de réseaux informatiques
+hybrid,J09_1,guided,True,True,True,False,testeur de logiciels/testeuse de logiciels | hacker éthique | développeur de logiciels/développeuse de logiciels
+hybrid,J09_2,free_text,True,True,True,False,testeur de logiciels/testeuse de logiciels | hacker éthique | ingénieur de réseaux informatiques/ingénieure de réseaux informatiques
+hybrid,J10_1,guided,True,True,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | consultant informatique/consultante informatique
+hybrid,J10_2,free_text,True,True,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur sécurité informatique/administratrice sécurité informatique
+hybrid,J11_1,guided,True,False,True,False,testeur de logiciels/testeuse de logiciels | ingénieur DevOps cloud/ingénieure DevOps cloud | architecte cloud
+hybrid,J11_2,free_text,True,False,False,False,administrateur de systèmes informatiques/administratrice de systèmes informatiques | consultant informatique/consultante informatique | architecte cloud
+hybrid,J12_1,guided,True,False,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur de systèmes informatiques/administratrice de systèmes informatiques
+hybrid,J12_2,free_text,True,True,True,False,administrateur de systèmes informatiques/administratrice de systèmes informatiques | ingénieur intégration/ingénieure intégration | consultant informatique/consultante informatique
+hybrid,J13_1,guided,True,True,True,False,administrateur de base de données/administratrice de base de données | ingénieur/ingénieure de données | concepteur d’entrepôt de données/conceptrice d’entrepôt de données
+hybrid,J13_2,free_text,True,False,False,True,
+hybrid,J14_1,guided,True,False,True,False,ingénieur/ingénieure de données | administrateur de base de données/administratrice de base de données | concepteur d’entrepôt de données/conceptrice d’entrepôt de données
+hybrid,J14_2,free_text,True,False,False,False,ingénieur de réseaux informatiques/ingénieure de réseaux informatiques | analyste réponse aux incidents de sécurité | gestionnaire de projet informatique
+hybrid,J15_1,guided,True,True,True,False,ingénieur de réseaux informatiques/ingénieure de réseaux informatiques | analyste réponse aux incidents de sécurité | hacker éthique
+hybrid,J15_2,free_text,True,True,True,False,ingénieur de réseaux informatiques/ingénieure de réseaux informatiques | ingénieur intégration/ingénieure intégration | administrateur de systèmes informatiques/administratrice de systèmes informatiques
+hybrid,J16_1,guided,True,True,True,False,hacker éthique | analyste réponse aux incidents de sécurité | administrateur sécurité informatique/administratrice sécurité informatique
+hybrid,J16_2,free_text,True,True,True,False,hacker éthique | analyste réponse aux incidents de sécurité | administrateur sécurité informatique/administratrice sécurité informatique
+hybrid,J17_1,guided,True,True,True,False,administrateur sécurité informatique/administratrice sécurité informatique | analyste réponse aux incidents de sécurité | hacker éthique
+hybrid,J17_2,free_text,True,True,True,False,administrateur sécurité informatique/administratrice sécurité informatique | hacker éthique | analyste réponse aux incidents de sécurité
+hybrid,J18_1,guided,True,True,True,False,analyste réponse aux incidents de sécurité | hacker éthique | administrateur sécurité informatique/administratrice sécurité informatique
+hybrid,J18_2,free_text,True,False,True,False,consultant informatique/consultante informatique | administrateur sécurité informatique/administratrice sécurité informatique | analyste réponse aux incidents de sécurité
+hybrid,J19_1,guided,True,True,True,False,gestionnaire de projet informatique | consultant informatique/consultante informatique | responsable des logiciels
+hybrid,J19_2,free_text,True,False,False,False,consultant informatique/consultante informatique | architecte cloud | administrateur de systèmes informatiques/administratrice de systèmes informatiques
+hybrid,J20_1,guided,True,False,True,False,consultant informatique/consultante informatique | gestionnaire de projet informatique | responsable de l’analyse commerciale des technologies de l’information et de la communication
+hybrid,J20_2,free_text,True,True,True,False,responsable de l’analyse commerciale des technologies de l’information et de la communication | consultant informatique/consultante informatique | gestionnaire de projet informatique
+hybrid,J21_1,guided,True,False,True,False,responsable de l’analyse commerciale des technologies de l’information et de la communication | architecte d’entreprise | responsable des logiciels
+hybrid,J21_2,free_text,True,True,True,False,architecte d’entreprise | ingénieur intégration/ingénieure intégration | développeur de logiciels/développeuse de logiciels
+hybrid,J22_1,guided,True,False,True,False,responsable de l’analyse commerciale des technologies de l’information et de la communication | consultant informatique/consultante informatique | gestionnaire de projet informatique
+hybrid,J22_2,free_text,True,False,False,False,responsable de l’analyse commerciale des technologies de l’information et de la communication | analyste réponse aux incidents de sécurité | gestionnaire de projet informatique
+hybrid,J23_1,guided,True,False,False,False,ingénieur DevOps cloud/ingénieure DevOps cloud | développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles
+hybrid,J23_2,free_text,True,True,True,False,ingénieur intégration/ingénieure intégration | administrateur de systèmes informatiques/administratrice de systèmes informatiques | consultant informatique/consultante informatique
+hybrid,J24_1,guided,True,False,False,False,consultant informatique/consultante informatique | gestionnaire de projet informatique | ingénieur intégration/ingénieure intégration
+hybrid,J24_2,free_text,True,True,True,False,responsable des logiciels | ingénieur intégration/ingénieure intégration | développeur de logiciels/développeuse de logiciels
+hybrid,R01,rejection,False,False,False,True,
+hybrid,R02,rejection,False,False,False,True,
+hybrid,R04,rejection,False,False,False,True,
+hybrid,R05,rejection,False,False,False,True,
+hybrid,R07,rejection,False,False,False,True,
+hybrid,R08,rejection,False,False,False,True,
+hybrid,R10,rejection,False,False,False,True,
+hybrid,R11,rejection,False,False,False,True,
+hybrid,R13,rejection,False,False,False,True,
+hybrid,R14,rejection,False,False,False,True,
+hybrid,R16,rejection,False,False,False,True,
+hybrid,R17,rejection,False,False,False,True,
+hybrid,P3_block_2,mastery_pair,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | développeur de logiciels/développeuse de logiciels
+hybrid,P3_block_5,mastery_pair,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | développeur de logiciels/développeuse de logiciels
+hybrid,P3_individual_2,mastery_pair,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | développeur de logiciels/développeuse de logiciels
+hybrid,P3_individual_5,mastery_pair,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | développeur web/développeuse web | ingénieur DevOps cloud/ingénieure DevOps cloud
+hybrid,P4_block_2,mastery_pair,True,False,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur sécurité informatique/administratrice sécurité informatique
+hybrid,P4_block_5,mastery_pair,True,False,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur sécurité informatique/administratrice sécurité informatique
+hybrid,P4_individual_2,mastery_pair,True,False,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | administrateur sécurité informatique/administratrice sécurité informatique
+hybrid,P4_individual_5,mastery_pair,True,False,True,False,architecte cloud | ingénieur DevOps cloud/ingénieure DevOps cloud | analyste réponse aux incidents de sécurité
+hybrid,P5_block_2,mastery_pair,True,True,True,False,ingénieur de réseaux informatiques/ingénieure de réseaux informatiques | analyste réponse aux incidents de sécurité | hacker éthique
+hybrid,P5_block_5,mastery_pair,True,True,True,False,ingénieur de réseaux informatiques/ingénieure de réseaux informatiques | analyste réponse aux incidents de sécurité | hacker éthique
+hybrid,P5_individual_2,mastery_pair,True,True,True,False,ingénieur de réseaux informatiques/ingénieure de réseaux informatiques | analyste réponse aux incidents de sécurité | hacker éthique
+hybrid,P5_individual_5,mastery_pair,True,True,True,False,ingénieur de réseaux informatiques/ingénieure de réseaux informatiques | analyste réponse aux incidents de sécurité | hacker éthique
+hybrid,P6_block_2,mastery_pair,True,True,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+hybrid,P6_block_5,mastery_pair,True,True,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+hybrid,P6_individual_2,mastery_pair,True,True,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+hybrid,P6_individual_5,mastery_pair,True,True,True,False,analyste de données | ingénieur/ingénieure de données | scientifique des données
+hybrid,P7_block_2,mastery_pair,True,True,True,False,développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | ingénieur DevOps cloud/ingénieure DevOps cloud
+hybrid,P7_block_5,mastery_pair,True,True,True,False,développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | ingénieur DevOps cloud/ingénieure DevOps cloud
+hybrid,P7_individual_2,mastery_pair,True,False,True,False,ingénieur DevOps cloud/ingénieure DevOps cloud | développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles
+hybrid,P7_individual_5,mastery_pair,True,True,True,False,développeur de logiciels/développeuse de logiciels | développeur d’applications mobiles/développeuse d’applications mobiles | ingénieur DevOps cloud/ingénieure DevOps cloud
+hybrid,M2_0,mixed,True,False,True,False,consultant informatique/consultante informatique | analyste de données | ingénieur en intelligence artificielle/ingénieure en intelligence artificielle
+hybrid,M2_1,mixed,True,True,True,False,analyste de données | scientifique des données | ingénieur/ingénieure de données
+hybrid,M3_0,mixed,True,True,True,False,hacker éthique | analyste réponse aux incidents de sécurité | administrateur sécurité informatique/administratrice sécurité informatique
+hybrid,M3_1,mixed,True,False,True,False,administrateur sécurité informatique/administratrice sécurité informatique | administrateur de systèmes informatiques/administratrice de systèmes informatiques | analyste réponse aux incidents de sécurité
+hybrid,M4_0,mixed,True,False,True,False,ingénieur/ingénieure de données | administrateur de base de données/administratrice de base de données | concepteur d’entrepôt de données/conceptrice d’entrepôt de données
+hybrid,M4_1,mixed,True,False,False,False,concepteur d’entrepôt de données/conceptrice d’entrepôt de données | ingénieur en intelligence artificielle/ingénieure en intelligence artificielle | ingénieur/ingénieure de données
+hybrid,M5_0,mixed,True,True,True,False,gestionnaire de projet informatique | responsable des logiciels | consultant informatique/consultante informatique
+hybrid,M5_1,mixed,True,True,True,False,développeur d’interface utilisateur/développeuse d’interface utilisatrice | responsable des logiciels | développeur web/développeuse web
+hybrid,O2,orientation,True,True,True,False,analyste de données | ingénieur en intelligence artificielle/ingénieure en intelligence artificielle | scientifique des données
+hybrid,O3,orientation,True,True,True,False,hacker éthique | analyste réponse aux incidents de sécurité | administrateur sécurité informatique/administratrice sécurité informatique
+hybrid,O4,orientation,True,False,True,False,ingénieur/ingénieure de données | administrateur de base de données/administratrice de base de données | concepteur d’entrepôt de données/conceptrice d’entrepôt de données
+hybrid,O5,orientation,True,True,True,False,gestionnaire de projet informatique | consultant informatique/consultante informatique | responsable des logiciels

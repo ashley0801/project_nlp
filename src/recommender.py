@@ -48,59 +48,150 @@ def positive_texts(responses):
     clauses = [part.strip() for text in texts for part in re.split(r'(?<=[.!?;])\s+|\bmais\b', text, flags=re.I) if part.strip()]
     return [part for part in clauses if not NEGATIVE.search(part)]
 
-def semantic_scores(responses):
-    texts = positive_texts(responses)
-    skills, _, skill_vectors, _ = _load()
-    result = skills[['skill_id','skill_name','block']].copy()
-    if not texts:
-        result['similarity'] = -1.0
-        result['matched_response'] = ''
+# Configuration issue du notebook 07. Les scores ne sont pas des probabilités.
+LOW, HIGH = .50, .75
+WEIGHTS = {'essential': 3., 'optional': 1.}
+MIN_JOB_SCORE, MIN_EVIDENCE = 0., .45
+BLOCKS = dict(zip(['data_analysis','machine_learning','data_engineering','software_development','cloud_devops','cybersecurity','project_management','soft_skills'], ['Data Analysis et statistiques','IA et Machine Learning','Data Engineering et bases de données','Développement logiciel','Cloud, systèmes et DevOps','Cybersécurité et réseaux','Gestion de projet et analyse métier','Compétences transversales']))
+FACTORS = [0., .25, .50, .75, 1.]
+
+def _factor(level):
+    if level is None: return 1.
+    if type(level) is not int or not 1 <= level <= 5:
+        raise ValueError('Niveau attendu : entier de 1 à 5 ou null.')
+    return FACTORS[level-1]
+
+def evidence_rows(responses=None, profile=None):
+    """Profil structuré prioritaire : évite le double comptage des textes aplatis."""
+    rows = []
+    def add(text, level=None, block=None, label='text'):
+        factor = _factor(level)
+        if text and text.strip():
+            rows.extend((t,factor,block,label,level) for t in positive_texts([text]))
+    if profile is None:
+        if isinstance(responses,str): responses=[responses]
+        for text in responses or []: add(text)
+    else:
+        blocks=profile.get('blocks',[])
+        seen=set()
+        for i,b in enumerate(blocks):
+            bid=b.get('id')
+            if not bid or bid not in BLOCKS or bid in seen:
+                raise ValueError('Chaque bloc doit avoir un id connu et unique.')
+            seen.add(bid)
+            level=b.get('level'); _factor(level)
+            tools=b.get('tools',[]); activities=b.get('activities',[])
+            if level==1 and (tools or activities or b.get('guidedAnswer')=='Oui' or b.get('text','').strip()):
+                raise ValueError('Bloc sans connaissance mais avec preuves : '+bid)
+            add(b.get('text',''),level,bid)
+            for a in activities:
+                add(f"J'ai déjà réalisé cette activité : {a}.",b.get('activity_levels',{}).get(a,level),bid,a)
+            for t in tools:
+                add(f"J'ai déjà utilisé {t} dans le domaine suivant : {BLOCKS[bid]}.",b.get('tool_levels',{}).get(t,level),bid,t)
+    return list(dict.fromkeys(rows))
+
+@lru_cache(maxsize=1)
+def _lexical():
+    from sklearn.feature_extraction.text import TfidfVectorizer
+    skills=_load()[0]
+    corpus=(skills.skill_name.fillna('')+'. '+skills.skill_description.fillna('')).map(normalize).tolist()
+    tf=TfidfVectorizer(ngram_range=(1,2),token_pattern=r'(?u)\b\w+\b')
+    return tf,tf.fit_transform(corpus)
+
+def semantic_scores(responses=None, *, profile=None, method='sbert', low=LOW):
+    if method not in ('sbert','hybrid'): raise ValueError('Méthode inconnue.')
+    rows=evidence_rows(responses,profile)
+    skills,_,vectors,_=_load()
+    result=skills[['skill_id','skill_name','block']].copy()
+    if not rows:
+        for k,v in dict(similarity=-1.,coverage=0.,matched_response='',proof=False,mastery_level=None,source_block=None).items(): result[k]=v
         return result
-    similarity = encode(texts) @ skill_vectors.T
-    result['similarity'] = similarity.max(axis=0).clip(-1,1)
-    result['matched_response'] = np.array(texts)[similarity.argmax(axis=0)]
+    texts=[r[0] for r in rows]; f=np.array([r[1] for r in rows])
+    sim=(encode(texts)@vectors.T).clip(-1,1)
+    per=np.clip((sim-low)/(HIGH-low),0,1)
+    if method=='hybrid':
+        tf,T=_lexical(); lex=(tf.transform(texts)@T.T).toarray()
+        per=.75*per+.25*np.clip(lex/.20,0,1)
+    per*=f[:,None]
+    idx=per.argmax(axis=0); col=np.arange(len(skills))
+    result['coverage']=per[idx,col]
+    result['similarity']=sim[idx,col]
+    result['matched_response']=[rows[i][0] for i in idx]
+    result['mastery_level']=[rows[i][4] for i in idx]
+    result['source_block']=[rows[i][2] for i in idx]
+    result['proof']=((sim>=MIN_EVIDENCE)&(f[:,None]>0)).any(axis=0)
     return result
 
+def compute_scores(responses=None, *, profile=None, method='sbert', legacy=False):
+    scores=semantic_scores(responses,profile=profile,method=method,low=.30 if legacy else LOW)
+    reference=_load()[1]
+    detail=reference.merge(scores.drop(columns=['skill_name','block']),on='skill_id',validate='many_to_one')
+    detail['weight']=detail.relation_type.map({'essential':2.,'optional':1.} if legacy else WEIGHTS)
+    detail['weighted']=detail.coverage*detail.weight
+    keys=['occupation_id','occupation_name']
+    by_block=detail.groupby(keys+['block'],as_index=False).agg(weighted=('weighted','sum'),weight=('weight','sum'))
+    by_block['score']=by_block.weighted/by_block.weight
+    jobs=by_block.groupby(keys,as_index=False).agg(weighted=('weighted','sum'),weight=('weight','sum'))
+    jobs['score']=jobs.weighted/jobs.weight
+    jobs=jobs.sort_values(['score','occupation_name','occupation_id'],ascending=[False,True,True]).reset_index(drop=True)
+    return scores,detail,by_block,jobs
 
-LOW, HIGH = 0.30, 0.75
-WEIGHTS = {'essential': 2.0, 'optional': 1.0}
+def affinity_scores(profile,detail):
+    if profile is None: return {}
+    p=profile.get('preferences',{}); interests=set(p.get('interests',[])); interests={BLOCKS.get(x,x) for x in interests}
+    goal=p.get('career_goals','').strip(); d=detail.copy(); parts=[]
+    denom=d.groupby('occupation_id').weight.sum()
+    if interests.intersection(BLOCKS.values()):
+        parts.append((d.weight*d.block.isin(interests)).groupby(d.occupation_id).sum()/denom)
+    if goal:
+        skills,_,vectors,_=_load(); sim=(encode([goal])@vectors.T)[0]
+        cov=dict(zip(skills.skill_id,np.clip((sim-.30)/.45,0,1)))
+        parts.append((d.weight*d.skill_id.map(cov)).groupby(d.occupation_id).sum()/denom)
+    return pd.concat(parts,axis=1).mean(axis=1).to_dict() if parts else {}
 
-def compute_scores(responses):
-    scores = semantic_scores(responses)
-    scores['coverage'] = ((scores.similarity - LOW)/(HIGH-LOW)).clip(0,1)
-    reference = _load()[1]
-    detail = reference.merge(scores[['skill_id','similarity','coverage','matched_response']], on='skill_id', validate='many_to_one')
-    detail['weight'] = detail.relation_type.map(WEIGHTS)
-    detail['weighted'] = detail.coverage * detail.weight
-    keys = ['occupation_id','occupation_name']
-    by_block = detail.groupby(keys+['block'], as_index=False).agg(weighted=('weighted','sum'), weight=('weight','sum'))
-    by_block['score'] = by_block.weighted / by_block.weight
-    jobs = by_block.groupby(keys, as_index=False).agg(weighted=('weighted','sum'), weight=('weight','sum'))
-    jobs['score'] = jobs.weighted/jobs.weight
-    jobs = jobs.sort_values(['score','occupation_id'], ascending=[False,True]).reset_index(drop=True)
-    return scores, detail, by_block, jobs
-
-
-MIN_JOB_SCORE = 0.05
-MIN_EVIDENCE = 0.45
-
-def recommend_jobs(responses, top_k=3):
-    scores, detail, by_block, jobs = compute_scores(responses)
-    results = []
+def recommend_jobs(responses=None, top_k=3, *, profile=None, method='sbert', ranking='coverage', legacy=False):
+    """Compatible recommend_jobs(list[str]); profil facultatif, hybride explicite."""
+    if ranking not in ('coverage','orientation'): raise ValueError('Classement inconnu.')
+    if legacy and (profile is not None or method!='sbert'): raise ValueError('Mode historique réservé aux textes SBERT.')
+    if not evidence_rows(responses,profile): return []
+    scores,detail,by_block,jobs=compute_scores(responses,profile=profile,method=method,legacy=legacy)
+    affinity=affinity_scores(profile,detail)
+    jobs['affinity']=jobs.occupation_id.map(affinity)
+    jobs['orientation']=np.where(jobs.affinity.notna(),.85*jobs.score+.15*jobs.affinity,jobs.score)
+    if ranking=='orientation': jobs=jobs.sort_values(['orientation','occupation_name'],ascending=[False,True])
+    results=[]
     for job in jobs.itertuples(index=False):
-        if len(results) >= top_k or job.score < MIN_JOB_SCORE:
-            break
-        d = detail[detail.occupation_id == job.occupation_id]
-        strongest = d[d.similarity >= MIN_EVIDENCE].nlargest(3,'similarity')
-        if strongest.empty:
-            continue
-        gaps = d[(d.relation_type == 'essential') & (d.coverage < 0.5)].nsmallest(3,'coverage')
-        strengths = strongest.skill_name.tolist()
-        missing = gaps.skill_name.tolist()
-        bs = by_block[by_block.occupation_id == job.occupation_id]
-        explanation = ('Correspondances principales : ' + ', '.join(strengths) if strengths else 'Aucune correspondance suffisamment documentée.')
-        if missing:
-            explanation += '. Compétences essentielles à documenter : ' + ', '.join(missing)
-        results.append({'occupation_id': job.occupation_id, 'job': job.occupation_name, 'rank': len(results)+1, 'score': round(float(job.score)*100,2), 'block_scores': {r.block: round(float(r.score)*100,2) for r in bs.itertuples()}, 'strengths': strengths, 'gaps': missing, 'evidence': strongest[['skill_name','similarity','matched_response']].to_dict('records'), 'explanation': explanation})
-    return results
+        if len(results)>=top_k: break
+        min_score = (
+            0.05 if legacy
+            else 0.005 if method == "sbert"
+            else MIN_JOB_SCORE
+            )
 
+        if job.score <= 0 or job.score < min_score:
+            continue
+        d=detail[detail.occupation_id==job.occupation_id]
+        if not d.proof.any(): continue
+        # Une compétence transversale seule ne justifie pas un métier informatique.
+        # Le mode hybride doit aussi disposer d'une preuve sémantique du domaine.
+        if not legacy:
+            domain_proof = (
+                d.block.isin([name for key, name in BLOCKS.items() if key != 'soft_skills'])
+                & (d.coverage > 0)
+                & (d.similarity > LOW)
+                & d.proof
+            )
+            if not domain_proof.any():
+                continue
+        strongest=d[(d.coverage>0)&(d.similarity>=MIN_EVIDENCE)].nlargest(3,'coverage')
+        if strongest.empty: continue
+        gaps=d[(d.relation_type=='essential')&(d.coverage<.5)].nsmallest(3,'coverage')
+        strengths=strongest.skill_name.tolist(); missing=gaps.skill_name.tolist()
+        bs=by_block[by_block.occupation_id==job.occupation_id]
+        ev=[]
+        for r in strongest.itertuples():
+            ev.append(dict(skill_name=r.skill_name,similarity=float(r.similarity),matched_response=r.matched_response,coverage=float(r.coverage),mastery_level=None if pd.isna(r.mastery_level) else int(r.mastery_level),source_block=r.source_block))
+        explanation='Correspondances principales : '+', '.join(strengths)
+        if missing: explanation+='. Compétences essentielles à documenter : '+', '.join(missing)
+        results.append(dict(occupation_id=job.occupation_id,job=job.occupation_name,rank=len(results)+1,score=round(float(job.score)*100,2),coverage_score=round(float(job.score)*100,2),affinity_score=None if pd.isna(job.affinity) else round(float(job.affinity)*100,2),orientation_score=round(float(job.orientation)*100,2),method=method,ranking=ranking,block_scores={r.block:round(float(r.score)*100,2) for r in bs.itertuples()},strengths=strengths,gaps=missing,evidence=ev,explanation=explanation))
+    return results

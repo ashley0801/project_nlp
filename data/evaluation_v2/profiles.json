@@ -1,0 +1,2053 @@
+[
+  {
+    "case": "V01",
+    "split": "validation",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": 4,
+          "text": "Je synthétise les ventes mensuelles et explique les écarts.",
+          "tools": [
+            "Excel",
+            "SQL"
+          ],
+          "activities": [
+            "Créer des tableaux de bord"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": 2,
+          "text": "Je découvre les modèles prédictifs.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [
+          "IA et Machine Learning"
+        ],
+        "career_goals": "Construire des modèles statistiques prédictifs",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "analyste de données",
+    "desired": "scientifique des données"
+  },
+  {
+    "case": "V02",
+    "split": "validation",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": 2,
+          "text": "Je réalise quelques graphiques.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": 5,
+          "text": "Je maintiens des flux batch entre plusieurs systèmes.",
+          "tools": [
+            "Apache Spark",
+            "Airflow"
+          ],
+          "activities": [
+            "Construire des pipelines ETL ou ELT"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "ingénieur/ingénieure de données",
+    "desired": null
+  },
+  {
+    "case": "V03",
+    "split": "validation",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": 4,
+          "text": "Je crée des pages web et leurs interactions.",
+          "tools": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "activities": [
+            "Développer des applications web"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": 2,
+          "text": "Je découvre Docker.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [
+          "Cloud, systèmes et DevOps"
+        ],
+        "career_goals": "Automatiser les mises en production",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "développeur web/développeuse web",
+    "desired": "ingénieur DevOps cloud/ingénieure DevOps cloud"
+  },
+  {
+    "case": "V04",
+    "split": "validation",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": 4,
+          "text": "Je recherche les défauts de sécurité dans des audits autorisés.",
+          "tools": [
+            "Burp Suite"
+          ],
+          "activities": [
+            "Identifier des vulnérabilités"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "hacker éthique",
+    "desired": null
+  },
+  {
+    "case": "V05",
+    "split": "validation",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": 2,
+          "text": "Je fais des petits scripts.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": 4,
+          "text": "Je gère la livraison continue et les conteneurs.",
+          "tools": [
+            "Docker",
+            "Kubernetes"
+          ],
+          "activities": [
+            "Construire des pipelines CI/CD"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "ingénieur DevOps cloud/ingénieure DevOps cloud",
+    "desired": null
+  },
+  {
+    "case": "V06",
+    "split": "validation",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": 3,
+          "text": "Je réalise des statistiques descriptives.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": 4,
+          "text": "Je compare des modèles pour prévoir les ventes.",
+          "tools": [
+            "Scikit-learn"
+          ],
+          "activities": [
+            "Évaluer les performances de modèles"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [
+          "IA et Machine Learning"
+        ],
+        "career_goals": "Concevoir et déployer des réseaux de neurones",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "scientifique des données",
+    "desired": "ingénieur en intelligence artificielle/ingénieure en intelligence artificielle"
+  },
+  {
+    "case": "V07",
+    "split": "validation",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": 4,
+          "text": "Je restaure les sauvegardes et règle les index de bases relationnelles.",
+          "tools": [
+            "PostgreSQL"
+          ],
+          "activities": [
+            "Optimiser des requêtes"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "administrateur de base de données/administratrice de base de données",
+    "desired": null
+  },
+  {
+    "case": "V08",
+    "split": "validation",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "Je cultive des légumes et prépare des repas.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": null,
+    "desired": null
+  },
+  {
+    "case": "V09",
+    "split": "validation",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "Apprendre Python",
+        "work_environment": ""
+      }
+    },
+    "current": null,
+    "desired": null
+  },
+  {
+    "case": "V10",
+    "split": "validation",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": 4,
+          "text": "Je définis le calendrier, le budget et les responsabilités du projet informatique.",
+          "tools": [
+            "Jira"
+          ],
+          "activities": [
+            "Coordonner une équipe"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "gestionnaire de projet informatique",
+    "desired": null
+  },
+  {
+    "case": "T01",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": 5,
+          "text": "Je construis des indicateurs de marge et présente les résultats aux équipes.",
+          "tools": [
+            "Power BI",
+            "Pandas"
+          ],
+          "activities": [
+            "Interpréter des indicateurs de performance"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": 2,
+          "text": "Je commence à découvrir les pipelines.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [
+          "Data Engineering et bases de données"
+        ],
+        "career_goals": "Industrialiser les flux de données distribués",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "analyste de données",
+    "desired": "ingénieur/ingénieure de données"
+  },
+  {
+    "case": "T02",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": 2,
+          "text": "Je suis un tutoriel de classification.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": 4,
+          "text": "Je transforme des millions de lignes et automatise leur chargement quotidien.",
+          "tools": [
+            "S3",
+            "dbt",
+            "Apache Spark"
+          ],
+          "activities": [
+            "Intégrer plusieurs sources de données"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [
+          "IA et Machine Learning"
+        ],
+        "career_goals": "Déployer des modèles de deep learning",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "ingénieur/ingénieure de données",
+    "desired": "ingénieur en intelligence artificielle/ingénieure en intelligence artificielle"
+  },
+  {
+    "case": "T03",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": 5,
+          "text": "Je crée des composants graphiques accessibles et des écrans réactifs.",
+          "tools": [
+            "React",
+            "CSS"
+          ],
+          "activities": [
+            "Développer des interfaces utilisateur"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "développeur d’interface utilisateur/développeuse d’interface utilisatrice",
+    "desired": null
+  },
+  {
+    "case": "T04",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": 4,
+          "text": "Je prépare des scénarios de validation et reproduis les anomalies avant livraison.",
+          "tools": [
+            "Git"
+          ],
+          "activities": [
+            "Réaliser des tests logiciels"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "testeur de logiciels/testeuse de logiciels",
+    "desired": null
+  },
+  {
+    "case": "T05",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": 5,
+          "text": "Je définis une infrastructure distante redondante et dimensionne les services.",
+          "tools": [
+            "AWS",
+            "Terraform"
+          ],
+          "activities": [
+            "Gérer des ressources cloud"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "architecte cloud",
+    "desired": null
+  },
+  {
+    "case": "T06",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": 4,
+          "text": "Je configure le routage et contrôle la connectivité entre sites.",
+          "tools": [
+            "Cisco Packet Tracer",
+            "Wireshark"
+          ],
+          "activities": [
+            "Configurer des réseaux informatiques"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "ingénieur de réseaux informatiques/ingénieure de réseaux informatiques",
+    "desired": null
+  },
+  {
+    "case": "T07",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": 2,
+          "text": "Je fais quelques graphiques.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": 5,
+          "text": "Je entraîne et mets en service des réseaux de reconnaissance visuelle.",
+          "tools": [
+            "PyTorch",
+            "OpenCV"
+          ],
+          "activities": [
+            "Développer des réseaux de neurones"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "ingénieur en intelligence artificielle/ingénieure en intelligence artificielle",
+    "desired": null
+  },
+  {
+    "case": "T08",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "Je surveille la réplication des bases et restaure les données après incident.",
+          "tools": [
+            "MySQL"
+          ],
+          "activities": [
+            "Optimiser des requêtes"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "administrateur de base de données/administratrice de base de données",
+    "desired": null
+  },
+  {
+    "case": "T09",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": 4,
+          "text": "Je programme des services métiers et corrige leurs erreurs.",
+          "tools": [
+            "Java",
+            "Git"
+          ],
+          "activities": [
+            "Programmer des services backend"
+          ],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [
+          "Gestion de projet et analyse métier"
+        ],
+        "career_goals": "Piloter les équipes et les budgets des projets informatiques",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": "développeur de logiciels/développeuse de logiciels",
+    "desired": "gestionnaire de projet informatique"
+  },
+  {
+    "case": "T10",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "Je peins des paysages à l’aquarelle et je fabrique des poteries.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": null,
+    "desired": null
+  },
+  {
+    "case": "T11",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": 1,
+          "text": "Je ne maîtrise pas les réseaux neuronaux.",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "",
+        "work_environment": ""
+      }
+    },
+    "current": null,
+    "desired": null
+  },
+  {
+    "case": "T12",
+    "split": "test",
+    "profile": {
+      "general": {},
+      "blocks": [
+        {
+          "id": "data_analysis",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "machine_learning",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "data_engineering",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "software_development",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cloud_devops",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "cybersecurity",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "project_management",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        },
+        {
+          "id": "soft_skills",
+          "level": null,
+          "text": "",
+          "tools": [],
+          "activities": [],
+          "contexts": [],
+          "guidedAnswer": ""
+        }
+      ],
+      "preferences": {
+        "interests": [],
+        "career_goals": "",
+        "learning_goals": "Apprendre Kubernetes et Spark",
+        "work_environment": ""
+      }
+    },
+    "current": null,
+    "desired": null
+  }
+]

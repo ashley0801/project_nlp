@@ -1,0 +1,49 @@
+{
+  "V1 SBERT initial": [
+    {
+      "scheme": "none",
+      "low": 0.3,
+      "essential": 2,
+      "minimum": 0.05
+    },
+    0
+  ],
+  "V2 SBERT calibré": [
+    {
+      "scheme": "none",
+      "low": 0.5,
+      "essential": 3,
+      "minimum": 0
+    },
+    0
+  ],
+  "V3 SBERT maîtrise": [
+    {
+      "scheme": "none",
+      "low": 0.5,
+      "essential": 3,
+      "minimum": 0
+    },
+    0
+  ],
+  "V4 SBERT enrichi": [
+    {
+      "scheme": "none",
+      "low": 0.5,
+      "essential": 3,
+      "minimum": 0
+    },
+    0.15
+  ],
+  "V5 Hybride expérimental": [
+    {
+      "scheme": "none",
+      "low": 0.5,
+      "essential": 3,
+      "minimum": 0,
+      "alpha": 0.5,
+      "lexical_high": 0.2
+    },
+    0.15
+  ]
+}
