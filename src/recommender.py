@@ -48,15 +48,27 @@ def positive_texts(responses):
     clauses = [part.strip() for text in texts for part in re.split(r'(?<=[.!?;])\s+|\bmais\b', text, flags=re.I) if part.strip()]
     return [part for part in clauses if not NEGATIVE.search(part)]
 
-def semantic_scores(responses):
+def _notify(progress, step, message):
+    if progress is not None:
+        progress(step, message)
+
+
+def semantic_scores(responses, progress=None):
+    _notify(progress, 1, "Préparation des réponses")
     texts = positive_texts(responses)
+    _notify(progress, 2, "Chargement de SBERT et du référentiel ESCO")
     skills, _, skill_vectors, _ = _load()
     result = skills[['skill_id','skill_name','block']].copy()
     if not texts:
+        _notify(progress, 3, "Aucun texte affirmatif à encoder")
+        _notify(progress, 4, "Aucune comparaison sémantique nécessaire")
         result['similarity'] = -1.0
         result['matched_response'] = ''
         return result
-    similarity = encode(texts) @ skill_vectors.T
+    _notify(progress, 3, "Encodage sémantique du profil")
+    user_vectors = encode(texts)
+    _notify(progress, 4, "Comparaison des vecteurs par similarité cosinus")
+    similarity = user_vectors @ skill_vectors.T
     result['similarity'] = similarity.max(axis=0).clip(-1,1)
     result['matched_response'] = np.array(texts)[similarity.argmax(axis=0)]
     return result
@@ -65,8 +77,9 @@ def semantic_scores(responses):
 LOW, HIGH = 0.30, 0.75
 WEIGHTS = {'essential': 2.0, 'optional': 1.0}
 
-def compute_scores(responses):
-    scores = semantic_scores(responses)
+def compute_scores(responses, progress=None):
+    scores = semantic_scores(responses, progress=progress)
+    _notify(progress, 5, "Calcul de la couverture et classement des métiers")
     scores['coverage'] = ((scores.similarity - LOW)/(HIGH-LOW)).clip(0,1)
     reference = _load()[1]
     detail = reference.merge(scores[['skill_id','similarity','coverage','matched_response']], on='skill_id', validate='many_to_one')
@@ -84,8 +97,10 @@ def compute_scores(responses):
 MIN_JOB_SCORE = 0.05
 MIN_EVIDENCE = 0.45
 
-def recommend_jobs(responses, top_k=3):
-    scores, detail, by_block, jobs = compute_scores(responses)
+def recommend_jobs(responses, top_k=3, progress=None):
+    """Retourne les recommandations ; callback progress(step, message) facultatif."""
+    scores, detail, by_block, jobs = compute_scores(responses, progress=progress)
+    _notify(progress, 6, "Construction des explications")
     results = []
     for job in jobs.itertuples(index=False):
         if len(results) >= top_k or job.score < MIN_JOB_SCORE:
@@ -102,5 +117,6 @@ def recommend_jobs(responses, top_k=3):
         if missing:
             explanation += '. Compétences essentielles à documenter : ' + ', '.join(missing)
         results.append({'occupation_id': job.occupation_id, 'job': job.occupation_name, 'rank': len(results)+1, 'score': round(float(job.score)*100,2), 'block_scores': {r.block: round(float(r.score)*100,2) for r in bs.itertuples()}, 'strengths': strengths, 'gaps': missing, 'evidence': strongest[['skill_name','similarity','matched_response']].to_dict('records'), 'explanation': explanation})
+    _notify(progress, 7, "Analyse terminée")
     return results
 
