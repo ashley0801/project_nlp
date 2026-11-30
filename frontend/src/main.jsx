@@ -28,6 +28,8 @@ import {
     preferences
 } from './questions';
 
+import CVUpload from './components/CVUpload';
+
 import './style.css';
 
 
@@ -77,6 +79,9 @@ const TOTAL_STEPS = labels.length;
 const PREFERENCES_STEP = blocks.length + 1;
 const SUMMARY_STEP = blocks.length + 2;
 const RESULTS_STEP = blocks.length + 3;
+
+const HOME_STEP = -1;
+const CV_UPLOAD_STEP = -2;
 
 
 // 5. COMPOSANT DE SELECTION MULTIPLE
@@ -149,12 +154,13 @@ function App() {
 
     // 7.1. ETATS DE L'APPLICATION
 
-    const [step, setStep] = useState(-1);
+    const [step, setStep] = useState(HOME_STEP);
     const [profile, setProfile] = useState(initialProfile);
     const [results, setResults] = useState([]);
     const [busy, setBusy] = useState(false);
     const [error, setError] = useState('');
     const [selected, setSelected] = useState(0);
+    const [cvImported, setCvImported] = useState(false);
 
 
     // 7.2. NAVIGATION ENTRE LES ETAPES
@@ -170,7 +176,25 @@ function App() {
     };
 
 
-    // 7.3. MISE A JOUR DES INFORMATIONS GENERALES
+    // 7.3. RECEPTION DU PROFIL GENERE PAR L'AGENT
+
+    const handleCVSuccess = importedProfile => {
+
+        setProfile(importedProfile);
+
+        setResults([]);
+
+        setSelected(0);
+
+        setError('');
+
+        setCvImported(true);
+
+        goToStep(0);
+    };
+
+
+    // 7.4. MISE A JOUR DES INFORMATIONS GENERALES
 
     const updateGeneral = (key, value) => {
         setProfile(previousProfile => ({
@@ -184,7 +208,7 @@ function App() {
     };
 
 
-    // 7.4. MISE A JOUR DES BLOCS DE COMPETENCES
+    // 7.5. MISE A JOUR DES BLOCS DE COMPETENCES
 
     const updateBlock = (index, changes) => {
         setProfile(previousProfile => ({
@@ -200,7 +224,7 @@ function App() {
     };
 
 
-    // 7.5. MISE A JOUR DES PREFERENCES
+    // 7.6. MISE A JOUR DES PREFERENCES
 
     const updatePreference = (key, value) => {
         setProfile(previousProfile => ({
@@ -214,7 +238,7 @@ function App() {
     };
 
 
-    // 7.6. PREPARATION DES REPONSES POUR LE NLP
+    // 7.7. PREPARATION DES REPONSES POUR LE NLP
 
     const prepareResponses = () => {
         const responses = [];
@@ -251,7 +275,7 @@ function App() {
     };
 
 
-    // 7.7. VALIDATION DES REPONSES
+    // 7.8. VALIDATION DES REPONSES
 
     const validateResponses = () => {
         const responses = prepareResponses();
@@ -285,7 +309,7 @@ function App() {
     };
 
 
-    // 7.8. COMMUNICATION AVEC L'API FASTAPI
+    // 7.9. COMMUNICATION AVEC L'API FASTAPI
 
     async function analyzeProfile() {
         const validationError = validateResponses();
@@ -338,19 +362,20 @@ function App() {
     }
 
 
-    // 7.9. REINITIALISATION DU QUESTIONNAIRE
+    // 7.10. REINITIALISATION DU QUESTIONNAIRE
 
     const resetQuestionnaire = () => {
         setProfile(initialProfile());
         setResults([]);
         setSelected(0);
         setError('');
+        setCvImported(false);
 
         goToStep(0);
     };
 
 
-    // 7.10. METIER ACTUELLEMENT SELECTIONNE
+    // 7.11. METIER ACTUELLEMENT SELECTIONNE
 
     const job = results[selected];
 
@@ -363,7 +388,7 @@ function App() {
         : [];
 
 
-// 8. INTERFACE UTILISATEUR
+    // 8. INTERFACE UTILISATEUR
 
     return (
         <>
@@ -378,8 +403,8 @@ function App() {
                     onClick={event => {
                         event.preventDefault();
 
-                        if (!busy) {
-                            goToStep(-1);
+                        if (!busy && step !== CV_UPLOAD_STEP) {
+                            goToStep(HOME_STEP);
                         }
                     }}
                 >
@@ -396,7 +421,7 @@ function App() {
 
                 <button
                     className="secondary"
-                    disabled={busy}
+                    disabled={busy || step === CV_UPLOAD_STEP}
                     onClick={() =>
                         goToStep(step < 0 ? 0 : SUMMARY_STEP)
                     }
@@ -440,9 +465,23 @@ function App() {
                 </main>
 
 
-            /* 8.3. PAGE D'ACCUEIL */
+            /* 8.3. PAGE D'IMPORTATION DU CV */
 
-            ) : step === -1 ? (
+            ) : step === CV_UPLOAD_STEP ? (
+
+                <main className="cv-page">
+
+                    <CVUpload
+                        onSuccess={handleCVSuccess}
+                        onBack={() => goToStep(HOME_STEP)}
+                    />
+
+                </main>
+
+
+            /* 8.4. PAGE D'ACCUEIL */
+
+            ) : step === HOME_STEP ? (
 
                 <main className="home">
 
@@ -471,14 +510,34 @@ function App() {
                                 analyse sémantique personnalisée.
                             </p>
 
-                            <button
-                                className="primary"
-                                onClick={() => goToStep(0)}
-                            >
-                                Découvrir mon potentiel
 
-                                <I.ArrowRight />
-                            </button>
+                            {/* BOUTONS DE SELECTION DU PARCOURS */}
+
+                            <div className="hero-actions">
+
+                                <button
+                                    type="button"
+                                    className="primary"
+                                    onClick={() => goToStep(0)}
+                                >
+                                    Découvrir mon potentiel
+
+                                    <I.ArrowRight />
+                                </button>
+
+                                <button
+                                    type="button"
+                                    className="cv-import-button"
+                                    onClick={() => goToStep(CV_UPLOAD_STEP)}
+                                >
+                                    <I.UploadCloud size={20} />
+
+                                    Importer mon CV
+
+                                    <I.ArrowRight size={20} />
+                                </button>
+
+                            </div>
 
                             <small>
                                 Gratuit · Référentiel européen ESCO
@@ -552,7 +611,7 @@ function App() {
                         {[
                             [
                                 'ClipboardList',
-                                'Décrivez votre parcours'
+                                'Décrivez votre parcours ou importez votre CV'
                             ],
                             [
                                 'BrainCircuit',
@@ -579,7 +638,7 @@ function App() {
                 </main>
 
 
-            /* 8.4. ESPACE QUESTIONNAIRE */
+            /* 8.5. ESPACE QUESTIONNAIRE */
 
             ) : (
 
@@ -668,7 +727,36 @@ function App() {
                                 <h1>{labels[step]}</h1>
 
 
-                                {/* 8.5. INFORMATIONS GENERALES */}
+                                {/* 8.6. CONFIRMATION DE L'IMPORTATION DU CV */}
+
+                                {cvImported && step === 0 && (
+
+                                    <div className="cv-success-banner">
+
+                                        <I.CheckCircle2 size={24} />
+
+                                        <div>
+
+                                            <strong>
+                                                Votre CV a été analysé avec succès !
+                                            </strong>
+
+                                            <p>
+                                                Votre questionnaire a été
+                                                prérempli automatiquement.
+                                                Vérifiez et complétez les
+                                                informations détectées avant
+                                                de lancer votre analyse.
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+
+                                )}
+
+
+                                {/* 8.7. INFORMATIONS GENERALES */}
 
                                 {step === 0 && (
 
@@ -727,7 +815,7 @@ function App() {
                                 )}
 
 
-                                {/* 8.6. BLOCS DE COMPETENCES */}
+                                {/* 8.8. BLOCS DE COMPETENCES */}
 
                                 {step >= 1 && step <= blocks.length && (() => {
 
@@ -919,7 +1007,7 @@ function App() {
                                 })()}
 
 
-                                {/* 8.7. PREFERENCES PROFESSIONNELLES */}
+                                {/* 8.9. PREFERENCES PROFESSIONNELLES */}
 
                                 {step === PREFERENCES_STEP && (
 
@@ -1026,7 +1114,7 @@ function App() {
                                 )}
 
 
-                                {/* 8.8. RECAPITULATIF DES REPONSES */}
+                                {/* 8.10. RECAPITULATIF DES REPONSES */}
 
                                 {step === SUMMARY_STEP && (
 
@@ -1316,7 +1404,7 @@ function App() {
                                 )}
 
 
-                                {/* 8.9. RESULTATS NLP */}
+                                {/* 8.11. RESULTATS NLP */}
 
                                 {step === RESULTS_STEP && (
 
@@ -1333,17 +1421,17 @@ function App() {
 
                                             <article className="tile">
 
-                                             <h3>
-    {prepareResponses().length === 0
-        ? 'Informations insuffisantes'
-        : 'Aucune correspondance suffisante'}
-</h3>
+                                                <h3>
+                                                    {prepareResponses().length === 0
+                                                        ? 'Informations insuffisantes'
+                                                        : 'Aucune correspondance suffisante'}
+                                                </h3>
 
-<p>
-    {prepareResponses().length === 0
-        ? 'Vous pouvez compléter vos réponses pour obtenir des recommandations personnalisées.'
-        : 'Complétez vos expériences afin d’affiner les recommandations.'}
-</p>
+                                                <p>
+                                                    {prepareResponses().length === 0
+                                                        ? 'Vous pouvez compléter vos réponses pour obtenir des recommandations personnalisées.'
+                                                        : 'Complétez vos expériences afin d’affiner les recommandations.'}
+                                                </p>
 
                                                 <button
                                                     className="secondary"
@@ -1626,7 +1714,7 @@ function App() {
                                 )}
 
 
-                                {/* 8.10. GESTION DES ERREURS */}
+                                {/* 8.12. GESTION DES ERREURS */}
 
                                 {error && (
 
@@ -1640,7 +1728,7 @@ function App() {
                                 )}
 
 
-                                {/* 8.11. BOUTONS DE NAVIGATION */}
+                                {/* 8.13. BOUTONS DE NAVIGATION */}
 
                                 <div className="actions">
 
@@ -1696,7 +1784,7 @@ function App() {
             )}
 
 
-            {/* 8.12. PIED DE PAGE */}
+            {/* 8.14. PIED DE PAGE */}
 
             <footer>
                 Career Match · Projet NLP · Référentiel ESCO

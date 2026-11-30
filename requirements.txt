@@ -11,3 +11,8 @@ fastapi
 uvicorn[standard]
 pydantic
 httpx
+pymupdf
+python-docx
+python-multipart
+python-dotenv
+google-genai
