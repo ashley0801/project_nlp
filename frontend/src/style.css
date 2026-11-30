@@ -1412,3 +1412,717 @@ footer {
         scroll-behavior: auto !important;
     }
 }
+
+/* 33. BOUTONS DE SELECTION DU PARCOURS */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 28px 0 18px;
+}
+
+.hero-actions .primary,
+.hero-actions .cv-import-button {
+    min-height: 52px;
+}
+
+.cv-import-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--surface);
+    border: 1px solid #c4b5fd;
+    border-radius: var(--radius-medium);
+    padding: 13px 20px;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    box-shadow: var(--shadow-small);
+    transition: all 0.2s ease;
+}
+
+.cv-import-button:hover:not(:disabled) {
+    background: var(--surface-purple);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-purple);
+}
+
+.cv-import-button svg {
+    flex-shrink: 0;
+}
+
+
+/* 34. PAGE D'IMPORTATION DU CV */
+
+.cv-page {
+    min-height: calc(100vh - 150px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 24px;
+    background: radial-gradient(
+        ellipse at 50% 0%,
+        #ede9fe 0%,
+        var(--background) 65%
+    );
+}
+
+.cv-upload-container {
+    width: 100%;
+    max-width: 760px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 28px;
+    padding: 42px;
+    box-shadow:
+        0 20px 70px #3122670d,
+        0 4px 15px #15172c05;
+}
+
+
+/* 35. BOUTON DE RETOUR */
+
+.cv-back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: transparent;
+    border: 0;
+    padding: 8px 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.cv-back-button:hover:not(:disabled) {
+    color: var(--primary);
+    transform: translateX(-3px);
+}
+
+
+/* 36. EN-TETE DE LA PAGE D'IMPORTATION */
+
+.cv-upload-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 18px 0 36px;
+}
+
+.cv-upload-icon {
+    width: 76px;
+    height: 76px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(
+        135deg,
+        #ede9fe,
+        #ddd6fe
+    );
+    border: 1px solid #c4b5fd;
+    border-radius: 24px;
+    color: var(--primary);
+    box-shadow: 0 8px 25px #7c3aed15;
+    margin-bottom: 22px;
+}
+
+.cv-upload-icon svg {
+    width: 34px;
+    height: 34px;
+}
+
+.cv-ai-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-purple);
+    border: 1px solid #ddd6fe;
+    border-radius: 30px;
+    padding: 7px 14px;
+    color: var(--primary-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.cv-upload-header h1 {
+    font-size: clamp(30px, 4vw, 44px);
+    letter-spacing: -1.8px;
+    margin: 18px 0 12px;
+}
+
+.cv-upload-header p {
+    max-width: 490px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* 37. ZONE DE GLISSER-DEPOSER */
+
+.cv-dropzone {
+    width: 100%;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 36px 24px;
+    background: linear-gradient(
+        145deg,
+        #faf9ff,
+        #f5f0ff
+    );
+    border: 2px dashed #c4b5fd;
+    border-radius: var(--radius-large);
+    text-align: center;
+    transition: all 0.25s ease;
+}
+
+.cv-dropzone > svg {
+    color: var(--primary);
+    margin-bottom: 6px;
+    transition: transform 0.25s ease;
+}
+
+.cv-dropzone h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.cv-dropzone p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin: 0;
+}
+
+.cv-dropzone:hover:not(:disabled),
+.cv-dropzone.dragging {
+    background: #ede9fe;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 5px #7c3aed0d;
+}
+
+.cv-dropzone:hover:not(:disabled) > svg,
+.cv-dropzone.dragging > svg {
+    transform: translateY(-5px);
+}
+
+.cv-dropzone.dragging {
+    transform: scale(1.015);
+}
+
+.cv-file-formats {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 13px;
+    margin-top: 8px;
+    background: var(--surface);
+    border: 1px solid #ddd6fe;
+    border-radius: 30px;
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* 38. APERCU DU FICHIER SELECTIONNE */
+
+.cv-selected-file {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    padding: 22px;
+    background: var(--surface-light);
+    border: 1px solid #c4b5fd;
+    border-radius: var(--radius-large);
+    box-shadow: var(--shadow-small);
+}
+
+.cv-file-icon {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: var(--surface-purple);
+    border: 1px solid #ddd6fe;
+    border-radius: 16px;
+    color: var(--primary);
+}
+
+.cv-file-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    gap: 6px;
+}
+
+.cv-file-info strong {
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.cv-file-info span {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+
+/* 39. SUPPRESSION DU FICHIER */
+
+.cv-remove-file {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text-secondary);
+}
+
+.cv-remove-file:hover:not(:disabled) {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #dc2626;
+}
+
+
+/* 40. GESTION DES ERREURS D'IMPORTATION */
+
+.cv-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-left: 4px solid #dc2626;
+    border-radius: var(--radius-medium);
+    padding: 16px 18px;
+    margin-top: 20px;
+    color: #b91c1c;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.7;
+}
+
+.cv-error svg {
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.cv-error span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* 41. ECRAN DE CHARGEMENT DE L'AGENT IA */
+
+.cv-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+    margin-top: 24px;
+    padding: 32px 22px;
+    background: radial-gradient(
+        ellipse at 50% 0%,
+        #312267,
+        var(--surface-dark) 85%
+    );
+    border: 1px solid #4c426d;
+    border-radius: var(--radius-large);
+    color: white;
+}
+
+.cv-loading > svg {
+    color: #c4b5fd;
+    margin-bottom: 5px;
+}
+
+.cv-loading h3 {
+    color: white;
+    font-size: 17px;
+    margin: 0;
+}
+
+.cv-loading p {
+    max-width: 400px;
+    color: #c4b5fd;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* 42. BARRE DE PROGRESSION DE L'AGENT */
+
+.cv-progress-track {
+    width: 100%;
+    max-width: 320px;
+    height: 6px;
+    background: #ffffff20;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 14px;
+}
+
+.cv-progress-animation {
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #7c3aed,
+        #a78bfa,
+        #ddd6fe
+    );
+    border-radius: 20px;
+    animation: cv-scan 1.8s ease-in-out infinite;
+}
+
+.cv-spinner {
+    animation: cv-spin 1.2s linear infinite;
+}
+
+
+/* 43. INFORMATIONS SUR L'ANALYSE DU CV */
+
+.cv-information {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px;
+    margin: 24px 0;
+    background: #f5f0ff;
+    border: 1px solid #e9d5ff;
+    border-radius: var(--radius-medium);
+}
+
+.cv-information svg {
+    color: var(--primary);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.cv-information p {
+    color: #5b4788;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* 44. BOUTON D'ANALYSE DU CV */
+
+.cv-analyze-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 56px;
+    padding: 16px 24px;
+    background: linear-gradient(
+        110deg,
+        var(--primary),
+        var(--secondary)
+    );
+    border: 0;
+    border-radius: var(--radius-medium);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: var(--shadow-purple);
+    transition: all 0.25s ease;
+}
+
+.cv-analyze-button svg {
+    flex-shrink: 0;
+}
+
+.cv-analyze-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px #7c3aed50;
+}
+
+.cv-analyze-button:disabled {
+    opacity: 0.5;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+.cv-analyze-button:disabled:has(.cv-spinner) {
+    opacity: 0.85;
+    cursor: wait;
+}
+
+
+/* 45. CONFIRMATION DU PRE-REMPLISSAGE */
+
+.cv-success-banner {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 22px;
+    margin: 24px 0;
+    background: linear-gradient(
+        135deg,
+        #f5f0ff,
+        #ede9fe
+    );
+    border: 1px solid #c4b5fd;
+    border-left: 4px solid var(--primary);
+    border-radius: var(--radius-medium);
+}
+
+.cv-success-banner > svg {
+    flex-shrink: 0;
+    color: var(--primary);
+    margin-top: 2px;
+}
+
+.cv-success-banner > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.cv-success-banner strong {
+    display: block;
+    color: var(--primary-dark);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.cv-success-banner p {
+    color: #5b4788;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 6px 0 0;
+}
+
+
+/* 46. ANIMATIONS DE L'IMPORTATION DU CV */
+
+@keyframes cv-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes cv-scan {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(350%);
+    }
+}
+
+
+/* 47. RESPONSIVE DESIGN DE L'IMPORTATION DU CV */
+
+@media (max-width: 1100px) {
+
+    .hero-actions {
+        gap: 10px;
+    }
+
+    .hero-actions .primary,
+    .hero-actions .cv-import-button {
+        font-size: 13px;
+        padding: 12px 16px;
+    }
+}
+
+@media (max-width: 850px) {
+
+    .cv-page {
+        padding: 36px 20px;
+    }
+
+    .cv-upload-container {
+        max-width: 650px;
+        padding: 32px;
+    }
+
+    .cv-upload-header {
+        margin-bottom: 28px;
+    }
+
+    .cv-dropzone {
+        min-height: 230px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .hero-actions .primary,
+    .hero-actions .cv-import-button {
+        width: 100%;
+        min-height: 50px;
+        font-size: 13px;
+    }
+
+    .cv-page {
+        min-height: calc(100vh - 140px);
+        padding: 20px 12px;
+    }
+
+    .cv-upload-container {
+        padding: 22px 18px;
+        border-radius: 20px;
+    }
+
+    .cv-upload-header {
+        margin: 20px 0 28px;
+    }
+
+    .cv-upload-header h1 {
+        font-size: 30px;
+        letter-spacing: -1px;
+    }
+
+    .cv-upload-header p {
+        font-size: 13px;
+    }
+
+    .cv-upload-icon {
+        width: 62px;
+        height: 62px;
+        border-radius: 18px;
+    }
+
+    .cv-upload-icon svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .cv-dropzone {
+        min-height: 220px;
+        padding: 26px 14px;
+        gap: 10px;
+    }
+
+    .cv-dropzone h3 {
+        font-size: 15px;
+    }
+
+    .cv-dropzone p {
+        font-size: 12px;
+    }
+
+    .cv-file-formats {
+        font-size: 10px;
+        padding: 6px 10px;
+    }
+
+    .cv-selected-file {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .cv-file-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+    }
+
+    .cv-file-icon svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .cv-file-info strong {
+        font-size: 12px;
+    }
+
+    .cv-file-info span {
+        font-size: 11px;
+    }
+
+    .cv-remove-file {
+        width: 30px;
+        height: 30px;
+    }
+
+    .cv-information {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .cv-information p {
+        font-size: 11px;
+    }
+
+    .cv-analyze-button {
+        min-height: 50px;
+        font-size: 13px;
+        padding: 14px;
+    }
+
+    .cv-loading {
+        padding: 24px 16px;
+    }
+
+    .cv-loading h3 {
+        font-size: 15px;
+    }
+
+    .cv-loading p {
+        font-size: 12px;
+    }
+
+    .cv-success-banner {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .cv-success-banner strong {
+        font-size: 13px;
+    }
+
+    .cv-success-banner p {
+        font-size: 12px;
+    }
+
+    .cv-success-banner > svg {
+        width: 20px;
+        height: 20px;
+    }
+}

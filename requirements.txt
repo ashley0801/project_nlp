@@ -12,3 +12,9 @@ uvicorn[standard]
 pydantic
 httpx
 nbclient
+
+pymupdf
+python-docx
+python-multipart
+python-dotenv
+google-genai
