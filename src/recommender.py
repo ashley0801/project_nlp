@@ -1,5 +1,7 @@
 """Moteur ESCO issu du notebook 04_NLP_pipeline.
 Le score est une couverture sémantique heuristique, pas une probabilité.
+Adaptation au questionnaire new_questionnaire (410f07d), en conservant
+les paramètres SBERT validés sur feature/nlp-evaluation.
 """
 import re
 import unicodedata
@@ -71,6 +73,27 @@ def evidence_rows(responses=None, profile=None):
     if profile is None:
         if isinstance(responses,str): responses=[responses]
         for text in responses or []: add(text)
+    elif 'selectedToolIds' in profile:
+        # Le schéma commun au frontend et à l'agent CV valide le profil.
+        # Aucun plafond de six outils dans la version actuelle du schéma.
+        from src.cv_schema import TOOL_CATALOG, validate_profile
+        profile = validate_profile(profile)
+        for tool_id in profile['selectedToolIds']:
+            tool = TOOL_CATALOG[tool_id]
+            name = tool['name']
+            domains = tool['domains']
+            details = profile['toolDetails'].get(tool_id, {})
+            level = details.get('level')
+            if _factor(level) == 0:
+                continue
+            # Ne pas inventer un domaine pour un outil multidomaine.
+            source = domains[0] if len(domains) == 1 else None
+            add(f"J'ai utilisé {name}.", level, source, name)
+            for usage in details.get('uses', []):
+                add(f"J'ai utilisé {name} pour : {usage}.", level, source, name)
+            add(details.get('example', ''), level, source, name)
+        # Une expérience sans niveau explicite reste neutre, comme dans V4.
+        add(profile.get('projects', ''), None, None, 'projects')
     else:
         blocks=profile.get('blocks',[])
         seen=set()
@@ -138,7 +161,9 @@ def compute_scores(responses=None, *, profile=None, method='sbert', legacy=False
 
 def affinity_scores(profile,detail):
     if profile is None: return {}
-    p=profile.get('preferences',{}); interests=set(p.get('interests',[])); interests={BLOCKS.get(x,x) for x in interests}
+    p=profile.get('preferences',{}); interests=set(p.get('interests',[]))
+    if 'selectedToolIds' in profile: interests.update(profile.get('interests',[]))
+    interests={BLOCKS.get(x,x) for x in interests}
     goal=p.get('career_goals','').strip(); d=detail.copy(); parts=[]
     denom=d.groupby('occupation_id').weight.sum()
     if interests.intersection(BLOCKS.values()):
@@ -162,14 +187,8 @@ def recommend_jobs(responses=None, top_k=3, *, profile=None, method='sbert', ran
     results=[]
     for job in jobs.itertuples(index=False):
         if len(results)>=top_k: break
-        min_score = (
-            0.05 if legacy
-            else 0.005 if method == "sbert"
-            else MIN_JOB_SCORE
-            )
-
-        if job.score <= 0 or job.score < min_score:
-            continue
+        min_score = .05 if legacy else .005 if method == "sbert" else MIN_JOB_SCORE
+        if job.score <= 0 or job.score < min_score: continue
         d=detail[detail.occupation_id==job.occupation_id]
         if not d.proof.any(): continue
         # Une compétence transversale seule ne justifie pas un métier informatique.
