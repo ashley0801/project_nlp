@@ -6,6 +6,10 @@ from pydantic import ValidationError
 
 from src.cv_schema import (
     QUESTIONNAIRE,
+    TOOL_CATALOG,
+    MAX_EXAMPLE_LENGTH,
+    MAX_PROJECT_LENGTH,
+    get_tool_usages,
     create_empty_profile,
     validate_profile as validate_user_profile
 )
@@ -18,21 +22,19 @@ class CVTools:
     def __init__(self, cv_text: str):
 
         if not cv_text.strip():
-            raise ValueError("Le texte du CV est vide.")
+
+            raise ValueError(
+                "Le texte du CV est vide."
+            )
 
         self.cv_text = cv_text
+
         self.final_profile = None
 
 
     # 3. RECUPERATION DU TEXTE DU CV
 
     def get_cv_text(self) -> dict:
-        """
-        Récupère le texte du CV à analyser.
-
-        Utiliser uniquement les informations présentes
-        dans ce texte pour compléter le questionnaire.
-        """
 
         return {
             "text": self.cv_text
@@ -42,23 +44,34 @@ class CVTools:
     # 4. CHARGEMENT DU QUESTIONNAIRE
 
     def load_questionnaire(self) -> dict:
-        """
-        Récupère les questions, les domaines de compétences
-        et toutes les options de réponses autorisées.
-        """
 
-        return deepcopy(QUESTIONNAIRE)
+        questionnaire = deepcopy(QUESTIONNAIRE)
+
+        questionnaire["toolCatalog"] = [
+
+            {
+                "id": tool["id"],
+                "name": tool["name"],
+                "domains": deepcopy(tool["domains"]),
+                "uses": deepcopy(
+                    get_tool_usages(tool["id"])
+                )
+            }
+
+            for tool in TOOL_CATALOG.values()
+        ]
+
+        questionnaire["constraints"] = {
+            "maxExampleLength": MAX_EXAMPLE_LENGTH,
+            "maxProjectLength": MAX_PROJECT_LENGTH
+        }
+
+        return questionnaire
 
 
     # 5. RECUPERATION D'UN PROFIL VIDE
 
     def get_empty_profile(self) -> dict:
-        """
-        Récupère la structure exacte du profil utilisateur.
-
-        Les informations non présentes dans le CV doivent
-        rester vides ou nulles.
-        """
 
         return create_empty_profile()
 
@@ -66,19 +79,12 @@ class CVTools:
     # 6. VALIDATION DU PROFIL
 
     def validate_profile(self, profile: dict) -> dict:
-        """
-        Vérifie la structure et les valeurs du profil proposé.
-
-        Retourne les erreurs à corriger si le profil
-        ne respecte pas le questionnaire.
-
-        Args:
-            profile: Profil utilisateur proposé par l'agent.
-        """
 
         try:
 
-            validated_profile = validate_user_profile(profile)
+            validated_profile = validate_user_profile(
+                profile
+            )
 
             return {
                 "valid": True,
@@ -93,7 +99,8 @@ class CVTools:
             for item in error.errors():
 
                 location = ".".join(
-                    str(part) for part in item["loc"]
+                    str(part)
+                    for part in item["loc"]
                 )
 
                 errors.append({
@@ -110,15 +117,6 @@ class CVTools:
     # 7. SOUMISSION DU PROFIL FINAL
 
     def submit_profile(self, profile: dict) -> dict:
-        """
-        Soumet le profil final après validation technique.
-
-        Le profil sera ensuite présenté à l'utilisateur
-        pour vérification avant toute recommandation.
-
-        Args:
-            profile: Profil utilisateur final proposé.
-        """
 
         validation = self.validate_profile(profile)
 
