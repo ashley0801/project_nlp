@@ -1,0 +1,36 @@
+{
+  "V1": "bfec37d58b28c586df12f99f74033c979b453a73",
+  "V2": "ed79eb020bf0e4c19807c042a55737daaa952f41",
+  "python": "3.11.18 (main, Oct 26 2026, 18:15:19) [Clang 20.1.8 ]",
+  "platform": "macOS-15.7.9-arm64-arm-64bit",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "torch": "2.6.0",
+    "sentence-transformers": "6.3.0",
+    "scikit-learn": "1.4.2",
+    "pydantic": "2.14.4"
+  },
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "thresholds": {
+    "low": 0.5,
+    "high": 0.75,
+    "min_evidence": 0.45
+  },
+  "weights": {
+    "essential": 3.0,
+    "optional": 1.0
+  },
+  "selected_D": "C",
+  "config_D": {
+    "desc_weight": 0.5,
+    "drop_generic": false,
+    "project_weight": 1.0
+  },
+  "n_validation": 48,
+  "n_test": 92,
+  "sha256_embeddings": {
+    "V1": "6a924e147d6705522a14c9677e1cbc324f41a60ed66126ea27d309bcb1d0dfc7",
+    "V2": "d92e51827a8c802733f5c958e357b6906e992ad0a4e2839e4abebed9298bc305"
+  }
+}
