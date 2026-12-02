@@ -249,16 +249,42 @@ jobs = detail.groupby(keys, as_index=False).agg(weighted=("weighted", "sum"), we
 
 Les métiers recommandés et leurs scores ne changent pas ; seuls les `block_scores` changent. La section 12 du notebook 04 v2 montre l'effet sur deux profils.
 
-**3. Nouveau questionnaire (« Vos compétences », 10 compétences au plus).** Fichiers et colonnes utiles :
+**3. Questionnaire : garder les mêmes noms de domaines.** Le questionnaire n'a rien à changer. Les noms des huit domaines doivent rester identiques dans la colonne `block` des données (`skills_enriched.csv`, `reference_final.csv`, `skill_blocks.csv`) et dans `data/questionnaire.json` ; c'est le cas aujourd'hui.
 
-| Besoin | Colonne |
-|---|---|
-| Liste de compétences à proposer | `skills_enriched.csv`, `skill_name` (619 compétences ESCO, dont les langages et outils) |
-| Filtrer par domaine | `skill_blocks.csv`, filtré sur `block` (une compétence peut apparaître sous plusieurs domaines) |
-| Filtrer par métiers préférés | `reference_final.csv` filtré sur `display_name`, ou `skills_enriched.csv`, colonne `occupations` |
-| Mettre en avant les compétences communes à plusieurs métiers | `skills_enriched.csv`, `n_occupations` |
+**4. Lire les descriptions des outils dans le moteur (à ajouter).** `data/questionnaire.json` contient une nouvelle section `toolDescriptions` : une description pour 60 des 77 outils, rédigée avec le vocabulaire des compétences ESCO. Elle sert aux outils qui ne sont pas des compétences ESCO (*Docker*, *Power BI*, *Kubernetes*, *Hugging Face*…) ou dont le nom seul correspond à une mauvaise compétence (*Matplotlib* → *MATLAB*, *OpenCV* → *OpenEdge Database*, *Git* → *GIMP*). Les 17 outils sans description correspondent déjà à la bonne compétence ESCO par leur nom (*Python*, *PostgreSQL*, *Wireshark*…).
 
-Les textes envoyés au moteur restent des phrases libres : le moteur compare les réponses aux compétences par similarité, il n'a pas besoin de `skill_id`.
+Le moteur ne lit pas encore cette section : tant qu'elle n'est pas lue, elle ne change rien aux recommandations. Dans `src/recommender.py`, fonction `evidence_rows`, après la ligne `add(f"J'ai utilisé {name}.", level, source, name)` :
+
+```python
+from src.cv_schema import QUESTIONNAIRE  # avec les autres imports de cv_schema
+description = QUESTIONNAIRE.get("toolDescriptions", {}).get(tool_id)
+if description:
+    add(f"J'ai utilisé {name} : {description}.", level, source, name)
+```
+
+Effet mesuré (similarité avec les compétences ESCO, phrase « J'ai utilisé … » seule puis avec la description) :
+
+| Outil | Sans description | Avec description |
+|---|---|---|
+| Power BI | aucune correspondance (0,30) | *logiciel de visualisation des données* 0,59, *analyse de données* 0,58 |
+| Docker | aucune (0,33) | *DevOps* 0,56, *automatiser les tâches en nuage* 0,51 |
+| Kubernetes | aucune (0,27) | *déployer des ressources en nuage* 0,71 |
+| Hugging Face | aucune (0,15) | *utiliser l'apprentissage automatique* 0,60, *construire des modèles prédictifs* 0,56 |
+| TensorFlow | aucune (0,39) | *apprentissage profond* 0,80 |
+| Jira | aucune (0,36) | *gestion de projets par méthode Agile* 0,71 |
+
+Profils testés avec seulement des outils cochés (niveau 4, sans usage ni exemple), moteur actuel puis moteur avec ces lignes :
+
+| Outils cochés | Moteur actuel | Avec les descriptions |
+|---|---|---|
+| Power BI, Excel | Aucune recommandation | Ingénieur·e de données 15,8 ; analyste de données 10,3 ; data scientist 7,3 |
+| Docker, Kubernetes, Terraform | Aucune recommandation | Architecte cloud 27,9 ; ingénieur·e DevOps cloud 18,6 ; administrateur·rice de systèmes 1,3 |
+| PyTorch, Hugging Face, Scikit-learn | Aucune recommandation | Ingénieur·e IA 2,4 ; ingénieur·e de données 1,0 ; data scientist 0,6 |
+
+Limites :
+- la description compte dès que l'outil est coché, même si la personne n'en a utilisé qu'une partie (un niveau renseigné réduit ce poids) ;
+- quelques correspondances fausses plus faibles restent, surtout à cause du nom de l'outil (*Windows Server* → *SQL Server*, *OpenCV* → *OpenEdge Database*, *Java* → *SPARK*) ;
+- ESCO (619 compétences retenues) n'a pas de compétence de traitement du langage naturel : *spaCy* et *NLTK* restent mal reliés.
 
 ## Suggestion : réponses hors informatique
 
