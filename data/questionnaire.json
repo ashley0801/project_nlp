@@ -248,6 +248,7 @@
             "openQuestion": "Décrivez des situations dans lesquelles vous avez mobilisé vos compétences relationnelles, organisationnelles ou de résolution de problèmes."
         }
     ],
+
     "experienceContexts": [
         "Formation académique",
         "Projet personnel",
@@ -256,6 +257,7 @@
         "Expérience professionnelle",
         "Autre"
     ],
+
     "general": [
         {
             "id": "education",
@@ -308,10 +310,12 @@
             ]
         }
     ],
+
     "guidedOptions": [
         "Oui",
         "Non"
     ],
+
     "levels": [
         {
             "value": 1,
@@ -334,6 +338,154 @@
             "label": "Expert"
         }
     ],
+
+    "toolUsages": {
+        "python": [
+            "Analyse de données",
+            "Automatisation de tâches",
+            "Développement backend / API",
+            "Machine Learning",
+            "Traitement ETL / ELT"
+        ],
+        "sql": [
+            "Écrire des requêtes",
+            "Analyser des données",
+            "Concevoir un schéma",
+            "Optimiser des requêtes",
+            "Intégrer des données"
+        ],
+        "excel": [
+            "Analyse de données",
+            "Tableaux de bord",
+            "Reporting",
+            "Automatisation de feuilles"
+        ],
+        "pandas": [
+            "Nettoyage de données",
+            "Transformation de données",
+            "Analyse exploratoire",
+            "Fusion de jeux de données"
+        ],
+        "power bi": [
+            "Créer des tableaux de bord",
+            "Modéliser des données",
+            "Créer des indicateurs",
+            "Publier des rapports"
+        ],
+        "scikit-learn": [
+            "Classification",
+            "Régression",
+            "Clustering",
+            "Évaluation de modèles"
+        ],
+        "git": [
+            "Gestion de versions",
+            "Travail collaboratif",
+            "Gestion de branches",
+            "Résolution de conflits"
+        ],
+        "docker": [
+            "Conteneurisation",
+            "Création d’images",
+            "Docker Compose",
+            "Déploiement de services"
+        ],
+        "kubernetes": [
+            "Déployer des applications",
+            "Gérer des services",
+            "Administrer un cluster",
+            "Résoudre des incidents"
+        ],
+        "airflow": [
+            "Orchestration ETL",
+            "Planification de DAG",
+            "Surveillance de pipelines"
+        ],
+        "apache spark": [
+            "Traitement distribué",
+            "Transformation de données",
+            "Optimisation Spark"
+        ],
+        "apache kafka": [
+            "Publication de messages",
+            "Consommation d’événements",
+            "Streaming de données"
+        ],
+        "react": [
+            "Développement d’interfaces",
+            "Composants réutilisables",
+            "Gestion d’état"
+        ],
+        "javascript": [
+            "Développement frontend",
+            "Développement backend",
+            "Scripts"
+        ],
+        "github actions": [
+            "Intégration continue",
+            "Déploiement continu",
+            "Tests automatisés"
+        ],
+        "ansible": [
+            "Configuration de serveurs",
+            "Déploiement automatisé",
+            "Gestion de playbooks"
+        ],
+        "terraform": [
+            "Provisionnement cloud",
+            "Infrastructure as Code",
+            "Gestion des environnements"
+        ],
+        "linux": [
+            "Administration système",
+            "Scripts Shell",
+            "Diagnostic et supervision"
+        ],
+        "aws": [
+            "Déploiement cloud",
+            "Stockage et calcul",
+            "Infrastructure et réseau"
+        ],
+        "google cloud": [
+            "Déploiement cloud",
+            "Services managés",
+            "Données et stockage"
+        ],
+        "azure": [
+            "Déploiement cloud",
+            "Identités et accès",
+            "Infrastructure et réseau"
+        ],
+        "jira": [
+            "Suivi de projet",
+            "Méthodes agiles",
+            "Gestion de tickets"
+        ],
+        "wireshark": [
+            "Analyse de trafic",
+            "Diagnostic réseau",
+            "Investigation sécurité"
+        ]
+    },
+
+    "defaultToolUsages": [
+        "Installation et configuration",
+        "Utilisation dans un projet",
+        "Automatisation ou intégration",
+        "Maintenance / diagnostic"
+    ],
+
+    "projects": {
+        "id": "projects",
+        "title": "Vos projets",
+        "label": "Décrivez un projet ou une expérience concrète que vous avez réalisé.",
+        "description": "Présentez un projet académique, personnel ou professionnel dans lequel vous avez mobilisé vos compétences.",
+        "type": "textarea",
+        "required": false,
+        "maxLength": 3000,
+        "placeholder": "Décrivez le contexte, la problématique, votre rôle, les tâches réalisées, les technologies utilisées et les résultats obtenus."
+    },
+
     "preferences": [
         {
             "id": "interests",
