@@ -48,8 +48,6 @@ const Icon = ({ name, ...props }) => {
 
 const MAX_EXAMPLE_LENGTH = 1700;
 
-const MIN_EXAMPLE_LENGTH = 15;
-
 const MAX_PROJECT_LENGTH = projects.maxLength || 3000;
 
 const HOME_STEP = -1;
@@ -783,33 +781,7 @@ function App() {
                     profile.toolDetails[tool.id] ||
                     initialToolDetails();
 
-                if (details.uses.length === 0) {
-
-                    return (
-                        `Veuillez préciser au moins un usage pour ${tool.name}.`
-                    );
-                }
-
-                if (
-                    details.level === null ||
-                    details.level === undefined
-                ) {
-
-                    return (
-                        `Veuillez renseigner votre niveau pour ${tool.name}.`
-                    );
-                }
-
-                if (
-                    details.example.trim().length <
-                    MIN_EXAMPLE_LENGTH
-                ) {
-
-                    return (
-                        `Veuillez fournir un exemple concret d'au moins ` +
-                        `${MIN_EXAMPLE_LENGTH} caractères pour ${tool.name}.`
-                    );
-                }
+                // Usages, level and example are optional.
 
                 if (
                     details.example.length >
@@ -2000,12 +1972,6 @@ function App() {
 
                                                         Comment avez-vous utilisé cet outil ?
 
-                                                        <span className="v3-required">
-
-                                                            {' *'}
-
-                                                        </span>
-
                                                     </h3>
 
                                                     <MultipleSelection
@@ -2027,12 +1993,6 @@ function App() {
                                                     <h3>
 
                                                         Quel est votre niveau de maîtrise ?
-
-                                                        <span className="v3-required">
-
-                                                            {' *'}
-
-                                                        </span>
 
                                                     </h3>
 
@@ -2084,12 +2044,6 @@ function App() {
 
                                                         Donnez un exemple concret d'utilisation
 
-                                                        <span className="v3-required">
-
-                                                            {' *'}
-
-                                                        </span>
-
                                                     </h3>
 
                                                     <label className="v3-example">
@@ -2131,7 +2085,7 @@ function App() {
 
                                                     <small className="v3-help">
 
-                                                        Minimum {MIN_EXAMPLE_LENGTH} caractères.
+                                                        Facultatif.
 
                                                     </small>
 
