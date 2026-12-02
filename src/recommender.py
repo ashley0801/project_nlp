@@ -3,6 +3,7 @@ Le score est une couverture sémantique heuristique, pas une probabilité.
 Adaptation au questionnaire new_questionnaire (410f07d), en conservant
 les paramètres SBERT validés sur feature/nlp-evaluation.
 """
+import json
 import re
 import unicodedata
 from pathlib import Path
@@ -50,8 +51,17 @@ def positive_texts(responses):
     clauses = [part.strip() for text in texts for part in re.split(r'(?<=[.!?;])\s+|\bmais\b', text, flags=re.I) if part.strip()]
     return [part for part in clauses if not NEGATIVE.search(part)]
 
-# Configuration issue du notebook 07. Les scores ne sont pas des probabilités.
+# Configuration du notebook 07, et H3 du notebook 09 pour le nouveau profil SBERT.
+# LOW reste le seuil historique et le seuil de preuve technique.
 LOW, HIGH = .50, .75
+NEW_PROFILE_LOW = .475
+DESCRIPTION_WEIGHT = .50
+NON_TECHNICAL_PROOF_NAMES = {"développer des idées créatives"}
+
+@lru_cache(maxsize=1)
+def _tool_descriptions():
+    questionnaire = DATA.parent / "questionnaire.json"
+    return json.loads(questionnaire.read_text(encoding="utf-8"))["toolDescriptions"]
 WEIGHTS = {'essential': 3., 'optional': 1.}
 MIN_JOB_SCORE, MIN_EVIDENCE = 0., .45
 BLOCKS = dict(zip(['data_analysis','machine_learning','data_engineering','software_development','cloud_devops','cybersecurity','project_management','soft_skills'], ['Data Analysis et statistiques','IA et Machine Learning','Data Engineering et bases de données','Développement logiciel','Cloud, systèmes et DevOps','Cybersécurité et réseaux','Gestion de projet et analyse métier','Compétences transversales']))
@@ -66,8 +76,8 @@ def _factor(level):
 def evidence_rows(responses=None, profile=None):
     """Profil structuré prioritaire : évite le double comptage des textes aplatis."""
     rows = []
-    def add(text, level=None, block=None, label='text'):
-        factor = _factor(level)
+    def add(text, level=None, block=None, label='text', weight=1.):
+        factor = _factor(level) * weight
         if text and text.strip():
             rows.extend((t,factor,block,label,level) for t in positive_texts([text]))
     if profile is None:
@@ -76,8 +86,9 @@ def evidence_rows(responses=None, profile=None):
     elif 'selectedToolIds' in profile:
         # Le schéma commun au frontend et à l'agent CV valide le profil.
         # Aucun plafond de six outils dans la version actuelle du schéma.
-        from src.cv_schema import TOOL_CATALOG, validate_profile
+        from src.cv_schema import TOOL_CATALOG, validate_profile, DOMAIN_NAMES
         profile = validate_profile(profile)
+        descriptions = _tool_descriptions()
         for tool_id in profile['selectedToolIds']:
             tool = TOOL_CATALOG[tool_id]
             name = tool['name']
@@ -86,14 +97,18 @@ def evidence_rows(responses=None, profile=None):
             level = details.get('level')
             if _factor(level) == 0:
                 continue
-            # Ne pas inventer un domaine pour un outil multidomaine.
             source = domains[0] if len(domains) == 1 else None
-            add(f"J'ai utilisé {name}.", level, source, name)
-            for usage in details.get('uses', []):
-                add(f"J'ai utilisé {name} pour : {usage}.", level, source, name)
-            add(details.get('example', ''), level, source, name)
-        # Une expérience sans niveau explicite reste neutre, comme dans V4.
-        add(profile.get('projects', ''), None, None, 'projects')
+            context = f' dans le domaine {DOMAIN_NAMES[source]}' if source else ''
+            uses = details.get('uses', [])
+            example = details.get('example', '').strip()
+            add(f'J’ai utilisé {name}{context}.', level, source, name)
+            for usage in uses:
+                add(f'J’ai utilisé {name} pour : {usage}.', level, source, name)
+            add(example, level, source, name)
+            # Variante C validée : description seulement en absence d'usage et d'exemple.
+            if not uses and not example and tool_id in descriptions:
+                add(f'J’ai utilisé {name} ({descriptions[tool_id]}).', level, source, name, DESCRIPTION_WEIGHT)
+        add(profile['projects'], None, None, 'projects')
     else:
         blocks=profile.get('blocks',[])
         seen=set()
@@ -131,7 +146,9 @@ def semantic_scores(responses=None, *, profile=None, method='sbert', low=LOW):
         return result
     texts=[r[0] for r in rows]; f=np.array([r[1] for r in rows])
     sim=(encode(texts)@vectors.T).clip(-1,1)
-    per=np.clip((sim-low)/(HIGH-low),0,1)
+    optimized = method == "sbert" and profile is not None and "selectedToolIds" in profile
+    coverage_low = NEW_PROFILE_LOW if optimized else low
+    per=np.clip((sim-coverage_low)/(HIGH-coverage_low),0,1)
     if method=='hybrid':
         tf,T=_lexical(); lex=(tf.transform(texts)@T.T).toarray()
         per=.75*per+.25*np.clip(lex/.20,0,1)
@@ -143,6 +160,9 @@ def semantic_scores(responses=None, *, profile=None, method='sbert', low=LOW):
     result['mastery_level']=[rows[i][4] for i in idx]
     result['source_block']=[rows[i][2] for i in idx]
     result['proof']=((sim>=MIN_EVIDENCE)&(f[:,None]>0)).any(axis=0)
+    # Correction ciblée du notebook 09 : conserve la couverture, pas la preuve.
+    if optimized:
+        result.loc[result.skill_name.str.lower().isin(NON_TECHNICAL_PROOF_NAMES), 'proof'] = False
     return result
 
 def compute_scores(responses=None, *, profile=None, method='sbert', legacy=False):
