@@ -1,0 +1,620 @@
+skill_id,skill_name,block,x,y
+http://data.europa.eu/esco/skill/b04f377b-ee80-4b38-aca1-19d266a23b17,analyser les exigences des entreprises,Gestion de projet et analyse métier,-3.5241315,22.818958
+http://data.europa.eu/esco/skill/79f24a62-7718-46e1-9b41-37be0560a5ca,résilience organisationnelle,Compétences transversales,15.398777,3.2698464
+http://data.europa.eu/esco/skill/98301d4a-2cc3-439d-8d7f-0b6ac76302bb,modélisation de processus d’entreprise,Gestion de projet et analyse métier,-5.2566066,-2.7335625
+http://data.europa.eu/esco/skill/9e9a4209-c7cf-4f6e-973e-dc2ffadccc74,exécuter les procédures de passation de marchés,Gestion de projet et analyse métier,-3.857014,25.407665
+http://data.europa.eu/esco/skill/39f67488-cfd3-4370-8d7e-da98163102d9,évaluer des activités de recherche,Data Analysis et statistiques,12.925579,19.919678
+http://data.europa.eu/esco/skill/5f0082ab-2131-49b5-94d6-a1821daf57d6,demander un financement de recherche,Gestion de projet et analyse métier,13.98047,18.544489
+http://data.europa.eu/esco/skill/833289fa-3646-4010-9d9e-93ba8c9ef2d8,appliquer des principes d’éthique et d’intégrité scientifique de la recherche dans les activités de recherche,Cybersécurité et réseaux,18.63215,19.861145
+http://data.europa.eu/esco/skill/988f4ac3-a37c-4b0a-a40f-4e0e56b5919e,promouvoir le transfert de connaissances,Compétences transversales,16.52261,16.309566
+http://data.europa.eu/esco/skill/3c2e6f38-42c1-46ec-b782-5854b2db330d,ouverture de la chaîne de blocs,Cybersécurité et réseaux,28.20718,-11.172702
+http://data.europa.eu/esco/skill/ff64e9fc-36dd-4035-872a-83aa41dc1ad9,communiquer des résultats scientifiques,Data Analysis et statistiques,15.866595,19.963797
+http://data.europa.eu/esco/skill/d3eccb86-f02d-4950-bfbd-20b9510774a1,appliquer des techniques organisationnelles,Gestion de projet et analyse métier,3.9569192,20.211788
+http://data.europa.eu/esco/skill/b8c01891-e3df-4a4b-948d-95b45e1788f5,cadriciels des appareils mobiles,Développement logiciel,-25.55,-20.892788
+http://data.europa.eu/esco/skill/c7451027-8249-405a-bb1b-342ff0f3fb3b,Salt (outils de gestion de configuration logicielle),Développement logiciel,5.787738,-16.22057
+http://data.europa.eu/esco/skill/6b643893-0a1f-4f6c-83a1-e7eef75849b9,développer à l’aide des services d’informatique en nuage,Développement logiciel,-3.7114837,-23.520094
+http://data.europa.eu/esco/skill/b8eb2517-37d8-43e6-9856-9c29d5c51fde,FileMaker (systèmes de gestion de base de données),Développement logiciel,-9.862035,-13.314448
+http://data.europa.eu/esco/skill/d8829a1d-dbde-435b-b921-29d6462f35c9,Android (systèmes d’exploitation mobiles),Développement logiciel,-26.683695,-20.97147
+http://data.europa.eu/esco/skill/6417a4cc-6f61-4459-a114-761a7fa0279d,Puppet (outils de gestion de configuration logicielle),IA et Machine Learning,3.7513723,-18.449083
+http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da,Jenkins (outils de gestion de configuration logicielle),Développement logiciel,2.427164,-16.540052
+http://data.europa.eu/esco/skill/557e9247-1a2d-4497-aa7f-0cded7768da1,Aircrack (outil de test d’intrusion),"Cloud, systèmes et DevOps",16.286299,-7.882124
+http://data.europa.eu/esco/skill/58783f72-5098-4807-b1d1-954ec2ae94c4,Backbox (outil de test d’intrusion),"Cloud, systèmes et DevOps",15.171103,-7.2247996
+http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985,Prolog (programmation informatique),Développement logiciel,-9.809256,-25.489103
+http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18,Scratch (programmation informatique),Développement logiciel,-10.40906,-23.233711
+http://data.europa.eu/esco/skill/976455eb-5bbe-4493-ae64-ed16c3b009ea,systèmes d’exploitation mobiles,Développement logiciel,-26.399597,-21.272984
+http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b,Pascal (programmation informatique),Développement logiciel,-13.220447,-27.787403
+http://data.europa.eu/esco/skill/11430d93-c835-48ed-8e70-285fa69c9ae6,créer une architecture en nuage,"Cloud, systèmes et DevOps",28.960974,-3.4183326
+http://data.europa.eu/esco/skill/4da4587a-fd0b-4ca2-886c-c42a1562d432,concevoir des réseaux en nuage,"Cloud, systèmes et DevOps",29.564627,-3.1191907
+http://data.europa.eu/esco/skill/6195c5f7-a4fb-425d-a3dd-c4467c4471a3,déployer des ressources en nuage,"Cloud, systèmes et DevOps",29.853998,-2.9760635
+http://data.europa.eu/esco/skill/7b0d5000-00da-4864-b776-6de49a87a669,vision par ordinateur,Data Analysis et statistiques,9.217277,-20.01577
+http://data.europa.eu/esco/skill/7bf4539a-3f2e-4485-876b-1c9306b181af,John The Ripper (outil de test d’intrusion),Cybersécurité et réseaux,14.989877,-10.569329
+http://data.europa.eu/esco/skill/3e2ab38a-4519-4bef-b762-a8bf4836a775,effectuer une réduction des dimensions,IA et Machine Learning,-5.4381604,3.3425722
+http://data.europa.eu/esco/skill/8efa6a7a-6556-4cb8-908d-59d3b5c58d2f,surveillance du nuage et compte rendu,"Cloud, systèmes et DevOps",31.080969,-1.9780374
+http://data.europa.eu/esco/skill/47a49cd6-097d-457a-9f7b-c290c14930d5,analyser des mégadonnées,Data Analysis et statistiques,-1.2624866,4.285081
+http://data.europa.eu/esco/skill/1c2978b8-bb0d-4249-9c23-877571a4dffa,sécurité et conformité du nuage,"Cloud, systèmes et DevOps",29.997522,-1.2091641
+http://data.europa.eu/esco/skill/4f5c1208-62fd-4e5a-a51e-306c06947e11,gérer des données interopérables et réutilisables faciles à trouver et accessibles,Data Engineering et bases de données,2.0656183,4.5699544
+http://data.europa.eu/esco/skill/12274664-b642-4945-b88f-d7787dc3c9dd,élaborer un modèle d’interaction,Compétences transversales,1.724514,-8.729372
+http://data.europa.eu/esco/skill/484d048c-a5d1-46a5-b57f-45b69c0ac552,analyser les données de la base de données sur les canalisations de transport,Data Analysis et statistiques,-4.9767585,10.956056
+http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc,normaliser les données,Data Analysis et statistiques,-6.796736,3.1447158
+http://data.europa.eu/esco/skill/cd50d616-1f8b-481e-983f-68d2674ff82d,intégrer la dimension de genre dans la recherche,Compétences transversales,11.173799,27.848663
+http://data.europa.eu/esco/skill/d5145a9a-602e-40bf-b3e1-f04cf9c3ef86,principes de leadership,Gestion de projet et analyse métier,6.235145,25.350914
+http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44,cybersécurité,Cybersécurité et réseaux,21.95015,1.3109012
+http://data.europa.eu/esco/skill/501537a7-9d63-491d-ae02-09f04767ff1e,vecteurs d’attaque,Cybersécurité et réseaux,20.918709,-1.6595359
+http://data.europa.eu/esco/skill/7e1f9657-ab4e-407c-842f-b846197060e3,réaliser des audits informatiques,Data Analysis et statistiques,-5.3807116,14.311805
+http://data.europa.eu/esco/skill/7814e88f-c133-4c3b-b27f-857afa145d42,législation sur la sécurité des TIC,Cybersécurité et réseaux,22.589422,5.683898
+http://data.europa.eu/esco/skill/14d1e367-3efe-4ec5-86ae-eca48710ee4e,mettre en œuvre les politiques de sécurité des TIC,Cybersécurité et réseaux,20.549568,4.459637
+http://data.europa.eu/esco/skill/c13fb093-5ffb-491a-b8b7-fa2d42a57e2e,mettre en œuvre la sécurité et le respect des règles en matière d’informatique en nuage,Cybersécurité et réseaux,29.687881,-0.8667578
+http://data.europa.eu/esco/skill/553e1d2d-abf1-4b37-8ac4-c5c78a8edbc0,serveurs mandataires,"Cloud, systèmes et DevOps",8.473785,-0.67921543
+http://data.europa.eu/esco/skill/6430eb0d-c6de-46b7-a7fc-3dd2e8e62a69,utiliser un système de billetterie informatisée,Data Analysis et statistiques,10.387349,4.672283
+http://data.europa.eu/esco/skill/af607e5e-4ba1-4e5f-a2a6-dc05806567c7,coordonner des activités technologiques,Gestion de projet et analyse métier,2.8582554,24.6024
+http://data.europa.eu/esco/skill/cf532795-a1fd-43bd-8407-6e43f877e6e3,gestion des appareils mobiles,Gestion de projet et analyse métier,19.082232,3.685998
+http://data.europa.eu/esco/skill/14ced458-5f4b-495f-bd3d-9c240614bda0,Adobe Photoshop,Développement logiciel,4.1783924,-29.11442
+http://data.europa.eu/esco/skill/27b913f0-3c52-448b-ad27-fc6ef08fb326,Adobe Illustrator,Développement logiciel,3.8244777,-28.967737
+http://data.europa.eu/esco/skill/013441c1-1f13-47e9-80c4-9a53e8e1bc05,KDevelop,Développement logiciel,-8.986183,-21.037422
+http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7,JavaScript,Développement logiciel,-17.336557,-22.704197
+http://data.europa.eu/esco/skill/449d119b-2d66-43a9-9230-7d27f16afbb6,Xcode,Développement logiciel,-8.309692,-23.546267
+http://data.europa.eu/esco/skill/709ef32a-7435-48e2-8fa2-16e389ecab8a,Cisco,Développement logiciel,-14.951893,11.516347
+http://data.europa.eu/esco/skill/a57a54b6-2f2e-43e4-9621-b52f4a63cb08,LDAP,Data Engineering et bases de données,-23.164728,-6.146392
+http://data.europa.eu/esco/skill/2891f0dc-4426-4a9a-8fbb-db4fb0a66f91,Nessus,Développement logiciel,16.475708,-13.58394
+http://data.europa.eu/esco/skill/3f4dab51-572b-4e2c-85ef-3b4c3f7094e1,XQuery,Data Engineering et bases de données,-21.713343,-2.8881042
+http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8,Objective-C,Développement logiciel,-11.946281,-22.27136
+http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f,PHP,Développement logiciel,-16.609386,-24.796858
+http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50,ASP.NET,Développement logiciel,-15.075831,-21.949406
+http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead,SQL Server,Data Engineering et bases de données,-16.395372,-6.2888546
+http://data.europa.eu/esco/skill/a7f0fbe0-c546-4f30-8e41-34a58c64567e,stockage de données,Data Engineering et bases de données,-0.7421861,-0.77806234
+http://data.europa.eu/esco/skill/b16bcbcb-1d3f-42b3-a6a5-b91348a72b70,WildFly,Développement logiciel,-20.275816,-18.660141
+http://data.europa.eu/esco/skill/54d774a3-de3b-4425-b0d7-c03bc99a0937,mettre en place des programmes de formation à la cybersécurité,Cybersécurité et réseaux,22.480055,-0.5340441
+http://data.europa.eu/esco/skill/be20d05c-f6b4-4580-9fcf-f00f4baab562,prendre des décisions fondées sur les données,Data Analysis et statistiques,-1.9825513,19.97535
+http://data.europa.eu/esco/skill/1774bd31-8893-44cf-9498-7e3d95508419,lecteur d’écran,Développement logiciel,-2.0059466,-21.386332
+http://data.europa.eu/esco/skill/d38871eb-b988-495e-8fca-345677b597a8,estimation de l’état interne d'un système énergétique,Data Analysis et statistiques,-5.8228784,8.499405
+http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9,conception des systèmes,Gestion de projet et analyse métier,-7.2567663,-8.339692
+http://data.europa.eu/esco/skill/8b0f73ff-d36b-4196-bb83-464c3a6ef07d,théorie des jeux,Gestion de projet et analyse métier,8.990085,21.23964
+http://data.europa.eu/esco/skill/98a1dec3-8138-4f46-a596-5e2a83b884b9,analyse des entreprises,Data Analysis et statistiques,-0.97902614,11.326149
+http://data.europa.eu/esco/skill/f6ac6241-adb2-4ce2-b35f-09832cbb11ea,analyse empirique,Data Analysis et statistiques,-0.12721524,7.5277424
+http://data.europa.eu/esco/skill/74e49482-75e8-4637-bdb1-fff868d02f7a,littérature scientifique,Data Analysis et statistiques,15.945505,21.069786
+http://data.europa.eu/esco/skill/68ef0e4d-5542-4e64-84f4-752cce5a3c22,techniques de modélisation statistique,Data Analysis et statistiques,-2.3352103,8.199211
+http://data.europa.eu/esco/skill/0ffdb6ac-03b5-4f1c-bfcc-3d9cb874fdf9,évaluation de la sécurité des systèmes et produits informatiques,Cybersécurité et réseaux,16.892754,-2.395249
+http://data.europa.eu/esco/skill/33e584f9-ff7a-4979-bfc0-5a3a374a145a,analyse des réseaux sociaux,Compétences transversales,12.733171,22.114342
+http://data.europa.eu/esco/skill/08a3dcea-12de-447b-a3a5-aa657abc5e97,réalisation de tests d’ingénierie sociale,Cybersécurité et réseaux,20.493156,-1.5716016
+http://data.europa.eu/esco/skill/edebd83d-35f6-4ed5-a940-6c203d178c01,science des big data,IA et Machine Learning,-3.8012257,4.311879
+http://data.europa.eu/esco/skill/11c56452-fcec-4b00-9695-cca4728e5048,analyse marketing,Data Analysis et statistiques,-3.3943326,18.850943
+http://data.europa.eu/esco/skill/e464363b-8346-421d-9035-52118b76d8c8,biologie computationnelle,Data Engineering et bases de données,-5.0090365,5.9207277
+http://data.europa.eu/esco/skill/5b26f08b-88bc-45f0-b901-530d7786466b,informatique scientifique,Développement logiciel,-2.5369873,-9.616358
+http://data.europa.eu/esco/skill/8f6ed69b-29d0-4c01-81ba-f05920a185f3,conservation numérique,Développement logiciel,19.722412,11.648763
+http://data.europa.eu/esco/skill/02058de6-4b98-449f-8a45-8588b0eb2446,ingénierie des réseaux,Développement logiciel,-15.703142,6.8631754
+http://data.europa.eu/esco/skill/6360a934-cc87-4954-9656-b32db20592e3,analyse quantitative,Data Analysis et statistiques,-3.3271806,7.6429305
+http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639,data ingineering,Data Engineering et bases de données,-0.5794783,3.3167777
+http://data.europa.eu/esco/skill/397da142-ab35-48fe-b154-7c38f447adfb,systèmes numériques,"Cloud, systèmes et DevOps",0.55212575,-2.4535615
+http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c,services web,Data Engineering et bases de données,-15.479048,3.1562493
+http://data.europa.eu/esco/skill/071233c4-ad2b-4f50-b79f-768d2231163e,système de noms de domaine,Data Engineering et bases de données,-16.086428,0.38071862
+http://data.europa.eu/esco/skill/65e58886-bd1e-4c5b-8ca5-8d9b353c8aa1,logiciel de visualisation des données,Data Analysis et statistiques,2.90636,-25.810907
+http://data.europa.eu/esco/skill/45f1ae17-c20d-40fc-9307-7d33b6ca9213,reconnaissance d’images,Data Analysis et statistiques,9.211404,-20.009485
+http://data.europa.eu/esco/skill/46e93774-7c6a-4dc5-bae9-be97cc461093,système interorganisationnel de logiciels médiateurs,Développement logiciel,-14.574132,3.3927255
+http://data.europa.eu/esco/skill/d78dedfc-21d2-45fd-ba05-e56b7a8865e6,normes de réseau,Cybersécurité et réseaux,22.235823,7.2183614
+http://data.europa.eu/esco/skill/7f2afce6-e98b-4bbe-8441-d52b45e28ab8,réglementation en matière de télécommunications,Cybersécurité et réseaux,22.616365,6.427663
+http://data.europa.eu/esco/skill/93e65de1-923c-437e-aa5b-e6002967ce71,plateformes collaboratives en ligne,Compétences transversales,7.3849106,-1.0729462
+http://data.europa.eu/esco/skill/fc94266b-322d-4f1d-87a0-03f999e72344,principes du minage et de la technologie de la blockchain,Cybersécurité et réseaux,28.650534,-8.667726
+http://data.europa.eu/esco/skill/93b22bbf-ece1-4e2d-8d47-0c9392c5a4fd,développer la technologie de la blockchain,"Cloud, systèmes et DevOps",28.441765,-9.412208
+http://data.europa.eu/esco/skill/8300443c-c793-4102-bff5-aa917a0cb39f,feuille de route pour la mise en œuvre de la technologie de la chaine de blocs,Développement logiciel,28.442041,-9.452051
+http://data.europa.eu/esco/skill/020918ef-4b55-47c1-8430-ab7b8f6a7377,transférer des données existantes,Data Engineering et bases de données,1.3731468,-0.312091
+http://data.europa.eu/esco/skill/00c04e40-35ea-4ed1-824c-82f936c8f876,développement par incréments,Développement logiciel,-11.692987,-17.783735
+http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02,Haskell,Développement logiciel,-12.912377,-25.85772
+http://data.europa.eu/esco/skill/59ea80e1-463a-4dba-82c6-d0b6d577d532,dessin industriel,Gestion de projet et analyse métier,0.7874767,-24.513693
+http://data.europa.eu/esco/skill/d2adb565-a865-424d-aeb5-9fbcbf2afe2a,Joomla,Développement logiciel,-22.418367,-11.186208
+http://data.europa.eu/esco/skill/496932f1-0b6b-4f73-9432-d95c7ddcd43b,recruter des employés,Compétences transversales,5.1720443,27.487509
+http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2,définir les exigences techniques,Gestion de projet et analyse métier,-5.7240505,20.681639
+http://data.europa.eu/esco/skill/e9575f7f-053a-439e-8074-f93df3334e92,éthique des données,Data Analysis et statistiques,19.84812,19.788885
+http://data.europa.eu/esco/skill/a1eef0f4-133f-464a-a8f1-68fe3e8cc1b4,analyse des soins de santé,Data Analysis et statistiques,3.377216,7.1222034
+http://data.europa.eu/esco/skill/0760bfac-9a03-427a-ad84-ccd33a2f2ae8,modélisation mathématique,Gestion de projet et analyse métier,-3.7033527,-5.901922
+http://data.europa.eu/esco/skill/9fc400ac-8ed2-4aff-915f-aa4f2609ec7b,recherche pluridisciplinaire,Gestion de projet et analyse métier,11.623207,20.616436
+http://data.europa.eu/esco/skill/726abd5a-d23c-44b9-abb0-f22bbe95f1d3,recherche opérationnelle,Gestion de projet et analyse métier,-0.8873971,15.999802
+http://data.europa.eu/esco/skill/6f1edc19-191f-4ba5-a048-ee69aff05bab,ingénierie de sécurité,Cybersécurité et réseaux,20.194567,1.0138215
+http://data.europa.eu/esco/skill/ba1b0441-a6b8-4e57-8ccc-871012f63e42,logiciel de négociation,Développement logiciel,-3.9681935,-12.290911
+http://data.europa.eu/esco/skill/9190d87f-9792-42e0-bb7f-64294a656bcd,contrôler la performance du système,Développement logiciel,2.1953597,-12.396186
+http://data.europa.eu/esco/skill/c32ad607-0c4d-4e34-b73f-668298f7bf13,appliquer des compétences de communication technique,Compétences transversales,-0.0025826353,27.670713
+http://data.europa.eu/esco/skill/43b13058-68d0-40c6-8031-caf5a7b7d20c,tenir des registres de travaux,Gestion de projet et analyse métier,9.736443,14.302508
+http://data.europa.eu/esco/skill/9136cbf1-7916-4f1c-bc9a-0318ee1d6016,Interaction homme-machine,Compétences transversales,4.7122183,-4.2525387
+http://data.europa.eu/esco/skill/4463a721-69f3-413d-8321-43e3af13a4f1,utiliser des bases de données,Data Engineering et bases de données,-10.744807,-1.7012333
+http://data.europa.eu/esco/skill/c4b626c1-e71c-44ec-9f88-042766f37fcc,convivialité de l’application,Développement logiciel,4.242339,-11.754776
+http://data.europa.eu/esco/skill/7af6e9e8-1e11-4c0b-b7c6-ac96bbbbc674,coordonner des équipes d’ingénieurs,Gestion de projet et analyse métier,3.0311508,25.962568
+http://data.europa.eu/esco/skill/5da8018b-ae85-4cde-ad93-0394369018f3,SPARQL,Data Engineering et bases de données,-20.78021,-6.2583003
+http://data.europa.eu/esco/skill/611ed16b-99bf-4840-9cab-f55d1d286e0a,stocker des données et des systèmes numériques,Data Engineering et bases de données,7.287276,3.2423024
+http://data.europa.eu/esco/skill/be0ff6d8-5e61-4021-9c89-e40cf0b75cc6,mesurer l’ergonomie d’un logiciel,Développement logiciel,5.699195,-12.003147
+http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f,outils de gestion de configuration logicielle,Développement logiciel,3.5666962,-16.215595
+http://data.europa.eu/esco/skill/7369f779-4b71-4aab-8836-48b69c676eec,administrer un système de gestion de bases de données relationnelles,Data Engineering et bases de données,-14.922349,-4.905036
+http://data.europa.eu/esco/skill/bc0b0b5d-f6be-405a-b224-b6902a4dbe97,gérer une identité numérique,Data Engineering et bases de données,16.802752,7.761888
+http://data.europa.eu/esco/skill/fc2f1d4f-a46f-471e-a618-cbd4d0496a53,mettre en œuvre un système de reprise d’activité,Gestion de projet et analyse métier,11.782356,3.4831378
+http://data.europa.eu/esco/skill/1110c92f-3059-445a-9436-0f4200d365f5,Sass,Data Engineering et bases de données,-6.0765,-32.935154
+http://data.europa.eu/esco/skill/f4a85869-1855-45d5-a43c-7ee8cd451996,effectuer des tests de sécurité des TIC,Cybersécurité et réseaux,17.729935,-4.62944
+http://data.europa.eu/esco/skill/0dc7aa1b-b5af-4f4b-81ce-ee22ed8b6926,évaluer les connaissances en TIC,Data Analysis et statistiques,-8.9250145,11.736695
+http://data.europa.eu/esco/skill/3e23db60-0c3d-498a-a6ac-ffbed0ecb033,normes d’accessibilité TIC,Développement logiciel,19.527124,8.00805
+http://data.europa.eu/esco/skill/cf3e976d-2c3e-495c-a874-f9e8a66d3b48,effectuer des sauvegardes,Data Engineering et bases de données,7.710231,4.021438
+http://data.europa.eu/esco/skill/0ee94af1-b445-4973-9c3f-459fab250342,appliquer la gestion des conflits,Compétences transversales,7.296068,30.274513
+http://data.europa.eu/esco/skill/71c2f41e-14de-4b23-82ad-5dbcd54ba5b0,déployer des systèmes TIC,"Cloud, systèmes et DevOps",-11.779958,10.934659
+http://data.europa.eu/esco/skill/0d168770-4d9c-4096-b048-a6577818d306,Apache Maven,"Cloud, systèmes et DevOps",-21.316706,-17.193676
+http://data.europa.eu/esco/skill/e2d0daae-2aa1-40cc-99e2-b340b02f97d3,gestion des données produit,Développement logiciel,4.4598904,-13.714106
+http://data.europa.eu/esco/skill/8359bd04-d2cb-4757-af1f-39a921df9efe,supprimer un virus informatique ou un logiciel malveillant d’un ordinateur,Cybersécurité et réseaux,23.883959,-5.6644998
+http://data.europa.eu/esco/skill/e79dab00-fe87-48f2-b8cc-f48b68bc7f35,WhiteHat Sentinel,Cybersécurité et réseaux,19.55653,-12.297883
+http://data.europa.eu/esco/skill/64db87c7-2360-4e20-88d3-d222402e477c,écrire la documentation d’une base de données,Data Engineering et bases de données,-11.458638,-3.741347
+http://data.europa.eu/esco/skill/07e51c60-763a-4335-b4ec-70a15f66d328,proposer des solutions TIC aux problèmes des entreprises,Gestion de projet et analyse métier,-7.3884544,15.934862
+http://data.europa.eu/esco/skill/5d9e766b-8f17-4e17-bfab-3bb0e0719791,définir des normes de qualité,Compétences transversales,-6.9241076,24.963644
+http://data.europa.eu/esco/skill/5592ab32-4e7a-4cda-8e64-ca36d5de8a10,s’adapter à des changements de situation,Compétences transversales,6.3298326,22.397268
+http://data.europa.eu/esco/skill/43ec6db6-33f7-449b-a566-5779a7e8997a,OpenEdge Database,Data Engineering et bases de données,-17.188099,-8.000024
+http://data.europa.eu/esco/skill/3cee858e-79e8-4a4b-b99f-93c7f735d58b,DB2,Data Engineering et bases de données,-15.545433,-7.3284554
+http://data.europa.eu/esco/skill/dc72ad0a-c5dc-4abd-bc0d-ca43e82162e1,établir des relations d'affaires,Compétences transversales,1.9323093,28.808884
+http://data.europa.eu/esco/skill/c241f5a5-e23f-47bf-ad24-d83ea0010166,gérer la documentation de manière adéquate,Compétences transversales,9.014929,9.087427
+http://data.europa.eu/esco/skill/a8d24a95-47b3-4f88-92e7-06600bcd3612,gérer le développement professionnel personnel,Compétences transversales,7.2245455,27.509777
+http://data.europa.eu/esco/skill/1e7ed56a-6d6b-422f-962e-38543d150755,gérer les changements dans un système de TIC,"Cloud, systèmes et DevOps",-10.968079,13.4506445
+http://data.europa.eu/esco/skill/c55caed2-de9e-4a25-819e-a0b0e83fba1b,faire une présentation en direct,Gestion de projet et analyse métier,13.784259,14.972555
+http://data.europa.eu/esco/skill/979cf728-896f-4f2c-8fa8-2698ca0d4930,publier des recherches universitaires,Compétences transversales,15.242154,23.99639
+http://data.europa.eu/esco/skill/b9bf9e17-ae47-417b-bbb1-e8b7c263ccac,identifier les exigences légales,Gestion de projet et analyse métier,-5.949685,22.484646
+http://data.europa.eu/esco/skill/283cbcd3-7101-4dbb-be37-56f3625515b1,fournir des conseils en TIC,Gestion de projet et analyse métier,-7.793807,16.677494
+http://data.europa.eu/esco/skill/1dd23dba-dd00-45ab-abf4-642902538317,effectuer une analyse de risque,Gestion de projet et analyse métier,15.523987,0.3595211
+http://data.europa.eu/esco/skill/0a43729f-2a79-4dae-9faa-95520daae79f,appliquer les politiques d’une entreprise,Gestion de projet et analyse métier,0.6510037,20.778362
+http://data.europa.eu/esco/skill/4e5687e3-3d3a-4f5e-b76a-93da0124d453,tactiques opérationnelles pour les réactions aux situations d’urgence,Gestion de projet et analyse métier,13.727488,1.3050091
+http://data.europa.eu/esco/skill/732cb4dd-af91-4c88-9a9f-5fc62144e500,fournir des informations,Data Analysis et statistiques,15.229685,15.157179
+http://data.europa.eu/esco/skill/03b9b491-fc9b-4868-914a-bf7cd47b5041,trouver des solutions aux problèmes,Gestion de projet et analyse métier,7.0716705,20.736755
+http://data.europa.eu/esco/skill/6eff134b-e34f-4d6e-a6e8-5e47cf2228d0,gestion des risques,Data Analysis et statistiques,16.061949,-0.28084645
+http://data.europa.eu/esco/skill/713fb616-118e-40bc-9366-4a69879a49d5,mettre en œuvre des processus de qualité des données,Data Analysis et statistiques,1.4719912,8.039756
+http://data.europa.eu/esco/skill/b1604a2d-c26a-427d-bda9-b8073a319fe9,adapter la capacité d’un système de TIC,"Cloud, systèmes et DevOps",-11.984589,12.161205
+http://data.europa.eu/esco/skill/541561bc-510c-4a99-881c-2d8bf5a85462,utiliser un logiciel de dessin technique,Développement logiciel,0.36017352,-22.09576
+http://data.europa.eu/esco/skill/ff25cbf0-6978-4c4c-887e-d4b185410d74,effectuer des tests de récupération de logiciel,Développement logiciel,8.836155,-9.685061
+http://data.europa.eu/esco/skill/9e84a506-df06-4be3-874a-fa01293e3dd5,procédés d'une entreprise,Gestion de projet et analyse métier,3.0568488,21.67155
+http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28,programmation web,Développement logiciel,-4.0438766,-27.012287
+http://data.europa.eu/esco/skill/6a899482-8bcf-40ca-ae67-579a1cc467ab,gérer un projet d'ingénierie,Gestion de projet et analyse métier,6.388112,16.560816
+http://data.europa.eu/esco/skill/84f58e3d-8669-4d83-8c1d-5dd1e73a654f,créer des schémas de base de données,Data Engineering et bases de données,-11.936995,-2.6881428
+http://data.europa.eu/esco/skill/f0ff6f10-cbb4-44c0-acd5-ed17046b1396,installer des répéteurs de signal,Développement logiciel,8.566769,-4.199965
+http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426,SAP R3,Développement logiciel,-16.095924,-26.627651
+http://data.europa.eu/esco/skill/f6868852-9bf6-4899-a5d6-5f9532fb877d,concevoir des interfaces pour les composants,Développement logiciel,-2.3201044,-15.808621
+http://data.europa.eu/esco/skill/bb165899-d95f-4433-95f2-173fefd716d2,développer des logiciels de statistique,Développement logiciel,-1.4226012,10.303664
+http://data.europa.eu/esco/skill/fafe0b9d-dbd9-46bd-b770-26299539ce66,modèles de qualité des processus d’information et de communication,Gestion de projet et analyse métier,-6.856444,14.567568
+http://data.europa.eu/esco/skill/4fabca9a-7435-4f33-b1da-3cdb00340fdc,réaliser des recherches scientifiques,Gestion de projet et analyse métier,5.3930163,8.636527
+http://data.europa.eu/esco/skill/5da73370-f6b9-417d-a94c-09bf01f84aa2,utiliser un logiciel de contrôle d’accès,Développement logiciel,17.053684,9.178797
+http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38,algorithmes,IA et Machine Learning,-6.4145527,-5.9657693
+http://data.europa.eu/esco/skill/4b2c4de9-43d7-4905-9d58-bc2e7d84b2e1,gérer des procédures d'appels d'offres,Gestion de projet et analyse métier,-2.9389882,25.523775
+http://data.europa.eu/esco/skill/f60c9e52-95fc-4ca1-a73c-18a491153b63,prendre des décisions commerciales stratégiques,Gestion de projet et analyse métier,-1.9952155,23.209696
+http://data.europa.eu/esco/skill/c2296e2e-5fef-4f24-a24f-e5b3792268be,fournir une assistance TIC,Data Engineering et bases de données,-3.7128608,12.869564
+http://data.europa.eu/esco/skill/cace7a77-38b7-4cdf-8171-e17692bef5f6,répondre aux demandes des clients,Data Analysis et statistiques,-0.29824197,31.70645
+http://data.europa.eu/esco/skill/8785ccda-6f9f-4cf3-9033-fda10653d0be,JSSS,Data Engineering et bases de données,-4.363177,-31.421919
+http://data.europa.eu/esco/skill/0daaf096-1639-461c-bf1a-bbeea77e6b67,politique de gestion interne des risques,Data Analysis et statistiques,16.6591,-0.43529317
+http://data.europa.eu/esco/skill/7557f0f4-b8bc-4ac0-b91e-222ab1ba744f,outils d’automatisation de test TIC,Développement logiciel,11.513104,-10.757928
+http://data.europa.eu/esco/skill/8c4c49d4-9708-433f-8ca7-bf2c5211ee49,développer des idées créatives,Gestion de projet et analyse métier,1.8431587,-22.032665
+http://data.europa.eu/esco/skill/acf0a78c-f4e3-4bd9-a5cc-9cf4791b3b95,mettre en place un réseau privé virtuel,Cybersécurité et réseaux,26.1471,1.8125033
+http://data.europa.eu/esco/skill/cef5c0f8-1e40-4c09-b6a7-aa7811849e5d,éthique,Cybersécurité et réseaux,20.562063,19.944603
+http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,exécuter des tests de logiciel,Développement logiciel,9.120265,-11.271982
+http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17,utiliser des patrons de conception,Développement logiciel,-3.2547333,-13.827329
+http://data.europa.eu/esco/skill/4b51e76e-9e8a-455f-a289-5b48246345c4,composants matériels,"Cloud, systèmes et DevOps",-0.91341835,-3.6340666
+http://data.europa.eu/esco/skill/f0010b93-5552-45cb-ad26-168c8168f319,Nexpose,Développement logiciel,17.41259,-10.280726
+http://data.europa.eu/esco/skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f,effectuer une analyse de données,Data Analysis et statistiques,-0.9521037,7.192976
+http://data.europa.eu/esco/skill/cd5efa8c-e44d-4cbc-91c6-796018dbed68,assurer la gestion de projets,Gestion de projet et analyse métier,5.8856087,16.964401
+http://data.europa.eu/esco/skill/c2cbbccf-4ffd-4626-86e7-505b39c872a0,installer une protection anti-spam,Cybersécurité et réseaux,23.45496,-4.339966
+http://data.europa.eu/esco/skill/94b2c46e-6338-4a1d-950a-d44eef018c53,collaborer avec des ingénieurs,Compétences transversales,3.25967,26.386745
+http://data.europa.eu/esco/skill/3ce1fe19-7f9e-4070-941d-651673a5693b,systèmes d’aide à la décision,Gestion de projet et analyse métier,-4.8644753,16.696457
+http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (programmation informatique),Développement logiciel,-13.218087,-27.486902
+http://data.europa.eu/esco/skill/84251cb1-babf-4d17-a3cd-baa642c24c8d,IBM Informix,Data Engineering et bases de données,-16.325981,-9.984419
+http://data.europa.eu/esco/skill/e5b5053e-0ef6-4c4e-a3f2-42f955f4322c,installer un pare-feu,Cybersécurité et réseaux,26.108929,1.209575
+http://data.europa.eu/esco/skill/477173ca-5fc2-406b-9122-95d92811f284,communiquer avec les parties intéressées,Compétences transversales,1.7504287,28.632784
+http://data.europa.eu/esco/skill/fbafa41f-cd05-4109-a649-8b44d306d779,créer des modèles de données,Data Engineering et bases de données,-7.1695,-2.192459
+http://data.europa.eu/esco/skill/a56dec32-05ef-45de-a256-ee6741f356db,confidentialité de l’information,Cybersécurité et réseaux,24.210857,4.1302857
+http://data.europa.eu/esco/skill/85038d57-1fdd-40de-b908-2c005545a8c3,SketchBook Pro,Développement logiciel,2.863047,-28.745405
+http://data.europa.eu/esco/skill/561c2525-5bd8-4d86-8f45-820f4be7db93,rédiger les conclusions d’un test,Data Analysis et statistiques,11.300494,17.403664
+http://data.europa.eu/esco/skill/505e4ef3-7ce4-437d-b7b4-5c608f71c258,construire des systèmes de recommandation,Data Engineering et bases de données,-9.234549,-4.487376
+http://data.europa.eu/esco/skill/ce26e71f-2d47-474e-89b6-7920931ac4fc,iOS,Développement logiciel,-26.182629,-22.007404
+http://data.europa.eu/esco/skill/7253d98c-4a6d-4e37-8b6c-accca9f4b639,développer une suite de tests TIC,Développement logiciel,10.251342,-10.923787
+http://data.europa.eu/esco/skill/a47d194d-0ffd-4aaa-b695-fbbe0255000e,concevoir un système d’information,Data Engineering et bases de données,-7.3744235,-8.657044
+http://data.europa.eu/esco/skill/2de4572a-4724-4f76-afc2-72a568a264ac,parler plusieurs langues,Compétences transversales,7.0174127,-6.04434
+http://data.europa.eu/esco/skill/e54ff029-1ce9-447d-a5b2-eb7283a23e6e,former le personnel,Gestion de projet et analyse métier,5.4483294,26.29522
+http://data.europa.eu/esco/skill/db36f7f1-5900-45bd-9ffb-f2b19c4362ac,aider les utilisateurs de systèmes d'information,Compétences transversales,-2.9244447,13.784014
+http://data.europa.eu/esco/skill/ae4f0cc6-e0b9-47f5-bdca-2fc2e6316dce,gérer des environnements TIC de virtualisation,"Cloud, systèmes et DevOps",0.96517587,-4.5467277
+http://data.europa.eu/esco/skill/f0393af3-bcd9-41af-a36e-0cfb83b60081,gérer le système normalisé de planification des ressources d'une entreprise,Gestion de projet et analyse métier,-1.2308912,18.400282
+http://data.europa.eu/esco/skill/de586dcf-d7e5-4340-bf5b-d59026f1b436,outil de test d’intrusion,Cybersécurité et réseaux,17.995234,-6.4136252
+http://data.europa.eu/esco/skill/e2103a1d-4a84-47a9-b4f7-774787573449,législation sur les droits d'auteur,Cybersécurité et réseaux,26.464876,7.649006
+http://data.europa.eu/esco/skill/c7cc6dc5-d56b-4323-8e5c-47c4022f615f,méthodes d’assurance qualité,Gestion de projet et analyse métier,-7.222312,25.99775
+http://data.europa.eu/esco/skill/cc7370dd-69fa-4c67-a96f-d4d135d38700,évaluation de la qualité de données,Data Analysis et statistiques,1.4550065,8.440297
+http://data.europa.eu/esco/skill/89f6560b-2194-45c9-9ece-d33049a73eef,génie informatique,Développement logiciel,-2.5156589,-9.676417
+http://data.europa.eu/esco/skill/9531fe02-1e1f-4a36-95f7-a76a77cd4b8d,consulter les clients d'une entreprise,Compétences transversales,0.8223549,30.533882
+http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777,CSS,Développement logiciel,-3.7688541,-30.767809
+http://data.europa.eu/esco/skill/86d2e2ea-1ba2-4aa6-b465-8a1f9abc81b8,appliquer des politiques de sécurité de l’information,Cybersécurité et réseaux,23.11501,3.875191
+http://data.europa.eu/esco/skill/be48353d-25c7-4f86-bea9-7b9e248fbc6e,interpréter des exigences techniques,Gestion de projet et analyse métier,-5.972222,21.11013
+http://data.europa.eu/esco/skill/57231a22-4da7-49c8-97b8-75672feadf1e,gérer des données quantitatives,Data Analysis et statistiques,0.32181093,5.5906634
+http://data.europa.eu/esco/skill/cb668e89-6ef5-4ff3-ab4a-506010e7e70b,gérer une équipe,Compétences transversales,1.7321758,26.33906
+http://data.europa.eu/esco/skill/fde186df-c9c4-49f5-b2a5-d66adc7c43a5,négocier des conditions d'achat,Gestion de projet et analyse métier,-4.283728,26.02966
+http://data.europa.eu/esco/skill/bb2b4485-2bad-402f-8517-44bf7d9afff4,installer un logiciel antivirus,Cybersécurité et réseaux,23.815958,-5.470641
+http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4,développer un prototype de logiciel,Développement logiciel,-9.858822,-16.102179
+http://data.europa.eu/esco/skill/2a3a96a3-709e-4d60-81f6-d247d6933f13,gérer la sécurité du système,Cybersécurité et réseaux,19.652304,-1.1337323
+http://data.europa.eu/esco/skill/38d49d88-9069-467b-b29e-3cae739bdd4d,construire des modèles prédictifs,IA et Machine Learning,-2.9991102,9.078556
+http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a,C#,Développement logiciel,-12.899148,-23.308569
+http://data.europa.eu/esco/skill/24310a7b-5db1-4917-a705-4835630227ca,rédiger des rapports d’incidents,Data Analysis et statistiques,23.242825,14.342799
+http://data.europa.eu/esco/skill/20c920d4-7ff7-4676-ba61-3f04490d9416,suivre les évolutions en matière de solutions de systèmes d’information,Data Analysis et statistiques,-4.170152,14.767629
+http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f,gérer une base de données,Data Engineering et bases de données,-12.955479,-3.7750506
+http://data.europa.eu/esco/skill/1b70a55d-b8a4-49fc-96c6-15ab4cff2522,utiliser des techniques de traitement des données,Data Analysis et statistiques,-1.1613855,5.1491137
+http://data.europa.eu/esco/skill/d54a1355-05c8-45eb-9c42-267d2cfcdf44,dispenser une formation technique,Développement logiciel,-0.7506134,-7.4824214
+http://data.europa.eu/esco/skill/82de2df7-0d6c-42b1-94ac-b3e9a029e917,utiliser des outils de sauvegarde et de récupération,Data Engineering et bases de données,7.4719234,2.864523
+http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7,menaces de sécurité des applications web,Cybersécurité et réseaux,21.16471,-3.159412
+http://data.europa.eu/esco/skill/92721092-fe7c-4689-96bd-4f02385bc0e7,gérer des contrats,Gestion de projet et analyse métier,9.503547,8.206522
+http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73,développer des tests logiciels automatisés,Développement logiciel,8.748821,-10.577907
+http://data.europa.eu/esco/skill/1b7c716e-af95-4cda-a42f-6479c8b139f5,MDX,Data Engineering et bases de données,-22.236332,-4.225348
+http://data.europa.eu/esco/skill/32428b21-514b-42c2-81b5-244a7804ea74,fourniture d’équipement de réseau TIC,Développement logiciel,-14.154508,11.192167
+http://data.europa.eu/esco/skill/dad7e408-162f-46a4-8567-db560e19e2fc,déterminer les faiblesses d’un système TIC,Cybersécurité et réseaux,19.594112,-0.50354785
+http://data.europa.eu/esco/skill/c544a9f3-5945-4b54-afed-de0697852817,communiquer les résultats d’analyse,Data Analysis et statistiques,11.669124,18.359695
+http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389,fournir une présentation visuelle des données,Data Analysis et statistiques,2.794205,-25.301569
+http://data.europa.eu/esco/skill/c3c2420c-ce9a-4371-8eed-1db479c3a562,rédiger des publications scientifiques,Data Analysis et statistiques,15.981715,23.084139
+http://data.europa.eu/esco/skill/3bddfd7c-ab6d-40c2-883d-5e97fb7640ba,concevoir un logiciel,Développement logiciel,-6.966931,-17.021435
+http://data.europa.eu/esco/skill/b0ac313d-de44-4344-ada6-76d2177b6d92,Synfig,Développement logiciel,4.057234,-27.218422
+http://data.europa.eu/esco/skill/b0096dc5-2e2d-4bc1-8172-05bf486c3968,concevoir des interfaces d’application,Développement logiciel,-2.4891505,-16.297728
+http://data.europa.eu/esco/skill/25b291b5-8245-4d9d-b391-86a8a31d7109,utiliser la programmation concurrente,Développement logiciel,-11.260484,5.626713
+http://data.europa.eu/esco/skill/9e06bac6-6b91-48ca-8b7d-c1f48cdecd7c,résoudre les problèmes des systèmes d’information,Data Analysis et statistiques,12.431388,5.708692
+http://data.europa.eu/esco/skill/75b30aeb-34c0-40f4-b77d-271d75a98b14,améliorer les processus d’entreprise,Gestion de projet et analyse métier,3.2206423,21.569345
+http://data.europa.eu/esco/skill/c5ed451b-ef39-47a3-aee7-8f5be0aa8431,CA Datacom/DB,Data Engineering et bases de données,-17.144022,-2.2571502
+http://data.europa.eu/esco/skill/ddfe79e2-c2e3-4ba7-9bdf-3820b4f75b54,identifier les besoins des utilisateurs de TIC,Data Analysis et statistiques,-9.025257,13.082196
+http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e,standards du World Wide Web Consortium,Développement logiciel,-19.99765,-12.289247
+http://data.europa.eu/esco/skill/86f7126d-97fd-4da5-be96-d1cf6ecd54e6,Microsoft Visio,Développement logiciel,1.2533027,-28.498035
+http://data.europa.eu/esco/skill/de9f85ba-e77f-48fd-8c66-f5ebaf32d655,Oracle Relational Database,Data Engineering et bases de données,-15.387621,-6.415166
+http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259,Microsoft Visual C++,Développement logiciel,-6.92665,-24.92137
+http://data.europa.eu/esco/skill/022dc430-872a-473a-9cf4-fed4895e58ad,définir la structure physique de la base de données,Data Engineering et bases de données,-12.091371,-0.93811315
+http://data.europa.eu/esco/skill/ed39edd3-44d0-4a16-9796-bfb99f92baf3,méthodes d’analyse de la performance des TIC,Data Analysis et statistiques,-6.085348,12.680761
+http://data.europa.eu/esco/skill/ea412de3-9d7a-4943-8d8c-c6d3c7495d0e,exécuter un test d’intégration,Développement logiciel,7.986763,-12.964632
+http://data.europa.eu/esco/skill/71746a0b-e58d-4dc4-ad03-bd84082eae21,recueillir les commentaires des clients sur des applications,Data Analysis et statistiques,-0.04792003,13.68637
+http://data.europa.eu/esco/skill/f049d050-12da-4e40-813a-2b5eb6df6b51,Internet des objets,Cybersécurité et réseaux,21.505304,8.196627
+http://data.europa.eu/esco/skill/7d10fcb2-b368-48ab-996b-7c9fafcf68ed,utiliser la programmation automatique,Développement logiciel,-5.2788973,-21.226358
+http://data.europa.eu/esco/skill/f7b5d916-52f0-4865-b6a6-e1a3b711cb5e,mettre en œuvre une planification stratégique,Gestion de projet et analyse métier,3.3893068,18.935812
+http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806,langage de requête Cadre de Description des Ressources,Data Engineering et bases de données,-21.13679,-6.668091
+http://data.europa.eu/esco/skill/b0a3bb25-a02f-43ed-ab1f-994fa66a424a,traitement analytique en ligne,Data Analysis et statistiques,-3.420716,1.577178
+http://data.europa.eu/esco/skill/6fa1c2c0-a012-4ca0-9642-e01569ba322c,intégration de systèmes de TIC,"Cloud, systèmes et DevOps",-12.904216,9.238565
+http://data.europa.eu/esco/skill/f7e2eb04-3e50-4561-bce1-7e51a1fec308,définir l’architecture logicielle,Développement logiciel,-6.9782534,-14.5142145
+http://data.europa.eu/esco/skill/41bf7ede-fc84-4a57-8c89-b548d11b0ba1,gérer les connaissances du marché,Data Engineering et bases de données,16.330101,15.285948
+http://data.europa.eu/esco/skill/0e1fe34b-f4e7-4642-8c8b-5a05ac3438e5,gérer un planning de tâches,Gestion de projet et analyse métier,8.941197,14.683904
+http://data.europa.eu/esco/skill/3cd35f5d-ce6d-4f14-9a09-53d7a28d834c,entretenir des relations avec des fournisseurs,Compétences transversales,2.993959,30.731441
+http://data.europa.eu/esco/skill/0cc9c234-f817-4f4c-908a-4d28fe3b0f4a,intervenir en tant que coach auprès des employés,Compétences transversales,5.8064675,26.756521
+http://data.europa.eu/esco/skill/27ed854c-15b8-4ba2-90e9-ae888a219703,effectuer l'analyse d'une entreprise,Gestion de projet et analyse métier,-2.4563167,22.776398
+http://data.europa.eu/esco/skill/a584a638-a2c0-4b3c-bdf3-a64f87225be9,parrainer des individus,Compétences transversales,5.8805094,30.78623
+http://data.europa.eu/esco/skill/d9eaf831-9348-4330-a83e-b7c099cdc8f6,Teradata Database,Data Engineering et bases de données,-16.930687,-4.1907506
+http://data.europa.eu/esco/skill/234aeb8d-56c3-4531-9193-1c5e6a8d16cb,utiliser un logiciel de présentation,Développement logiciel,5.998274,-22.86634
+http://data.europa.eu/esco/skill/b9f16465-56a9-426b-a047-0f9f1f95ec92,aborder des problèmes avec un esprit critique,Gestion de projet et analyse métier,9.918314,22.312529
+http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f,MySQL,Data Engineering et bases de données,-16.27992,-5.7542815
+http://data.europa.eu/esco/skill/c2999f0c-eb37-4cdf-b9b0-82107b628794,langages des feuilles de style,Développement logiciel,-3.366343,-30.429714
+http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df,utiliser des bibliothèques logicielles,Développement logiciel,-5.6872873,-21.327894
+http://data.europa.eu/esco/skill/e8f80ec5-c423-4eb2-9f0f-805d22f844ae,enregistrement des incidents et des accidents,Data Analysis et statistiques,23.248363,14.338015
+http://data.europa.eu/esco/skill/75f839c2-fd9a-4ad3-8921-6e734608568d,utiliser des langages de requête,Data Engineering et bases de données,-19.855556,-3.250407
+http://data.europa.eu/esco/skill/09f2f811-a3fb-4de3-a70f-6420a6935575,cycle de développement logiciel,Gestion de projet et analyse métier,-11.887808,-16.26574
+http://data.europa.eu/esco/skill/ed8de897-adbe-4f0e-b4d2-534953e64c72,intégrer les composants d’un système,Gestion de projet et analyse métier,-8.580414,-9.250847
+http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3,Ruby (programmation informatique),Développement logiciel,-17.828032,-26.03988
+http://data.europa.eu/esco/skill/744442ac-c157-4350-8be0-ce454df4f5c5,procéder au dépannage des TIC,Gestion de projet et analyse métier,-2.8630433,15.677905
+http://data.europa.eu/esco/skill/4216e465-7baa-4884-a241-54b197bb9278,procéder à l’extraction de données,Data Analysis et statistiques,-2.1398742,3.8921266
+http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec,créer des traitements de données,Data Engineering et bases de données,-10.3562565,5.796623
+http://data.europa.eu/esco/skill/2239694b-771a-4586-8b54-2794e361a9ae,entretenir des relations avec des clients,Compétences transversales,2.5472696,30.974623
+http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9,utiliser une interface spécifique à une application,Développement logiciel,-2.132998,-16.493038
+http://data.europa.eu/esco/skill/de0be6e8-644c-4cc9-9c8d-925dd98dda56,conception de l’interaction du logiciel,Développement logiciel,1.8064536,-9.681327
+http://data.europa.eu/esco/skill/f597f772-24d3-4cec-813c-cf5a7027c794,N1QL,Data Engineering et bases de données,-21.133724,-4.980119
+http://data.europa.eu/esco/skill/df329d70-87b0-466b-a214-3431f36e2a5e,protéger les dispositifs TIC,Cybersécurité et réseaux,20.480942,3.2527962
+http://data.europa.eu/esco/skill/d32db06e-bd06-4415-a7ab-1b0ee68caa9a,cryptage dans le domaine des TIC,Cybersécurité et réseaux,26.152822,2.7626853
+http://data.europa.eu/esco/skill/8dcbcabe-09f7-4d11-940d-125af57bbc40,suivre des indicateurs clés de performance,Data Analysis et statistiques,-2.2607348,20.376856
+http://data.europa.eu/esco/skill/e207163b-7963-4c3e-9494-7a4bb000211b,évaluer la durée de travail,Gestion de projet et analyse métier,8.175278,16.107792
+http://data.europa.eu/esco/skill/6833e58b-eceb-4599-9375-1b7e6ec64087,garantir la sécurité d'informations,Cybersécurité et réseaux,25.075212,4.177651
+http://data.europa.eu/esco/skill/81633a44-f1db-4a01-a940-804c6905e330,utiliser un logiciel de traitement de texte,Développement logiciel,4.1300564,-22.361778
+http://data.europa.eu/esco/skill/e8d9ce55-7bc3-4f09-8412-0a393d4b5b96,composer la description d'éléments web,Développement logiciel,-3.5141113,-27.944021
+http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787,informatique,Data Engineering et bases de données,-4.174443,5.4713235
+http://data.europa.eu/esco/skill/918f5211-b99f-4b29-9a34-6e475583ef55,rédiger des rapports sur le travail,Compétences transversales,11.087868,15.089467
+http://data.europa.eu/esco/skill/c7d24594-0c11-4b27-9039-fe0bb903da8e,LINQ,Data Engineering et bases de données,-21.092073,-3.8484292
+http://data.europa.eu/esco/skill/4959697d-3a24-4f46-af0c-b752318e6c54,ObjectStore,Développement logiciel,-4.4190354,-17.993969
+http://data.europa.eu/esco/skill/50b100ea-74fd-4706-99db-3e4ca55e51b8,effectuer un nettoyage de données,Data Engineering et bases de données,7.3710737,5.30211
+http://data.europa.eu/esco/skill/4d85b881-e490-4b4c-897a-2faa4ef53956,gérer l’architecture des données TIC,Data Engineering et bases de données,-10.544131,8.622989
+http://data.europa.eu/esco/skill/f2d57f41-43b4-4f5b-8100-3df5c21eda50,traiter des données,Data Engineering et bases de données,-0.5082685,-0.09576474
+http://data.europa.eu/esco/skill/0868eef3-2213-4572-9343-74931345a7d3,administrer un système de TIC,"Cloud, systèmes et DevOps",-11.549356,11.317998
+http://data.europa.eu/esco/skill/415abd43-e8e5-4643-b5da-5f11307af57a,utiliser différents moyens de communication,Compétences transversales,7.0144725,-4.0785303
+http://data.europa.eu/esco/skill/1b3fc0e0-c6f9-45fc-9c6e-14bbba662979,élaborer des normes d’information,Gestion de projet et analyse métier,-6.086979,23.859533
+http://data.europa.eu/esco/skill/906323f4-00c4-4c3b-ab5a-8af77be3456e,créer des ensembles de données,Data Engineering et bases de données,-9.218814,0.1977063
+http://data.europa.eu/esco/skill/209a5498-3449-4689-8ed9-bd08cab4fd78,principes d’ingénierie,Gestion de projet et analyse métier,-1.1952616,-11.709564
+http://data.europa.eu/esco/skill/1ce4cddd-4a74-458e-a2d4-152ca939475a,OWASP ZAP,Développement logiciel,17.21987,-8.581533
+http://data.europa.eu/esco/skill/48b68726-0fd6-4e03-a5eb-82236516ee7a,fournir des rapports d’analyse coût-bénéfice,Gestion de projet et analyse métier,7.53597,17.83976
+http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996,PostgreSQL,Data Engineering et bases de données,-18.16968,-6.2476454
+http://data.europa.eu/esco/skill/47d491a9-f7c0-4b13-a10f-983d3aa0113e,ingénierie de la sécurité,Gestion de projet et analyse métier,16.675196,0.3725232
+http://data.europa.eu/esco/skill/16a00c69-9c74-4c37-96d7-6301d285e5ce,utiliser les services en ligne,Développement logiciel,16.161951,6.749437
+http://data.europa.eu/esco/skill/670f8eea-f25b-4c3f-97ef-a4729d4c63d6,contrat intelligent,Data Engineering et bases de données,2.574759,-6.507257
+http://data.europa.eu/esco/skill/97bd1c21-66b2-4b7e-ad0f-e3cda590e378,analyse de données,Data Engineering et bases de données,-3.6527429,5.1927247
+http://data.europa.eu/esco/skill/872a1632-f1db-4feb-bb27-0a6a359b7591,promouvoir l’innovation ouverte dans la recherche,Compétences transversales,10.853131,27.895088
+http://data.europa.eu/esco/skill/d3286405-49f8-4e8a-8046-a4376b4e7963,gérer les données et le stockage dans l’informatique en nuage,"Cloud, systèmes et DevOps",28.461142,-2.3520536
+http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51,utiliser des outils de génie logiciel assisté par ordinateur,Développement logiciel,-5.6591845,-16.018343
+http://data.europa.eu/esco/skill/09cf2c34-6f93-4a19-a9f1-c0d866414bcc,Cain and Abel (outil de test d’intrusion),Développement logiciel,16.383718,-13.6947
+http://data.europa.eu/esco/skill/da930e2f-6047-4616-a598-bba8ecef3039,gérer des publications ouvertes,Data Analysis et statistiques,15.854843,17.322298
+http://data.europa.eu/esco/skill/abdc7ac8-151f-40c6-bc1a-1e9b4b073290,réalité augmentée,Développement logiciel,7.162214,-22.12247
+http://data.europa.eu/esco/skill/17924c75-45f4-4593-afac-eea0d51f04b5,procédures normalisées de défense,Gestion de projet et analyse métier,14.354405,10.855918
+http://data.europa.eu/esco/skill/dfff95c6-9758-4c04-a228-7eaa88dec6cd,concevoir la complexité de l’organisation,Gestion de projet et analyse métier,0.7262887,23.949974
+http://data.europa.eu/esco/skill/440d5784-52a5-4729-8b04-29f978bd896d,résoudre des incidents liés à l’informatique en nuage,"Cloud, systèmes et DevOps",12.712929,3.7836635
+http://data.europa.eu/esco/skill/2b34764d-637c-48f5-aa70-31e15c965db6,mettre au point des logiciels libres,Développement logiciel,-7.5702252,-17.542297
+http://data.europa.eu/esco/skill/4134622c-c3fb-4a41-beb6-6d58ba5107db,faire preuve d’une expertise disciplinaire,Data Analysis et statistiques,18.072262,19.918953
+http://data.europa.eu/esco/skill/2b1e2927-3542-48da-9063-02925e7562c1,diffuser des résultats à la communauté scientifique,Data Analysis et statistiques,15.965617,20.958427
+http://data.europa.eu/esco/skill/2d6d4784-0992-48e7-b100-22d7229b3f0a,traduire les exigences en conception visuelle,Gestion de projet et analyse métier,1.6421143,-23.969936
+http://data.europa.eu/esco/skill/a9bf8565-8a09-4118-9922-932d65a79d69,gérer la localisation,Développement logiciel,11.44975,-3.3324795
+http://data.europa.eu/esco/skill/fcbb3a90-cdde-49ff-9ecc-8e2c0a6dfca2,collecter des données en matière de cyberdéfense,Cybersécurité et réseaux,4.3066483,2.3812566
+http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3,Assembly (programmation informatique),Développement logiciel,-11.248498,-23.869387
+http://data.europa.eu/esco/skill/f7b071bf-4882-4cfc-ae0a-7e0e0ab94c61,mener des recherches interdisciplinaires,Compétences transversales,13.390151,22.651648
+http://data.europa.eu/esco/skill/99c4c69a-025c-464f-adda-874c7f107a31,dialoguer avec les parties prenantes,Compétences transversales,7.8616776,29.646591
+http://data.europa.eu/esco/skill/20a8fe89-d4eb-4698-8521-8881c13377e0,Interagir professionnellement dans des environnements de recherche et professionnels,Compétences transversales,7.706305,28.582891
+http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a,Swift (programmation informatique),Développement logiciel,-13.317338,-20.459015
+http://data.europa.eu/esco/skill/7e796b51-49d7-4e73-95af-2e7323763f15,concevoir une base de données dans le nuage,Data Engineering et bases de données,-13.1292715,-2.8558383
+http://data.europa.eu/esco/skill/4a466c62-db7d-4905-9a41-f23214810acb,GIMP (logiciel d’édition graphique),Développement logiciel,5.4692955,-28.066216
+http://data.europa.eu/esco/skill/cb1b0777-0388-4b01-a0cf-7c6bbfbbd61d,analyser le processus de développement d’une organisation,Gestion de projet et analyse métier,3.8017533,22.57676
+http://data.europa.eu/esco/skill/770d4956-b5e0-4d44-bf42-3a766b232c5d,tenir à jour un répertoire central de projets,Gestion de projet et analyse métier,5.5771275,13.378202
+http://data.europa.eu/esco/skill/5608d5a0-6d5e-43b7-be37-616501729bb4,réseaux neuronaux artificiels,IA et Machine Learning,-22.323606,9.134264
+http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734,Smalltalk (programmation informatique),Développement logiciel,-8.755101,-27.374311
+http://data.europa.eu/esco/skill/9a58cd26-58eb-4a1c-b1b6-64037fe9cfa1,réfléchir de manière abstraite,Compétences transversales,6.016166,8.303166
+http://data.europa.eu/esco/skill/518dc04d-092d-4fa1-bd82-88b7a9278ef7,gérer les droits de propriété intellectuelle,Cybersécurité et réseaux,26.451254,7.606808
+http://data.europa.eu/esco/skill/bc067d2e-e151-408f-8e34-24effd2b7fd6,utiliser la passation de marchés en ligne,Développement logiciel,17.225702,13.310713
+http://data.europa.eu/esco/skill/4df7a57a-9405-4995-8e02-4ca404832247,gérer des modifications de projet,Gestion de projet et analyse métier,6.750729,14.863528
+http://data.europa.eu/esco/skill/00b9a3aa-7070-4bb5-8020-f228a97cf42f,rédiger des documents scientifiques ou articles universitaires et des documents techniques,Data Engineering et bases de données,16.39676,23.309906
+http://data.europa.eu/esco/skill/3cfa46e9-b7da-44ac-b09e-9596dffe0425,optimiser le choix d’une solution TIC,Développement logiciel,-7.792036,16.703388
+http://data.europa.eu/esco/skill/8369c2d6-c100-4cf6-bd83-9668d8678433,utiliser l’apprentissage automatique,IA et Machine Learning,-4.1712756,3.1243827
+http://data.europa.eu/esco/skill/7364cc39-b9c0-449f-9416-57723e2fd9c4,utiliser des méthodes de conception centrée sur l’utilisateur,Gestion de projet et analyse métier,2.5344045,-10.292459
+http://data.europa.eu/esco/skill/7193cb6d-8334-494f-86e5-21e6d03a47c3,langage de modélisation unifié,Développement logiciel,-6.327085,-19.66726
+http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998,analyser les spécifications du logiciel,Développement logiciel,5.240105,-12.483022
+http://data.europa.eu/esco/skill/7adb8473-bcc6-4ff8-9850-76d945d40092,analyser un système de TIC,Développement logiciel,-10.531722,10.314915
+http://data.europa.eu/esco/skill/42fcf80d-7b45-40f3-bd2f-5411c4c0dfa0,identifier les besoins technologiques,Développement logiciel,4.361005,-1.9041314
+http://data.europa.eu/esco/skill/c1df8590-4b5a-4598-84a1-431f639ba66c,analyser des propositions techniques en matière de TIC,Gestion de projet et analyse métier,-8.701941,14.479891
+http://data.europa.eu/esco/skill/67a118f4-8a5f-48f7-8e5f-de34b9ca2c37,modèle hybride,Développement logiciel,-23.941023,1.4791831
+http://data.europa.eu/esco/skill/c3687b34-fe53-4db2-ad1b-5055a6c5b6fd,organiser des réunions de projet,Gestion de projet et analyse métier,4.638794,15.010601
+http://data.europa.eu/esco/skill/f715be1d-5fc4-49d3-82a5-0b8090d12849,synthétiser des informations,Data Analysis et statistiques,1.6061696,2.0784323
+http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0,ML (programmation informatique),Développement logiciel,-15.511129,-27.978645
+http://data.europa.eu/esco/skill/fa642fc3-5cc5-41cf-8926-6617a8b976a7,promouvoir l’engagement du public dans la recherche,Gestion de projet et analyse métier,15.491652,18.974432
+http://data.europa.eu/esco/skill/0a52bed5-fd29-45fb-aba6-e32bccfda1c1,planifier une migration vers l’informatique en nuage,"Cloud, systèmes et DevOps",29.166798,-4.126992
+http://data.europa.eu/esco/skill/6b6a9252-2ed7-4862-a02f-1578f4a532ea,Eclipse (environnement de développement intégré),Développement logiciel,-7.51077,-22.498466
+http://data.europa.eu/esco/skill/545c80e8-7ab2-42fe-af64-242211e94709,analyser la configuration et les performances du réseau,Data Analysis et statistiques,-16.385254,8.169026
+http://data.europa.eu/esco/skill/4d39b27a-b34f-4c89-8d46-df844d42f728,gérer les connaissances en vue d’une incidence stratégique,Data Analysis et statistiques,14.709425,17.049862
+http://data.europa.eu/esco/skill/d3e9b00a-0891-4fa8-836d-8240ec3d2758,RGPD,Data Engineering et bases de données,24.275934,5.744529
+http://data.europa.eu/esco/skill/5be3d306-6cf1-4b49-aa1d-01651dd4ba4c,modélisation orientée objet,Développement logiciel,-3.8141587,-18.350376
+http://data.europa.eu/esco/skill/07e47d58-dd0e-4302-9e68-70a188e89065,appliquer les politiques organisationnelles du système,Gestion de projet et analyse métier,0.828305,18.504616
+http://data.europa.eu/esco/skill/ce8ae6ca-61d8-4174-b457-641de96cbff4,automatiser les tâches en nuage,"Cloud, systèmes et DevOps",30.414707,-3.5545096
+http://data.europa.eu/esco/skill/9714735d-6f60-440b-bdbc-aaf45ebcbe78,analyser les systèmes d’information d’une organisation,Gestion de projet et analyse métier,-0.52557516,21.616116
+http://data.europa.eu/esco/skill/da042121-959d-451b-b4d0-3bbf07c1bc67,analyser les besoins en bande passante réseau,"Cloud, systèmes et DevOps",-16.718206,8.44283
+http://data.europa.eu/esco/skill/38716afc-a93b-44ab-96cc-2ecf67edcf32,procéder à la reprogrammation de l’informatique en nuage,"Cloud, systèmes et DevOps",29.80371,-4.468545
+http://data.europa.eu/esco/skill/bf298db2-b90e-4739-85ca-9c3003103fab,gérer la localisation de logiciels,Développement logiciel,11.43919,-3.3476408
+http://data.europa.eu/esco/skill/b8271c8a-cba6-4baa-80f5-6361af3f07e3,assurer le respect des normes TIC en matière d’organisation,Gestion de projet et analyse métier,-9.390149,15.45326
+http://data.europa.eu/esco/skill/9035afc4-5317-455d-ab60-f32e2ecc6bfc,plateformes de chaînes de blocs,"Cloud, systèmes et DevOps",28.254387,-10.74717
+http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080,apprentissage profond,IA et Machine Learning,-22.337015,8.62456
+http://data.europa.eu/esco/skill/ccb2e5f2-4279-48fd-9d85-a1db42ff1e13,gestion de configuration de projet,Gestion de projet et analyse métier,7.614288,11.500607
+http://data.europa.eu/esco/skill/3a5231a0-8c30-48ee-b671-08e2debd4441,stratégies d’organisation,Gestion de projet et analyse métier,2.8163564,19.259161
+http://data.europa.eu/esco/skill/25df422a-bf0a-4f76-8631-d0be91cb8751,ingénierie des systèmes basée sur des modèles,Data Engineering et bases de données,-5.3589544,-9.179917
+http://data.europa.eu/esco/skill/b363bb5f-2c79-40af-94da-33e06f9dee9f,appliquer l’apprentissage mixte,IA et Machine Learning,4.71719,-6.898447
+http://data.europa.eu/esco/skill/f17f94f1-88cb-4815-873a-2a9639f10729,rédiger des documents de projet,Gestion de projet et analyse métier,5.789989,14.18721
+http://data.europa.eu/esco/skill/08b04e53-ed25-41a2-9f90-0b9cd939ba3d,gérer des données de recherche,Data Analysis et statistiques,1.2754184,5.326113
+http://data.europa.eu/esco/skill/4cd85845-f31c-4306-994d-e12d45114d83,enseigner dans des contextes universitaires ou professionnels,Compétences transversales,14.820107,24.385036
+http://data.europa.eu/esco/skill/1fcce318-3212-487a-ac07-4941bc85060d,mener des activités de projet,Gestion de projet et analyse métier,5.3500466,15.853803
+http://data.europa.eu/esco/skill/cc61f9e5-d4fc-470e-8606-1ce865ff8386,créer un réseau professionnel avec des chercheurs et des scientifiques,Compétences transversales,10.4054165,28.037449
+http://data.europa.eu/esco/skill/7159e587-c7cb-4ec0-a662-03e1dee2cccb,plan de recherche,Data Analysis et statistiques,11.92876,18.888947
+http://data.europa.eu/esco/skill/248894d1-42dc-474f-af6e-2da52ac0c679,définir une stratégie technologique,Gestion de projet et analyse métier,2.001854,19.499481
+http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0,technologies de dématérialisation,Développement logiciel,0.96605307,-2.921176
+http://data.europa.eu/esco/skill/5fd5c985-eaaa-47aa-8314-62359c54505a,élaborer des contenus numériques,Développement logiciel,5.9149218,-22.393456
+http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97,programmation informatique,Développement logiciel,-13.056939,-24.464045
+http://data.europa.eu/esco/skill/ab49f767-296b-47d5-af56-0b4a69515b03,assurer la gestion de l’identité des TIC,Développement logiciel,17.123062,8.727904
+http://data.europa.eu/esco/skill/9ef0f3a0-9ce2-4ef1-a987-0366b5cb2dbe,outils de développement de bases de données,Data Engineering et bases de données,-12.070997,-1.8386397
+http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388,gestion de projets,Gestion de projet et analyse métier,4.7401757,17.430738
+http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f,SPARK,Développement logiciel,-18.504797,-18.907484
+http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576,base de données,Data Engineering et bases de données,-13.463137,-0.8002951
+http://data.europa.eu/esco/skill/629685b8-5f9e-4522-8cff-b3e2c4ec625a,traitement de données numériques,Data Analysis et statistiques,-1.7569274,1.816001
+http://data.europa.eu/esco/skill/b16200f4-4f39-4b8b-aa9d-3568054d6bdb,modèle en code source ouverte,Développement logiciel,-9.10756,-18.175285
+http://data.europa.eu/esco/skill/a71577b2-7550-4222-88ee-dcbd2d881516,logiciel d’édition graphique,Développement logiciel,4.340806,-28.39189
+http://data.europa.eu/esco/skill/553ad092-b799-44c9-a94c-65a84fdc7526,identifier des processus de restructuration,Gestion de projet et analyse métier,0.55748177,22.377308
+http://data.europa.eu/esco/skill/9b9de2a4-d8af-4a7b-933a-a8334ae60067,JavaScript Framework,Développement logiciel,-19.239235,-21.516556
+http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586,langages de requête,Data Engineering et bases de données,-20.131704,-3.431353
+http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde,environnement de développement intégré,Développement logiciel,-7.2178316,-22.956003
+http://data.europa.eu/esco/skill/33a82b83-c838-4889-ae62-fae1317481eb,protéger des données à caractère personnel et la vie privée,Cybersécurité et réseaux,21.39726,3.2930105
+http://data.europa.eu/esco/skill/3ff589b7-68df-4ea5-ae41-b395bdb2378f,normes de sécurité des TIC,Cybersécurité et réseaux,21.183842,6.026659
+http://data.europa.eu/esco/skill/5acf6408-e084-4202-9442-ffcf0119811c,menaces de sécurité,Cybersécurité et réseaux,21.781363,-2.3202279
+http://data.europa.eu/esco/skill/ee3b1553-2dc5-434b-8dcf-4ae3a40b3a48,vérifier les spécifications formelles des TIC,Développement logiciel,-7.8470707,10.333635
+http://data.europa.eu/esco/skill/5898d99a-62a4-4e10-a2e3-0d815ce44248,mesures de lutte contre les cyberattaques,Cybersécurité et réseaux,21.330688,-1.1656699
+http://data.europa.eu/esco/skill/574257ea-7b64-4100-b7b6-e27c233fe143,communication et collaboration numériques,Compétences transversales,6.299329,-3.5212517
+http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8,Perl,Développement logiciel,-14.432087,-23.151085
+http://data.europa.eu/esco/skill/1605025e-a179-421f-8f35-5b07d182a6b2,mesure de l’audience d’un site internet,Data Analysis et statistiques,1.1040112,12.358998
+http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213,techniques de présentation visuelle,Data Analysis et statistiques,3.3564157,-25.08431
+http://data.europa.eu/esco/skill/69cfc5ed-6569-4aca-a4cc-fd782ba51d9c,mettre en œuvre la gestion des risques des TIC,Cybersécurité et réseaux,17.98423,-0.80312705
+http://data.europa.eu/esco/skill/426ceaba-6867-481c-bb6b-aee3933da7d2,sécurité des TIC,Cybersécurité et réseaux,21.56794,2.6778464
+http://data.europa.eu/esco/skill/fe1c2b32-7fe9-4668-affa-07ff658a68cf,identifier les risques de sécurité des TIC,Cybersécurité et réseaux,17.975174,-2.788114
+http://data.europa.eu/esco/skill/484df271-bb52-49f1-8f50-f19624bf4df2,bibliothèques de composants logiciels,Développement logiciel,-11.880408,-10.014049
+http://data.europa.eu/esco/skill/0da516ee-e70e-4384-be13-f5ff80be8127,communiquer avec des clients,Compétences transversales,1.2082833,31.023304
+http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c,appliquer des techniques d’analyse statistique,Data Analysis et statistiques,-1.8454429,7.505762
+http://data.europa.eu/esco/skill/0823ccef-813f-4f22-afef-ac0d68615e8f,simulation sur ordinateur,Développement logiciel,-4.0896854,-6.9172163
+http://data.europa.eu/esco/skill/2c28fc20-8a60-4311-8899-5ef8729c05b3,processus de conception,Gestion de projet et analyse métier,-6.3228545,-4.021817
+http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d,systèmes embarqués,"Cloud, systèmes et DevOps",-6.9209523,-9.863399
+http://data.europa.eu/esco/skill/8181aa4c-42bc-4036-a3d2-5cb6bbb34239,gérer les incidents de cybersécurité,Cybersécurité et réseaux,20.387043,-0.6409813
+http://data.europa.eu/esco/skill/6e4f75b4-c60f-4623-a9ba-760c8245753b,protocoles de communication dans le domaine des TIC,Cybersécurité et réseaux,-15.233014,5.7028995
+http://data.europa.eu/esco/skill/47ca0da1-cae5-4395-ae6b-fd97b9ff48d3,bonne pratique en matière de sauvegarde de systèmes,Gestion de projet et analyse métier,15.54907,3.6958442
+http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2,principes de l’intelligence artificielle,IA et Machine Learning,-22.290583,9.723057
+http://data.europa.eu/esco/skill/0a9acb6b-1139-4be9-b431-3a80a959f2f4,gestion de projets par méthode Agile,Gestion de projet et analyse métier,-15.0876045,-14.531379
+http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26,utiliser des langages de balisage,Développement logiciel,-3.3362982,-28.985567
+http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413,Visual Basic,Développement logiciel,-7.245565,-25.550589
+http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be,utiliser un logiciel de tableur,Data Engineering et bases de données,-9.59016,-1.2452561
+http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389,Java (programmation informatique),Développement logiciel,-17.75899,-19.615978
+http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f,systèmes de gestion de base de données,Data Engineering et bases de données,-15.604229,-5.093238
+http://data.europa.eu/esco/skill/da6393d5-a53c-4863-abc7-51f36281d74e,gestion de projets allégée,Gestion de projet et analyse métier,-14.483613,15.426343
+http://data.europa.eu/esco/skill/0e8d16c9-e2db-4862-ac06-1567f01ef806,technologie de contrôle des installations techniques des bâtiments,Gestion de projet et analyse métier,16.916182,4.3118615
+http://data.europa.eu/esco/skill/334e3e49-fb02-4051-809a-f06adfdc1c40,effectuer un dépannage,Data Analysis et statistiques,10.978056,13.562827
+http://data.europa.eu/esco/skill/3d03c40c-1b83-4793-8902-2523f40af59e,Microsoft Access,Développement logiciel,-17.09594,-8.653695
+http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833,statistiques,Data Analysis et statistiques,-1.3377554,8.514639
+http://data.europa.eu/esco/skill/b105ec9b-0857-41d6-8d07-a83e58b73d90,programmation de systèmes de TIC,Développement logiciel,-12.31715,9.436109
+http://data.europa.eu/esco/skill/c5e8abde-d2ba-4e8e-a65e-720b71180666,données non structurées,Data Engineering et bases de données,-7.099456,0.34784725
+http://data.europa.eu/esco/skill/e5beeff8-7c98-490a-ae2c-16fbb6a87305,gérer des clés pour la protection des données,Cybersécurité et réseaux,20.07971,2.8041582
+http://data.europa.eu/esco/skill/bec4359e-cb92-468f-a997-8fb28e32fba9,méthodes de gestion de projets TIC,Gestion de projet et analyse métier,-13.883562,15.071279
+http://data.europa.eu/esco/skill/9ff9db9d-d14b-426e-83f3-e7449af6c79f,gérer les données,Data Analysis et statistiques,2.3468485,6.154992
+http://data.europa.eu/esco/skill/118a9b27-1c5a-4214-b685-1a4d9e6365ea,criminalistique informatique,Cybersécurité et réseaux,4.92623,1.427647
+http://data.europa.eu/esco/skill/11eebd42-44ab-401d-8a2c-bdb9fc9beb50,stratégie de sécurité de l’information,Gestion de projet et analyse métier,18.841072,5.794619
+http://data.europa.eu/esco/skill/0ee94c0a-3716-494a-95a2-dcbab9e58be2,techniques d’analyse et de définition des besoins de l’entreprise,Gestion de projet et analyse métier,-3.5179098,22.578512
+http://data.europa.eu/esco/skill/cdd8b6b2-2fd9-453c-8d62-8a1dc6efcd49,théorie des systèmes,"Cloud, systèmes et DevOps",-20.66627,12.995572
+http://data.europa.eu/esco/skill/696e3b5b-8b61-45af-ae4c-3ab700f197ec,extraction de l’information,Data Analysis et statistiques,3.117033,1.462725
+http://data.europa.eu/esco/skill/1019423b-3368-4f83-b24f-19e5fa23e816,schéma de conception d’interface utilisateur,Développement logiciel,-3.027129,-14.105555
+http://data.europa.eu/esco/skill/0fb753a1-2ef2-4429-84d2-ecb2b24daf7a,Apache Tomcat,Développement logiciel,-20.84259,-17.674109
+http://data.europa.eu/esco/skill/d0c6d77e-cb25-4770-bf77-2073fc5f7523,infrastructure des TIC,Développement logiciel,-12.606021,10.558994
+http://data.europa.eu/esco/skill/143769cb-b61e-47d8-a61e-eedfbec1016c,informatique décisionnelle,Data Engineering et bases de données,-0.11334709,1.6115015
+http://data.europa.eu/esco/skill/d5a59ca8-2e91-472e-8571-d12ce4478679,méthode de gestion de projets procédurale,Gestion de projet et analyse métier,-14.55797,15.629856
+http://data.europa.eu/esco/skill/694dc996-52f3-4afa-a802-672e19f061b7,stratégie de crowdsourcing,Gestion de projet et analyse métier,2.068659,12.628148
+http://data.europa.eu/esco/skill/85f46538-ae70-498a-bfbc-b8ddafe96c7d,niveaux de test logiciels,Développement logiciel,8.785584,-12.302313
+http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221,développement par méthode agile,Développement logiciel,-14.942506,-14.73026
+http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5,ABAP,Développement logiciel,-14.089801,-24.254538
+http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c,développement par prototypage,Développement logiciel,-12.139608,-17.454653
+http://data.europa.eu/esco/skill/ed1fbdc3-1071-423c-9bb4-e3288ca6d1fe,fournisseurs de composants matériels,Gestion de projet et analyse métier,-10.211596,-11.458336
+http://data.europa.eu/esco/skill/5c66ce3a-658d-43b1-9d8d-0f39be6c0f2e,WebCMS,Data Engineering et bases de données,-20.781631,-11.464064
+http://data.europa.eu/esco/skill/eff1bb34-b454-4482-8c29-65f820619f3c,stratégie d’internalisation,Gestion de projet et analyse métier,2.0768545,16.98362
+http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4,DevOps,Développement logiciel,-13.061601,-14.672718
+http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b,R,Développement logiciel,-15.379115,-26.500956
+http://data.europa.eu/esco/skill/ea1bf5e5-e7f0-4d2c-a415-1c39c00512b1,gestion des documents,Data Engineering et bases de données,8.058301,9.658998
+http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e,APL,Développement logiciel,-14.381391,-23.368626
+http://data.europa.eu/esco/skill/f9a6f35b-01a7-40c9-8b61-b6ee46f97272,systèmes d’exploitation,"Cloud, systèmes et DevOps",-6.460936,-11.55727
+http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93,SAS language,Développement logiciel,-6.568245,-33.25562
+http://data.europa.eu/esco/skill/03ff0d53-573a-47a0-a0ad-1995815a4339,structure de l’information,Data Engineering et bases de données,-11.779149,0.87039465
+http://data.europa.eu/esco/skill/fb7aee4d-f6c6-4a87-8e9d-8e542b3771f8,métrique logicielle,Développement logiciel,5.481973,-13.039691
+http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386,Erlang,Développement logiciel,-15.062612,-24.935083
+http://data.europa.eu/esco/skill/024037ca-96a9-4cb8-ba86-2cd5a209c90a,Maltego,Cybersécurité et réseaux,17.698856,-11.0624485
+http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5,modèles de données,Data Engineering et bases de données,-7.98654,-1.0189071
+http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1,Groovy,Développement logiciel,-14.093161,-25.43388
+http://data.europa.eu/esco/skill/63f0aa84-5e4c-4eb6-8e8c-876d9feedf1f,modèle d’externalisation,Développement logiciel,-23.099575,2.5434911
+http://data.europa.eu/esco/skill/5063a99f-975b-4a7c-85e3-69ecb375b4d3,gouvernance d’Internet,Data Engineering et bases de données,23.008957,8.321367
+http://data.europa.eu/esco/skill/e819cc1e-09d9-47f2-b418-93972852daef,MarkLogic,Data Engineering et bases de données,-15.275888,-3.1186554
+http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220,Lisp,Développement logiciel,-16.453823,-30.260502
+http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88,VBScript,Développement logiciel,-10.920856,-27.596432
+http://data.europa.eu/esco/skill/628664ec-a63b-4486-8d65-02aba81c82a0,méthodes de vente de TIC,Développement logiciel,-12.619683,17.471897
+http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe,Kali Linux,Cybersécurité et réseaux,18.930864,-8.812772
+http://data.europa.eu/esco/skill/0da6cab1-0ee9-4391-a299-f71fbf21db56,routage de réseau,Data Analysis et statistiques,-17.865387,6.8231792
+http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e,outils de débogage TIC,Développement logiciel,-5.6216106,-23.362019
+http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1,COBOL,Développement logiciel,-12.786631,-25.04869
+http://data.europa.eu/esco/skill/0ab03c6c-281b-48f4-83e0-10eeb27a1bae,outils de système de gestion de réseau,"Cloud, systèmes et DevOps",-14.832193,8.018149
+http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871,Common Lisp,Développement logiciel,-16.47313,-30.30335
+http://data.europa.eu/esco/skill/69f0167e-75d9-46cf-847f-72a592880ebb,STAF,Développement logiciel,4.119013,-16.99889
+http://data.europa.eu/esco/skill/4e6d2538-a48e-48a7-8dad-14b067cfcb8b,TripleStore,Data Engineering et bases de données,-21.335207,-7.7991066
+http://data.europa.eu/esco/skill/50597e96-9b6a-4736-ac79-dd80f36c0269,Metasploit,Cybersécurité et réseaux,18.02332,-7.5286236
+http://data.europa.eu/esco/skill/e5609f89-0daf-40bb-bd6b-94f5d7498131,marché des TIC,Gestion de projet et analyse métier,-11.910805,17.302677
+http://data.europa.eu/esco/skill/e5a6e1e0-1b07-4432-83ba-77d593b2cb47,SAS Data Management,Data Engineering et bases de données,-6.6751156,-33.451603
+http://data.europa.eu/esco/skill/e6b8f934-7f35-4dc6-9a64-f6c43acdc00b,fournisseurs de composants logiciels,Développement logiciel,-10.141288,-11.663793
+http://data.europa.eu/esco/skill/e74f4f21-8d45-412c-b5c3-652e6167ee32,processus de création de contenu,Développement logiciel,5.1197147,-22.500273
+http://data.europa.eu/esco/skill/e46291c7-52b9-4174-bd59-178884861038,Hadoop,Data Engineering et bases de données,-2.38141,-1.3262993
+http://data.europa.eu/esco/skill/ca73ac82-867a-4afa-9732-834aebe896ff,besoins des utilisateurs des systèmes d’information et de communication,Gestion de projet et analyse métier,-2.6112726,14.242484
+http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6,Scala,Développement logiciel,-13.498524,-21.824791
+http://data.europa.eu/esco/skill/6a536b36-c5c7-4d10-bf67-a4fb0f8549b2,techniques d’audit,Data Analysis et statistiques,-2.818286,5.8208847
+http://data.europa.eu/esco/skill/8d4271ca-c9fd-40b3-875f-15f78332a49e,normes de qualité,Gestion de projet et analyse métier,-7.0680857,25.15893
+http://data.europa.eu/esco/skill/ba04b19b-0b18-4d5c-b799-4db31a98e58d,BlackBerry,Développement logiciel,-27.356133,-20.743044
+http://data.europa.eu/esco/skill/23b45aa6-a479-486d-9e6f-062cbab7c68a,techniques d’interface,Développement logiciel,-1.5660872,-15.385266
+http://data.europa.eu/esco/skill/2450c3b3-e78e-435b-b84d-e05d984e71dc,modèles d’architecture logicielle,Développement logiciel,-7.5763474,-13.97536
+http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f,C++,Développement logiciel,-12.42093,-24.102095
+http://data.europa.eu/esco/skill/b4dc6e4f-dc7d-445f-8ce2-d7b9d225e282,AJAX,Développement logiciel,-16.045656,-23.361275
+http://data.europa.eu/esco/skill/24c200e5-be20-4370-a137-ab53797f3a17,cadres logiciels,Développement logiciel,-7.723834,-15.499122
+http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954,OpenEdge Advanced Business Language,Développement logiciel,-9.1666355,-18.626581
+http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919,processus d'ingénierie,Gestion de projet et analyse métier,-0.31298324,-12.403561
+http://data.europa.eu/esco/skill/8fa510d0-a8a6-4932-a361-00f8442cfe23,Wireshark,Cybersécurité et réseaux,15.534878,-9.881733
+http://data.europa.eu/esco/skill/8ff015a0-98ea-4d80-a23e-1f68110a919e,méthodes de développement de logiciels,Développement logiciel,-11.102757,-19.066273
+http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180,exploration de données,IA et Machine Learning,-3.0892901,3.2397249
+http://data.europa.eu/esco/skill/438ff259-d086-4004-acda-1ec3e1631bc6,anomalies logicielles,Data Analysis et statistiques,7.439535,-9.17154
+http://data.europa.eu/esco/skill/8c88d336-c249-4537-b26e-d679a85c4b9b,Ajax Framework,Développement logiciel,-19.606316,-21.289906
+http://data.europa.eu/esco/skill/26fa7a33-a426-4cd5-9792-33bf668612e1,LESS,Développement logiciel,-2.7469933,-30.289497
+http://data.europa.eu/esco/skill/a846cb9e-c152-41e7-bd34-45e7ff941e3b,exigences légales concernant les produits dans le secteur des TIC,Développement logiciel,-10.395223,16.990015
+http://data.europa.eu/esco/skill/a4e31589-3632-4926-91d0-15b889c90b9b,IBM WebSphere,Développement logiciel,-19.606287,-18.1156
+http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c,NoSQL,Data Engineering et bases de données,-15.242627,-3.1555653
+http://data.europa.eu/esco/skill/a3ce2bf7-5562-4639-9b52-fdb4850a3904,techniques de résolution de problèmes,Data Analysis et statistiques,12.485594,6.510911
+http://data.europa.eu/esco/skill/c9e96450-421d-48af-9ee6-d9c50e29afc2,techniques de récupération des données,Data Analysis et statistiques,8.539369,2.260258
+http://data.europa.eu/esco/skill/33d49d4f-31ec-473f-9b8a-b555aa5116bb,développement par itérations,Développement logiciel,-12.029273,-17.633419
+http://data.europa.eu/esco/skill/42cb7669-c371-4903-9c0b-13db67b2e4bb,technologies émergentes,Développement logiciel,2.8147342,-3.470281
+http://data.europa.eu/esco/skill/93aaf65c-5aad-4e6f-a7ba-ce9bf7c0e6e6,catégorisation de l’information,Data Engineering et bases de données,-5.734281,1.470866
+http://data.europa.eu/esco/skill/94dd823c-148e-4614-a6e8-99249b16357d,gestion de projets TIC,Gestion de projet et analyse métier,-12.940858,15.1142845
+http://data.europa.eu/esco/skill/327d15c8-29ff-4ad4-a4fe-6536d777a45f,types de documentation,Data Analysis et statistiques,-12.661744,20.04481
+http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c,développement rapide d’applications,Développement logiciel,-12.317207,-18.772062
+http://data.europa.eu/esco/skill/993b1e23-f2de-4bd8-b33f-f86dde1c8e9d,CoffeeScript,Développement logiciel,-10.771584,-28.4861
+http://data.europa.eu/esco/skill/2ddb1226-1117-4eb4-ae65-3a2f5a5a3c80,risques de sécurité des réseaux de TIC,Cybersécurité et réseaux,17.891193,-2.7224212
+http://data.europa.eu/esco/skill/7482a123-e801-48de-9733-262125671410,algorithmisation des tâches,Gestion de projet et analyse métier,-6.2821126,-5.6303105
+http://data.europa.eu/esco/skill/baf1fadb-975a-42be-9744-d8ba02304d09,Samurai Web Testing Framework,Cybersécurité et réseaux,20.115875,-9.34685
+http://data.europa.eu/esco/skill/3ec2e4d6-7000-4905-bf1a-c5b1679416de,entrepôt de données,Data Engineering et bases de données,-1.5989306,0.13507773
+http://data.europa.eu/esco/skill/8a30eb28-eca0-4ab6-8c05-32c47d3e0dd6,BlackArch,Cybersécurité et réseaux,18.620764,-10.243788
+http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27,cadres d'architecture TIC,Développement logiciel,-11.800773,7.824885
+http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d,MATLAB,Développement logiciel,-11.449039,-25.458605
+http://data.europa.eu/esco/skill/1de3942b-99d8-41e8-9ef0-fbc9e9f6307b,Drupal,Développement logiciel,-22.031576,-11.359994
+http://data.europa.eu/esco/skill/1d86f05e-e9cc-40ce-99d8-2b21cc71b16b,déploiement de solutions,Développement logiciel,1.1004218,-12.896955
+http://data.europa.eu/esco/skill/8764d4b1-e069-44f2-8baa-fb1eee1850ec,Oracle Application Development Framework,Développement logiciel,-17.837233,-17.783873
+http://data.europa.eu/esco/skill/6b3afb82-c4ea-4f14-be54-a757fb762663,Vagrant,Développement logiciel,4.6061144,-16.817007
+http://data.europa.eu/esco/skill/4840338b-ac6c-486a-be1d-9ddfe00b8bdf,développement par spirales,Développement logiciel,-13.8943,-17.297146
+http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0,WordPress,Développement logiciel,-21.89266,-11.447648
+http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed,Ansible,Développement logiciel,4.632227,-17.105198
+http://data.europa.eu/esco/skill/6a876489-7ad8-4a13-b09c-c9b8e97a302e,développement en cascade,Développement logiciel,-13.537116,-17.650736
+http://data.europa.eu/esco/skill/897b393f-e7e0-4248-a40d-d77119694e83,calcul distribué,Développement logiciel,-14.566045,4.320949
+http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68,TypeScript,Développement logiciel,-10.93385,-27.84319
+http://data.europa.eu/esco/skill/6f8baa62-bc2b-4cc1-942b-f540c837cfa2,stratégie d’externalisation,Gestion de projet et analyse métier,1.8852328,17.068367
+http://data.europa.eu/esco/skill/1bba98a7-92b9-450b-9235-e0c905f8f3c4,architecture de l’information,Data Engineering et bases de données,-11.552464,1.5242121
+http://data.europa.eu/esco/skill/bd698bbe-7003-4508-b422-46c2ff4d5e95,principes de stratégie d’entreprise,Gestion de projet et analyse métier,1.5031623,20.199133
+http://data.europa.eu/esco/skill/78a74fd1-efc6-49dc-adb1-1b0fbe35c22c,fournir la documentation de test logiciel,Développement logiciel,7.280278,-11.725318
+http://data.europa.eu/esco/skill/cb5cccc9-abe4-4b11-abe6-d27e5cd85fb1,gérer les normes d’échange de données,Data Engineering et bases de données,-7.270717,2.507184
+http://data.europa.eu/esco/skill/6a7792a9-888a-46ad-afc9-2c0d94c8fde6,créer des modèles de processus d’entreprise,Gestion de projet et analyse métier,-6.117432,-2.8801847
+http://data.europa.eu/esco/skill/fd6d2981-3d4a-4ce2-9741-cfc98c5b74bd,mettre en œuvre les techniques de stockage des données,Data Engineering et bases de données,-4.068435,0.07313282
+http://data.europa.eu/esco/skill/29154735-107a-4daa-a050-537f7707f34e,effectuer un contrôle de la qualité du contenu,Data Analysis et statistiques,10.473512,10.171505
+http://data.europa.eu/esco/skill/7961413f-61d0-4722-9cd9-20a050a29899,effectuer un test de logiciel,Développement logiciel,11.077855,-13.8463745
+http://data.europa.eu/esco/skill/a8797f21-1af0-4c5e-98ca-bf1442929363,interagir avec les utilisateurs pour définir leurs exigences,Gestion de projet et analyse métier,-1.4023558,13.705449
+http://data.europa.eu/esco/skill/a80fb090-63f4-4b05-83a5-2f090deb7757,gérer des systèmes de collecte de données,Data Analysis et statistiques,-0.25215283,5.560282
+http://data.europa.eu/esco/skill/fbbcb9ab-4b95-4e57-a756-30d08b7da7a5,maintenir un système de TIC,Gestion de projet et analyse métier,-2.6051044,16.256165
+http://data.europa.eu/esco/skill/64852ade-6ae1-4760-ba4a-976bf07ca255,gérer les plans de reprise d’activité,Data Analysis et statistiques,11.224352,3.7625136
+http://data.europa.eu/esco/skill/d31fab87-2a7d-485c-b699-2901ca294b15,utiliser la programmation fonctionnelle,Développement logiciel,-3.7200434,-20.869946
+http://data.europa.eu/esco/skill/37bc4dc0-1233-4008-98db-1116d0c1cfcc,définir les politiques de sécurité,Cybersécurité et réseaux,22.23645,4.582922
+http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e,concevoir une interface utilisateur,Développement logiciel,0.98619455,-9.744899
+http://data.europa.eu/esco/skill/03a74eee-2dc6-4147-8667-5cdeb65f122d,gérer la classification des données sur les TIC,Data Engineering et bases de données,-9.791073,7.8715105
+http://data.europa.eu/esco/skill/9707091a-323b-4240-877a-5999a19286f0,appliquer les politiques relatives à l’utilisation des systèmes TIC,Développement logiciel,-10.6118765,15.991298
+http://data.europa.eu/esco/skill/ee3c1d54-f46a-43c7-a0f9-0ba3648164d0,créer une architecture d’entreprise,Gestion de projet et analyse métier,0.11460011,21.543922
+http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab,développer des applications de traitement des données,Data Engineering et bases de données,-9.427491,-4.378112
+http://data.europa.eu/esco/skill/0a099c81-6a0c-4f00-bb3b-990d23ec03a5,gérer un processus informatisé de demande de modifications,Gestion de projet et analyse métier,-10.421996,13.745349
+http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d,utiliser la programmation orientée objet,Développement logiciel,-4.011199,-19.526371
+http://data.europa.eu/esco/skill/861cc783-6d4c-442e-9081-3a6e389be454,installer un équipement de communications électroniques,Développement logiciel,8.4546175,-4.180972
+http://data.europa.eu/esco/skill/f058bf62-70d1-4f5e-be2a-8b26fac24a96,concevoir une infographie,Data Analysis et statistiques,1.6757715,-23.9115
+http://data.europa.eu/esco/skill/7f0b1a66-ebaf-4c8a-b606-4c1844eb692e,veiller à la qualité des systèmes d’information et de communication,Développement logiciel,-6.492385,14.744135
+http://data.europa.eu/esco/skill/fc4fcb4b-993f-4f2c-b158-c2171ec18ed8,réaliser des ébauches,Gestion de projet et analyse métier,0.97019047,-22.210045
+http://data.europa.eu/esco/skill/54c9c155-9293-4329-8ed2-2e76e8b519d4,définir les critères de qualité des données,Data Analysis et statistiques,1.889882,8.922517
+http://data.europa.eu/esco/skill/fda917eb-0d6a-4371-8c93-2a10bf950966,gérer l’intégration sémantique des TIC,Data Engineering et bases de données,-10.781544,3.7956944
+http://data.europa.eu/esco/skill/8fa840f7-e66a-4370-8e6d-7d554260c31c,prévoir les besoins futurs d’un réseau TIC,Data Analysis et statistiques,-16.38394,9.794782
+http://data.europa.eu/esco/skill/06358891-8424-43c5-891e-d40f226bef40,gérer la conformité en matière de sécurité des TIC,Cybersécurité et réseaux,20.574179,5.3462915
+http://data.europa.eu/esco/skill/f5308e60-d763-4ead-be95-88c96fb3e02b,s’adapter aux changements des plans de développement technologique,Gestion de projet et analyse métier,5.80192,21.894325
+http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3,créer un organigramme de programmation,Gestion de projet et analyse métier,-0.3212895,-24.527664
+http://data.europa.eu/esco/skill/3579208e-49b3-4ce4-98e7-20e41b1ce8d4,développer une stratégie de sécurité de l’information,Cybersécurité et réseaux,22.889168,3.3707771
+http://data.europa.eu/esco/skill/90be83d9-56f1-46a4-a6bc-96c51f6c9025,acquérir des composants système,"Cloud, systèmes et DevOps",-8.657238,-9.413491
+http://data.europa.eu/esco/skill/3c76296d-4bbd-44ba-8eaa-95bf275f79b7,gérer un projet TIC,Gestion de projet et analyse métier,-13.360624,14.479821
+http://data.europa.eu/esco/skill/f5ac9226-0ace-4d34-a1c3-7b3845834a98,maintenir un serveur,Développement logiciel,9.227211,-8.177477
+http://data.europa.eu/esco/skill/385479b7-5da5-4367-9763-0d15b41bb65b,fournir la documentation utilisateur,Data Engineering et bases de données,4.856964,11.064547
+http://data.europa.eu/esco/skill/f5dd06b8-5d17-4932-9d03-957d0c4f5051,assurer la planification des ressources,Gestion de projet et analyse métier,6.305342,17.262646
+http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c,exécuter des calculs mathématiques et analytiques,Développement logiciel,-3.6467576,-5.6653385
+http://data.europa.eu/esco/skill/0b0335f3-0aa1-491e-895e-81fc8774a300,développer des méthodes de migration automatisées,Data Engineering et bases de données,1.1893091,-1.2117465
+http://data.europa.eu/esco/skill/7a17d7ce-01a2-4746-bbcc-22ffe22fa16e,suivre les tendances technologiques,Data Analysis et statistiques,-9.268334,20.658068
+http://data.europa.eu/esco/skill/0e0c9c11-b39e-43cf-ba95-2fe646f5de64,identifier les exigences des clients,Gestion de projet et analyse métier,-5.4600253,19.291014
+http://data.europa.eu/esco/skill/46ec0033-3c71-415e-bcff-b065675ba2dc,intégrer des données TIC,Data Analysis et statistiques,-9.964262,3.8302314
+http://data.europa.eu/esco/skill/d74df140-eb69-43e2-bac9-1cafc824d702,mener une étude de faisabilité,Gestion de projet et analyse métier,11.008692,18.943747
+http://data.europa.eu/esco/skill/d6cdef49-b669-4507-91d1-3f959cf98e47,maintenir les performances d’une base de données,Data Engineering et bases de données,6.2318835,4.8669515
+http://data.europa.eu/esco/skill/22902bf9-cc3f-495b-811a-c441e28e23f6,gérer les informations relatives au projet,Gestion de projet et analyse métier,7.009777,15.376968
+http://data.europa.eu/esco/skill/21fecc8a-392e-49ce-ac26-fb0696ccfead,définir les spécifications d’un projet,Gestion de projet et analyse métier,5.2878666,16.361794
+http://data.europa.eu/esco/skill/2164e860-7f20-48bc-b98c-5d9f8a561550,concevoir un réseau informatique,"Cloud, systèmes et DevOps",-15.82338,7.1248803
+http://data.europa.eu/esco/skill/4c216189-4116-4e49-9557-8360378ea717,proposer une formation sur les avancées technologiques pour les entreprises,Gestion de projet et analyse métier,3.4859965,23.67154
+http://data.europa.eu/esco/skill/bf7ea00f-db77-4a95-9b9f-2d12b6d9fcb4,mettre en œuvre des outils de diagnostic d’un réseau TIC,Data Analysis et statistiques,-9.082369,10.13549
+http://data.europa.eu/esco/skill/1e77e42a-181f-4b48-8e74-201ce50ffc29,interpréter des données actuelles,Data Analysis et statistiques,-0.004858559,9.298288
+http://data.europa.eu/esco/skill/ce354460-500e-4eaa-8e95-8f243fcea3db,effectuer des tests système,Développement logiciel,9.883402,-11.809304
+http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511,concevoir un schéma de base de données,Data Engineering et bases de données,-12.310046,-2.6935914
+http://data.europa.eu/esco/skill/85c11255-469f-41bd-a6d1-382bc4a87783,interpréter des textes techniques,Gestion de projet et analyse métier,-1.0662371,-6.308887
+http://data.europa.eu/esco/skill/1a4cc54f-1e53-442b-a6d2-1682dc8ef8f9,utiliser des technologies numériques de façon créative,Compétences transversales,4.6740026,-2.2983875
+http://data.europa.eu/esco/skill/cc716f65-a0d0-4fba-95d9-64c358f697c0,suivre la recherche dans le domaine des TIC,Développement logiciel,-7.46455,12.607251
+http://data.europa.eu/esco/skill/cbe2c304-1e7d-489a-97d9-a7d3e37a9db6,appliquer la théorie des systèmes d’information et de communication,Data Engineering et bases de données,-20.589191,13.032789
+http://data.europa.eu/esco/skill/4a193795-fa63-414e-9f2e-bfdb3924571e,traiter des échantillons de données,Data Analysis et statistiques,-0.9953727,5.9336696
+http://data.europa.eu/esco/skill/418a56a2-7cfc-4b6d-8cf5-5c2add99a849,assurer une formation sur les TIC,Compétences transversales,-9.886214,11.531942
+http://data.europa.eu/esco/skill/af313ba1-a39e-49ac-99ec-94630fbe4f7f,développer des exploits,Développement logiciel,11.204112,-12.120421
+http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1,déboguer un logiciel,Développement logiciel,9.961533,-13.259234
+http://data.europa.eu/esco/skill/c4b1f326-224a-420a-b8b3-814a8f13b6cb,mettre en œuvre le design front end d’un site web,Développement logiciel,0.531624,-19.551294
+http://data.europa.eu/esco/skill/ec85cc63-4e24-4631-bf92-8789db2605c0,maintenir la sécurité d’une base de données,Cybersécurité et réseaux,23.820517,2.1237297
+http://data.europa.eu/esco/skill/ab20726a-14dd-4536-9aa1-6166bc1a5832,évaluer les coûts des logiciels,Développement logiciel,4.0903463,-12.786259
+http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333,utiliser la programmation de scripts,Développement logiciel,-3.7966275,-21.448513
+http://data.europa.eu/esco/skill/2857540c-180b-4208-9127-e94a01871966,aligner le logiciel sur l’architecture du système,Développement logiciel,-6.512546,-14.074455
+http://data.europa.eu/esco/skill/5d74614d-32c8-4ca4-9818-6980e52424b1,planifier un test logiciel,Gestion de projet et analyse métier,10.3662,-9.766947
+http://data.europa.eu/esco/skill/a4a882a1-0263-4dd2-b29a-f0028cac2393,définir une stratégie d’intégration,Gestion de projet et analyse métier,-7.0290914,7.531491
+http://data.europa.eu/esco/skill/0c766ca3-9364-4203-916b-fed16e4814c1,collecter des données à des fins médico-légales,Data Analysis et statistiques,4.5241055,2.3270123
+http://data.europa.eu/esco/skill/9ba8fd27-275d-4bad-8c48-f668aa99a578,équilibrer les ressources d’une base de données,Data Engineering et bases de données,-12.378055,-5.311659
+http://data.europa.eu/esco/skill/9d1b08b3-ba1e-41f6-a466-1ac1e62eb5f0,effectuer l’examen du code source,Développement logiciel,9.716519,-14.004517
+http://data.europa.eu/esco/skill/eb3aa8c1-fb14-47b4-a352-b7975abd2480,reproduire les problèmes du logiciel client,Développement logiciel,6.6581163,-10.779475
+http://data.europa.eu/esco/skill/2c4e11ef-da18-4e19-816b-e6bc19e12424,utiliser la programmation logique,Développement logiciel,-4.0367236,-20.835938
+http://data.europa.eu/esco/skill/ab67fbfb-0ca7-4345-8bf6-af8f59480212,concevoir les spécifications de sauvegarde des bases de données,Data Engineering et bases de données,6.8637657,4.625299
+http://data.europa.eu/esco/skill/9d2f77af-4307-4ac5-bc50-a9980cec7e83,mettre au point un logiciel d’élaboration de rapports,Data Analysis et statistiques,10.2533045,12.887209
+http://data.europa.eu/esco/skill/772a9c72-abef-4333-9788-f4cb48ad8e08,recenser les logiciels de gestion d’entrepôts,Développement logiciel,2.5037751,-14.051629
+http://data.europa.eu/esco/skill/4d30ad07-9e39-4899-81dd-02b280f162f9,appliquer la pensée systémique de conception,Gestion de projet et analyse métier,7.8245897,20.964874
+http://data.europa.eu/esco/skill/83218cac-3599-417e-93d2-26013cdccd98,modélisation orientée services,Développement logiciel,-23.276237,2.2031465
+http://data.europa.eu/esco/skill/21c5790c-0930-4d74-b3b0-84caf5af12ea,gérer les budgets,Gestion de projet et analyse métier,6.6364636,18.393564
+http://data.europa.eu/esco/skill/3c03ee71-4a23-448f-b79e-81fd75d27dca,appliquer la gestion du changement,Gestion de projet et analyse métier,4.7533298,22.54212
+http://data.europa.eu/esco/skill/5da3c765-10a3-49eb-934c-ec401ceb1a34,analyser des plans d’entreprise,Gestion de projet et analyse métier,-2.4463086,21.791922
+http://data.europa.eu/esco/skill/339ac029-066a-4985-9f9d-b3d7c8fea0bb,gérer le personnel,Compétences transversales,5.3247437,26.455706
+http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,Data Engineering et bases de données,-20.238997,-4.700315
+http://data.europa.eu/esco/skill/79e29b8b-47d1-470d-b7b1-32506bfe7d9a,collecter les données,Data Analysis et statistiques,-0.48866746,4.4417415
+http://data.europa.eu/esco/skill/afd63e8c-a4e7-42d3-86c9-3b2dd549a353,Parrot Security OS,Cybersécurité et réseaux,19.280437,-7.696652
+http://data.europa.eu/esco/skill/ddb65832-91a7-4157-9488-719a0e2ad87b,mener des exercices de reprise d’activité,Cybersécurité et réseaux,12.962557,2.350261
