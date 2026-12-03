@@ -1,0 +1,212 @@
+[
+  {
+    "version":"A",
+    "case":"ART",
+    "kind":"rejection",
+    "split":"diagnostic",
+    "group":"ART",
+    "expected_codes":[
+
+    ],
+    "predicted_codes":[
+
+    ],
+    "top1":false,
+    "top3":false,
+    "rr":0.0,
+    "rejected":true,
+    "positive":false,
+    "preferred_hit":false,
+    "desired_hit":false,
+    "score":0.0,
+    "jobs":[
+
+    ],
+    "evidence":[
+
+    ],
+    "block_scores":[
+
+    ]
+  },
+  {
+    "version":"B",
+    "case":"ART",
+    "kind":"rejection",
+    "split":"diagnostic",
+    "group":"ART",
+    "expected_codes":[
+
+    ],
+    "predicted_codes":[
+
+    ],
+    "top1":false,
+    "top3":false,
+    "rr":0.0,
+    "rejected":true,
+    "positive":false,
+    "preferred_hit":false,
+    "desired_hit":false,
+    "score":0.0,
+    "jobs":[
+
+    ],
+    "evidence":[
+
+    ],
+    "block_scores":[
+
+    ]
+  },
+  {
+    "version":"C",
+    "case":"ART",
+    "kind":"rejection",
+    "split":"diagnostic",
+    "group":"ART",
+    "expected_codes":[
+
+    ],
+    "predicted_codes":[
+
+    ],
+    "top1":false,
+    "top3":false,
+    "rr":0.0,
+    "rejected":true,
+    "positive":false,
+    "preferred_hit":false,
+    "desired_hit":false,
+    "score":0.0,
+    "jobs":[
+
+    ],
+    "evidence":[
+
+    ],
+    "block_scores":[
+
+    ]
+  },
+  {
+    "version":"D",
+    "case":"ART",
+    "kind":"rejection",
+    "split":"diagnostic",
+    "group":"ART",
+    "expected_codes":[
+
+    ],
+    "predicted_codes":[
+
+    ],
+    "top1":false,
+    "top3":false,
+    "rr":0.0,
+    "rejected":true,
+    "positive":false,
+    "preferred_hit":false,
+    "desired_hit":false,
+    "score":0.0,
+    "jobs":[
+
+    ],
+    "evidence":[
+
+    ],
+    "block_scores":[
+
+    ]
+  },
+  {
+    "version":"E",
+    "case":"ART",
+    "kind":"rejection",
+    "split":"diagnostic",
+    "group":"ART",
+    "expected_codes":[
+
+    ],
+    "predicted_codes":[
+
+    ],
+    "top1":false,
+    "top3":false,
+    "rr":0.0,
+    "rejected":true,
+    "positive":false,
+    "preferred_hit":false,
+    "desired_hit":false,
+    "score":0.0,
+    "jobs":[
+
+    ],
+    "evidence":[
+
+    ],
+    "block_scores":[
+
+    ]
+  },
+  {
+    "version":"F",
+    "case":"ART",
+    "kind":"rejection",
+    "split":"diagnostic",
+    "group":"ART",
+    "expected_codes":[
+
+    ],
+    "predicted_codes":[
+
+    ],
+    "top1":false,
+    "top3":false,
+    "rr":0.0,
+    "rejected":true,
+    "positive":false,
+    "preferred_hit":false,
+    "desired_hit":false,
+    "score":0.0,
+    "jobs":[
+
+    ],
+    "evidence":[
+
+    ],
+    "block_scores":[
+
+    ]
+  },
+  {
+    "version":"G",
+    "case":"ART",
+    "kind":"rejection",
+    "split":"diagnostic",
+    "group":"ART",
+    "expected_codes":[
+
+    ],
+    "predicted_codes":[
+
+    ],
+    "top1":false,
+    "top3":false,
+    "rr":0.0,
+    "rejected":true,
+    "positive":false,
+    "preferred_hit":false,
+    "desired_hit":false,
+    "score":0.0,
+    "jobs":[
+
+    ],
+    "evidence":[
+
+    ],
+    "block_scores":[
+
+    ]
+  }
+]

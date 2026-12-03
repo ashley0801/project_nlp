@@ -1,0 +1,884 @@
+[
+  {
+    "case": "N01",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N01",
+    "expected_codes": [
+      "2511.3"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "excel",
+        "power bi"
+      ],
+      "toolDetails": {
+        "excel": {
+          "uses": [],
+          "level": 4,
+          "example": "Je compare les ventes de plusieurs magasins et construis un tableau de suivi mensuel."
+        },
+        "power bi": {
+          "uses": [],
+          "level": 4,
+          "example": "Je crée des graphiques pour expliquer les écarts de chiffre d’affaires."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N02",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N02",
+    "expected_codes": [
+      "2511.20"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "apache spark",
+        "airflow"
+      ],
+      "toolDetails": {
+        "apache spark": {
+          "uses": [],
+          "level": 4,
+          "example": "Je transforme des fichiers volumineux répartis sur plusieurs machines."
+        },
+        "airflow": {
+          "uses": [],
+          "level": 4,
+          "example": "Je programme des traitements quotidiens et relance les tâches en échec."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N03",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N03",
+    "expected_codes": [
+      "2511.4"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "python",
+        "scikit-learn"
+      ],
+      "toolDetails": {
+        "python": {
+          "uses": [],
+          "level": 4,
+          "example": "Je teste différentes variables, estime des intervalles et vérifie la qualité de mes prédictions."
+        },
+        "scikit-learn": {
+          "uses": [],
+          "level": 4,
+          "example": "Je compare des modèles de régression par validation croisée."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N04",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N04",
+    "expected_codes": [
+      "2511.11"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "pytorch",
+        "hugging face"
+      ],
+      "toolDetails": {
+        "pytorch": {
+          "uses": [],
+          "level": 5,
+          "example": "Je construis et entraîne un réseau neuronal pour reconnaître des images."
+        },
+        "hugging face": {
+          "uses": [],
+          "level": 4,
+          "example": "J’adapte un modèle de langage préentraîné à une tâche de classification."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N05",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N05",
+    "expected_codes": [
+      "2513.5",
+      "2512.5"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "react",
+        "typescript"
+      ],
+      "toolDetails": {
+        "react": {
+          "uses": [],
+          "level": 4,
+          "example": "Je développe des pages interactives accessibles sur téléphone et ordinateur."
+        },
+        "typescript": {
+          "uses": [],
+          "level": 4,
+          "example": "Je connecte les formulaires aux services du site."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N06",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N06",
+    "expected_codes": [
+      "2512.7",
+      "2511.17"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "docker",
+        "github actions"
+      ],
+      "toolDetails": {
+        "docker": {
+          "uses": [],
+          "level": 4,
+          "example": "Je prépare les images de nos services et les déploie automatiquement."
+        },
+        "github actions": {
+          "uses": [],
+          "level": 4,
+          "example": "Je configure des tests et livraisons à chaque changement de code."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N07",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N07",
+    "expected_codes": [
+      "2512.6"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "aws",
+        "terraform"
+      ],
+      "toolDetails": {
+        "aws": {
+          "uses": [],
+          "level": 5,
+          "example": "Je conçois une architecture répartie entre plusieurs zones avec stockage, calcul et réseau."
+        },
+        "terraform": {
+          "uses": [],
+          "level": 4,
+          "example": "Je décris les ressources nécessaires et contrôle leur coût et leur disponibilité."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N08",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N08",
+    "expected_codes": [
+      "2529.4"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "burp suite",
+        "nmap"
+      ],
+      "toolDetails": {
+        "burp suite": {
+          "uses": [],
+          "level": 4,
+          "example": "Je réalise des audits autorisés de sécurité web et documente les vulnérabilités."
+        },
+        "nmap": {
+          "uses": [],
+          "level": 4,
+          "example": "Je cartographie les services exposés pendant des tests autorisés."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N09",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N09",
+    "expected_codes": [
+      "2529.7",
+      "2529.6"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "wazuh",
+        "splunk"
+      ],
+      "toolDetails": {
+        "wazuh": {
+          "uses": [],
+          "level": 4,
+          "example": "Je surveille les alertes, qualifie les événements suspects et prépare les rapports d’incident."
+        },
+        "splunk": {
+          "uses": [],
+          "level": 4,
+          "example": "Je rapproche les journaux pour comprendre les événements de sécurité."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N10",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N10",
+    "expected_codes": [
+      "2521.1"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "sql"
+      ],
+      "toolDetails": {
+        "sql": {
+          "uses": [],
+          "level": 5,
+          "example": "Je gère les droits d’accès, les sauvegardes et les performances des requêtes."
+        }
+      },
+      "projects": "Je restaure régulièrement les bases de test pour vérifier le plan de reprise.",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N11",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N11",
+    "expected_codes": [
+      "2521.5",
+      "2511.20"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "dbt",
+        "sql"
+      ],
+      "toolDetails": {
+        "dbt": {
+          "uses": [],
+          "level": 4,
+          "example": "Je définis les tables analytiques et vérifie les relations entre les dimensions."
+        },
+        "sql": {
+          "uses": [],
+          "level": 4,
+          "example": "Je transforme des données sources en tables utilisables pour le reporting."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N12",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N12",
+    "expected_codes": [
+      "1330.7"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "jira",
+        "confluence"
+      ],
+      "toolDetails": {
+        "jira": {
+          "uses": [],
+          "level": 5,
+          "example": "Je planifie les livraisons informatiques, répartis les tâches et suis les risques."
+        },
+        "confluence": {
+          "uses": [],
+          "level": 4,
+          "example": "Je documente les décisions prises avec les équipes techniques."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N13",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N13",
+    "expected_codes": [
+      "2519.7"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "python"
+      ],
+      "toolDetails": {
+        "python": {
+          "uses": [],
+          "level": 4,
+          "example": "Je programme des tests automatisés et reproduis les erreurs signalées."
+        }
+      },
+      "projects": "Je prépare les scénarios de recette, consigne les anomalies et vérifie les corrections.",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N14",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N14",
+    "expected_codes": [
+      "2522.1"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "windows server"
+      ],
+      "toolDetails": {
+        "windows server": {
+          "uses": [],
+          "level": 4,
+          "example": "Je gère les comptes, les mises à jour et les services des serveurs internes."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N15",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N15",
+    "expected_codes": [
+      "2512.4"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "java",
+        "git"
+      ],
+      "toolDetails": {
+        "java": {
+          "uses": [],
+          "level": 4,
+          "example": "Je conçois des composants logiciels, écris les tests unitaires et corrige les défauts de code."
+        },
+        "git": {
+          "uses": [],
+          "level": 4,
+          "example": "Je relis les modifications proposées par les autres développeurs."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N16",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N16",
+    "expected_codes": [
+      "2511.8",
+      "2511.10"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [],
+      "toolDetails": {},
+      "projects": "Je recueille les besoins des services métiers, formalise les exigences informatiques et compare les solutions avec les utilisateurs.",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N17",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N17",
+    "expected_codes": [
+      "2511.3"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "pandas"
+      ],
+      "toolDetails": {
+        "pandas": {
+          "uses": [],
+          "level": 3,
+          "example": "Je nettoie des tableaux de mesures et calcule les indicateurs demandés."
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N18",
+    "kind": "guided",
+    "split": "native_test",
+    "group": "N18",
+    "expected_codes": [
+      "2512.6",
+      "2512.7"
+    ],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "kubernetes"
+      ],
+      "toolDetails": {
+        "kubernetes": {
+          "uses": [],
+          "level": 3,
+          "example": ""
+        }
+      },
+      "projects": "Je participe à la mise en service de conteneurs sur un environnement de test.",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N19",
+    "kind": "rejection",
+    "split": "native_test",
+    "group": "N19",
+    "expected_codes": [],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [],
+      "toolDetails": {},
+      "projects": "Je prépare des pâtisseries et décore des gâteaux pour des fêtes.",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N20",
+    "kind": "rejection",
+    "split": "native_test",
+    "group": "N20",
+    "expected_codes": [],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [],
+      "toolDetails": {},
+      "projects": "Je restaure des meubles anciens et fabrique des objets en bois.",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N21",
+    "kind": "rejection",
+    "split": "native_test",
+    "group": "N21",
+    "expected_codes": [],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [],
+      "toolDetails": {},
+      "projects": "Je ne maîtrise pas Python. Je n’ai jamais développé de logiciel.",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N22",
+    "kind": "rejection",
+    "split": "native_test",
+    "group": "N22",
+    "expected_codes": [],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [
+        "python"
+      ],
+      "toolDetails": {
+        "python": {
+          "uses": [],
+          "level": 1,
+          "example": ""
+        }
+      },
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N23",
+    "kind": "rejection",
+    "split": "native_test",
+    "group": "N23",
+    "expected_codes": [],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [],
+      "toolDetails": {},
+      "projects": "Je fais du chant choral et je donne des cours de dessin.",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  },
+  {
+    "case": "N24",
+    "kind": "rejection",
+    "split": "native_test",
+    "group": "N24",
+    "expected_codes": [],
+    "desired_codes": [],
+    "new_profile": {
+      "general": {
+        "education": "",
+        "field": "",
+        "status": "",
+        "experience": ""
+      },
+      "interests": [],
+      "selectedToolIds": [],
+      "toolDetails": {},
+      "projects": "",
+      "preferences": {
+        "interests": [],
+        "work_environment": "",
+        "career_goals": "",
+        "learning_goals": ""
+      }
+    }
+  }
+]

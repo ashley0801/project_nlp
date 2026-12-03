@@ -225,3 +225,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Visualisations HTML generees
+/data/visualisation/*.html

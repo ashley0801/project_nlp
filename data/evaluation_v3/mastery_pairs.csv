@@ -1,0 +1,61 @@
+group,mode,job_delta,target_delta,other_delta,monotonic,version
+P3_block,block,0.0,0.0,0.0,True,V1 initial
+P3_individual,individual,0.0,0.0,0.0,True,V1 initial
+P4_block,block,0.0,0.0,0.0,True,V1 initial
+P4_individual,individual,0.0,0.0,0.0,True,V1 initial
+P5_block,block,0.0,0.0,0.0,True,V1 initial
+P5_individual,individual,0.0,0.0,0.0,True,V1 initial
+P6_block,block,0.0,0.0,0.0,True,V1 initial
+P6_individual,individual,0.0,0.0,0.0,True,V1 initial
+P7_block,block,0.0,0.0,0.0,True,V1 initial
+P7_individual,individual,0.0,0.0,0.0,True,V1 initial
+P3_block,block,0.0,0.0,0.0,True,V2 calibré
+P3_individual,individual,0.0,0.0,0.0,True,V2 calibré
+P4_block,block,0.0,0.0,0.0,True,V2 calibré
+P4_individual,individual,0.0,0.0,0.0,True,V2 calibré
+P5_block,block,0.0,0.0,0.0,True,V2 calibré
+P5_individual,individual,0.0,0.0,0.0,True,V2 calibré
+P6_block,block,0.0,0.0,0.0,True,V2 calibré
+P6_individual,individual,0.0,0.0,0.0,True,V2 calibré
+P7_block,block,0.0,0.0,0.0,True,V2 calibré
+P7_individual,individual,0.0,0.0,0.0,True,V2 calibré
+P3_block,block,0.0,0.0,0.0,True,V2 rejet
+P3_individual,individual,0.0,0.0,0.0,True,V2 rejet
+P4_block,block,0.0,0.0,0.0,True,V2 rejet
+P4_individual,individual,0.0,0.0,0.0,True,V2 rejet
+P5_block,block,0.0,0.0,0.0,True,V2 rejet
+P5_individual,individual,0.0,0.0,0.0,True,V2 rejet
+P6_block,block,0.0,0.0,0.0,True,V2 rejet
+P6_individual,individual,0.0,0.0,0.0,True,V2 rejet
+P7_block,block,0.0,0.0,0.0,True,V2 rejet
+P7_individual,individual,0.0,0.0,0.0,True,V2 rejet
+P3_block,block,0.06176599318330939,0.75,0.4306299090385437,True,SBERT bloc
+P3_individual,individual,0.0,0.0,0.0,True,SBERT bloc
+P4_block,block,0.08306874220187847,0.3088388442993164,0.2996261715888977,True,SBERT bloc
+P4_individual,individual,0.0,0.0,0.0,True,SBERT bloc
+P5_block,block,0.03231964508692424,0.5721266269683838,0.38328713178634644,True,SBERT bloc
+P5_individual,individual,0.0,0.0,0.0,True,SBERT bloc
+P6_block,block,0.14234912652763532,0.6744065880775452,0.6173965930938721,True,SBERT bloc
+P6_individual,individual,0.0,0.0,0.0,True,SBERT bloc
+P7_block,block,0.029173612594604492,0.75,0.29477226734161377,True,SBERT bloc
+P7_individual,individual,0.0,0.0,0.0,True,SBERT bloc
+P3_block,block,0.06176599318330939,0.75,0.4306299090385437,True,SBERT individuel simulé
+P3_individual,individual,0.014491482214494186,0.75,0.0,True,SBERT individuel simulé
+P4_block,block,0.08306874220187847,0.3088388442993164,0.2996261715888977,True,SBERT individuel simulé
+P4_individual,individual,0.013252503596819357,0.3088388442993164,0.0,True,SBERT individuel simulé
+P5_block,block,0.03231964508692424,0.5721266269683838,0.38328713178634644,True,SBERT individuel simulé
+P5_individual,individual,0.007107874999443688,0.5721266269683838,0.0,True,SBERT individuel simulé
+P6_block,block,0.14234912652763532,0.6744065880775452,0.6173965930938721,True,SBERT individuel simulé
+P6_individual,individual,0.03513502602954563,0.6744065880775452,0.0,True,SBERT individuel simulé
+P7_block,block,0.029173612594604492,0.75,0.29477226734161377,True,SBERT individuel simulé
+P7_individual,individual,0.020396284950085174,0.75,0.0,True,SBERT individuel simulé
+P3_block,block,0.08438299896960169,0.7467677078969257,0.3677542050957577,True,Hybride expérimental bloc
+P3_individual,individual,0.0,0.0,0.0,True,Hybride expérimental bloc
+P4_block,block,0.0839536983131191,0.33502712845802307,0.3065306693315506,True,Hybride expérimental bloc
+P4_individual,individual,0.0,0.0,0.0,True,Hybride expérimental bloc
+P5_block,block,0.0627432303548212,0.5194676259054472,0.33659220734652606,True,Hybride expérimental bloc
+P5_individual,individual,0.0,0.0,0.0,True,Hybride expérimental bloc
+P6_block,block,0.15733184330087308,0.5446505566835536,0.5058336349761609,True,Hybride expérimental bloc
+P6_individual,individual,0.0,0.0,0.0,True,Hybride expérimental bloc
+P7_block,block,0.055399829883963456,0.7392972812211825,0.2470217615277891,True,Hybride expérimental bloc
+P7_individual,individual,0.0,0.0,0.0,True,Hybride expérimental bloc

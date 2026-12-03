@@ -1,0 +1,12 @@
+{
+  "reference": "V2",
+  "base_D": "C",
+  "selected": "H3",
+  "config": {
+    "usage_only": false,
+    "domain_discount": 1.0,
+    "coverage_low": 0.475
+  },
+  "selection": "validation historique uniquement",
+  "technical_gate": 0.5
+}
