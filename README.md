@@ -61,5 +61,3 @@ Les étapes d'installation (2 et 3) ne sont nécessaires que lors de la premièr
 
 
 ---
-
-- au lieu de niveau par block --> faire niveau par compétence ??
