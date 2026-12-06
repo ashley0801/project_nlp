@@ -1,4 +1,7 @@
+
 # 1. IMPORTATIONS
+
+import logging
 
 from fastapi import FastAPI, HTTPException, UploadFile, File
 from pydantic import BaseModel, ConfigDict
@@ -13,6 +16,8 @@ from src.cv_schema import UserProfile
 # 2. INITIALISATION DE L'API
 
 app = FastAPI(title="Career Match API")
+
+logger = logging.getLogger(__name__)
 
 
 # 3. STRUCTURE DES REQUETES
@@ -42,24 +47,16 @@ def recommend(request: RecommendationRequest):
 
     try:
 
-        # 5.1. RECUPERATION DU PROFIL UTILISATEUR
-
         profile = request.profile.model_dump()
-
-        # 5.2. EXECUTION DU MOTEUR NLP
 
         results = recommend_jobs(
             profile=profile,
             top_k=3
         )
 
-        # 5.3. TRANSMISSION DES RESULTATS AU FRONTEND
-
         return {
             "results": results
         }
-
-    # 5.4. GESTION DES ERREURS DE VALIDATION
 
     except ValueError as exc:
 
@@ -80,7 +77,7 @@ def analyze_cv(file: UploadFile = File(...)):
 
         content = file.file.read(MAX_FILE_SIZE + 1)
 
-        # 6.2. VALIDATION DE LA TAILLE DU FICHIER
+        # 6.2. VALIDATION DE LA TAILLE
 
         if len(content) > MAX_FILE_SIZE:
 
@@ -89,34 +86,31 @@ def analyze_cv(file: UploadFile = File(...)):
                 detail="Le CV ne doit pas dépasser 10 Mo."
             )
 
-        # 6.3. INITIALISATION DE L'AGENT GEMINI
+        # 6.3. INITIALISATION DE L'AGENT LANGCHAIN
 
         agent = CVAgent()
 
-        # 6.4. ANALYSE DU CV ET GENERATION DU PROFIL
+        # 6.4. ANALYSE DU CV
 
         profile = agent.analyze_file(
             filename=file.filename or "",
             content=content
         )
 
-        # 6.5. TRANSMISSION DU PROFIL AU FRONTEND
+        # 6.5. TRANSMISSION DU PROFIL
 
         return {
             "success": True,
             "profile": profile
         }
 
-    # 6.6. GESTION DES ERREURS DE VALIDATION
+    # 6.6. GESTION DES ERREURS HTTP
 
-    except ValueError as exc:
+    except HTTPException:
 
-        raise HTTPException(
-            status_code=422,
-            detail=str(exc)
-        ) from exc
+        raise
 
-    # 6.7. GESTION DES ERREURS DE GEMINI
+    # 6.7. GESTION DES ERREURS GEMINI
 
     except errors.APIError as exc:
 
@@ -128,16 +122,45 @@ def analyze_cv(file: UploadFile = File(...)):
             )
         ) from exc
 
-    # 6.8. GESTION DES ERREURS DE L'AGENT
+    # 6.8. GESTION DES ERREURS DE VALIDATION
+
+    except ValueError as exc:
+
+        raise HTTPException(
+            status_code=422,
+            detail=str(exc)
+        ) from exc
+
+    # 6.9. GESTION DES ERREURS DE L'AGENT
 
     except RuntimeError as exc:
 
         raise HTTPException(
             status_code=502,
-            detail="L'agent n'a pas réussi à générer un profil valide."
+            detail=(
+                "L'agent n'a pas réussi "
+                "à générer un profil valide."
+            )
         ) from exc
 
-    # 6.9. FERMETURE DU FICHIER
+    # 6.10. GESTION DES ERREURS INATTENDUES
+
+    except Exception as exc:
+
+        logger.error(
+            "Erreur pendant l'analyse du CV : %s",
+            type(exc).__name__
+        )
+
+        raise HTTPException(
+            status_code=500,
+            detail=(
+                "Une erreur interne est survenue "
+                "pendant l'analyse du CV."
+            )
+        ) from exc
+
+    # 6.11. FERMETURE DU FICHIER
 
     finally:
 

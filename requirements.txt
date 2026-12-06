@@ -18,3 +18,8 @@ python-docx
 python-multipart
 python-dotenv
 google-genai
+
+langchain
+langchain-core
+langgraph
+langchain-google-genai
