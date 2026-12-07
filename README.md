@@ -100,18 +100,16 @@ erDiagram
 - Indépendante de la norme : une réponse longue n'est pas favorisée.
 - Vecteurs normalisés L2 → cosinus = produit scalaire ; toutes les similarités en un seul produit matriciel.
 
-**Vérification (notebook 05)** : 51 profils de test, mêmes compétences et mêmes poids, sans seuil (`data/evaluation/`).
+**Résultats du moteur (notebook 09)** : réglages de `src/recommender.py`, nouveau questionnaire, données v2 (`data/evaluation_v4/production_final_metrics.csv`).
 
-| Méthode | Top 3 (tous profils) | Top 3 (16 paraphrases) | MRR (paraphrases) | Latence médiane |
-|---|---:|---:|---:|---:|
-| Mots-clés exacts | 0,37 | 0,19 | 0,19 | 0,3 ms |
-| TF-IDF | 0,53 | 0,25 | 0,30 | 0,6 ms |
-| SBERT | 0,53 | **0,56** | **0,54** | 76 ms |
+| Jeu de profils | Positifs / hors domaine | Top 1 | Top 3 | MRR | Rejet hors domaine | Faux rejets |
+|---|---:|---:|---:|---:|---:|---:|
+| Validation (réglage des seuils) | 26 / 6 | 0,62 | 0,88 | 0,72 | 1,00 | 0,00 |
+| Test historique | 52 / 12 | 0,52 | 0,77 | 0,63 | 1,00 | 0,06 |
+| Nouveaux profils natifs | 18 / 6 | 0,67 | 0,94 | 0,78 | 1,00 | 0,00 |
 
-- Tous profils : égalité SBERT / TF-IDF en Top 3 ; TF-IDF meilleur en Top 1 quand l'utilisateur reprend le vocabulaire d'ESCO.
-- Paraphrases : SBERT trouve le bon métier dans le Top 3 plus de deux fois plus souvent.
-- Avec des seuils calibrés (« SBERT calibré »), Top 3 de SBERT = 0,71.
-- Jeu de test petit : ces chiffres comparent les méthodes, ils ne mesurent pas une précision.
+- Seuils choisis sur la validation seulement ; le test historique avait déjà été consulté lors d'expériences précédentes, les profils natifs n'ont pas servi au réglage.
+- Profils synthétiques, conversion automatique vers le nouveau questionnaire : pas de validation humaine indépendante.
 
 ### Blocs thématiques
 
