@@ -1,7 +1,11 @@
 
 # 1. IMPORTATIONS
 
+import json
 import logging
+import uuid
+from datetime import datetime
+from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, UploadFile, File
 from pydantic import BaseModel, ConfigDict
@@ -18,6 +22,49 @@ from src.cv_schema import UserProfile
 app = FastAPI(title="Career Match API")
 
 logger = logging.getLogger(__name__)
+
+logger = logging.getLogger(__name__)
+
+# Dossier de sauvegarde des réponses (ignoré par git : données personnelles)
+RESPONSES_DIR = Path(__file__).resolve().parent.parent / "user_profiles"
+
+logger = logging.getLogger(__name__)
+
+
+# 2.1. SAUVEGARDE DES REPONSES AU FORMAT JSON
+
+def save_responses(profile, results):
+
+    # Un fichier par soumission : horodatage + identifiant court unique
+
+    submitted_at = datetime.now()
+    submission_id = uuid.uuid4().hex[:8]
+
+    path = RESPONSES_DIR / (
+        f"{submitted_at:%Y%m%d-%H%M%S}_{submission_id}.json"
+    )
+
+    record = {
+        "id": submission_id,
+        "submitted_at": submitted_at.isoformat(timespec="seconds"),
+        "profile": profile,
+        "results": results
+    }
+
+    # Un échec d'écriture ne doit pas bloquer la recommandation
+
+    try:
+
+        RESPONSES_DIR.mkdir(exist_ok=True)
+
+        path.write_text(
+            json.dumps(record, ensure_ascii=False, indent=4),
+            encoding="utf-8"
+        )
+
+    except OSError:
+
+        logger.exception("Sauvegarde des réponses impossible : %s", path)
 
 
 # 3. STRUCTURE DES REQUETES
@@ -54,9 +101,20 @@ def recommend(request: RecommendationRequest):
             top_k=3
         )
 
+        # 5.3. SAUVEGARDE DES REPONSES ET DES RESULTATS
+
+        save_responses(
+            profile=profile,
+            results=results
+        )
+
+        # 5.4. TRANSMISSION DES RESULTATS AU FRONTEND
+
         return {
             "results": results
         }
+
+    # 5.5. GESTION DES ERREURS DE VALIDATION
 
     except ValueError as exc:
 
