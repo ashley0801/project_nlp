@@ -6,6 +6,24 @@
 - Référentiel : compétences et métiers [ESCO](https://esco.ec.europa.eu/) (version française).
 - Pour lancer l'application web (backend + frontend) : voir [README_app.md](README_app.md).
 
+## Architecture
+
+```mermaid
+flowchart LR
+    cv["CV PDF / DOCX"] --> parse["POST /api/parse-cv<br/>extraction du texte<br/>(src/cv_parser.py)"]
+    parse --> agent["Agent LangChain + Gemini<br/>(src/cv_agent.py)"]
+    agent -- "profil prérempli" --> form["Questionnaire<br/>(frontend React)"]
+    form -- "profil validé par l'utilisateur" --> api["POST /api/recommend<br/>(backend/main.py)"]
+    api --> engine["Moteur SBERT<br/>(src/recommender.py)"]
+    data["data/processed/<br/>data/embeddings/"] --> engine
+    engine -- "3 métiers + explications" --> form
+```
+
+- **Frontend** (`frontend/`, React) : questionnaire, import du CV, affichage des résultats.
+- **Backend** (`backend/main.py`, FastAPI) : `POST /api/parse-cv`, `POST /api/recommend`, `GET /api/health`.
+- **Agent CV** (`src/cv_*.py`) : texte du CV → profil au format du questionnaire, vérifié par le schéma `src/cv_schema.py`. Clés Gemini dans `.env` (`GEMINI_API_KEY`, `GEMINI_MODEL`, non versionné).
+- **Moteur NLP** (`src/recommender.py`) : profil → phrases de preuve → similarité avec les compétences ESCO → scores des métiers (détails ci-dessous).
+
 ## Installation et exécution
 
 - Python 3.12, depuis la racine du dépôt : `python -m pip install -r requirements.txt`
